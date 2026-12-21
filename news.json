@@ -2,6 +2,96 @@
     "hi": {
         "general": [
             {
+                "title": "इसराइल : अरबों के ख़िलाफ़ प्रदर्शन को नेतन्याहू का समर्थन,आइज़नकोट के सामने कितनी बड़ी चुनौती",
+                "desc": "पूर्व प्रधानमंत्री बिन्यामिन नेतन्याहू के आह्वान पर हज़ारों लोग तेल अवीव की सड़कों पर उतर आए. प्रदर्शनकारियों का कहना है कि वे आइज़नकोट की नई सरकार का विरोध कर रहे हैं, क्योंकि यह सरकार अरब सांसदों के समर्थन से सत्ता में आई है.",
+                "image": "https://ichef.bbci.co.uk/news/1200/branded_hindi/e6bc/live/ac350a90-fc70-11f1-a601-dfcf3c550564.png",
+                "url": "https://www.bbc.com/hindi/articles/c6d99d8y187lo",
+                "source": "BBC",
+                "date": "2026-12-20T19:05:25Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "मौसम:यूपी में ठंडक और गलन का डबल अटैक, जनता की छूटी कंपकंपी; आज तराई के सात जिलों में गहरे कोहरे का रेड अलर्ट",
+                "desc": "उत्तर प्रदेश में कड़ाके की ठंड और घने कोहरे से जनजीवन प्रभावित है।",
+                "image": "https://staticimg.amarujala.com/assets/images/2026/12/14/yapa-ma-shatalhara-ka-asara_b0bc18a8c18c20c1dd431f3e19fd1331.jpeg?w=1200&dpr=1.0",
+                "url": "https://www.amarujala.com/lucknow/up-a-double-whammy-of-cold-and-fog-hits-the-state-causing-intense-shivering-visibility-drops-to-zero-in-eig-2026-12-20",
+                "source": "Amar Ujala",
+                "date": "2026-12-20T18:51:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "शीतकालीन सत्र में सरकार लाएगी 6 नए बिल, SIR-'वोट चोरी' पर विपक्ष की घेरने की तैयारी",
+                "desc": "संसद का शीतकालीन सत्र 21 दिसंबर से शुरू हो रहा है. सर्वदलीय बैठक के बावजूद SIR और 'वोट चोरी' के मुद्दों पर विपक्ष के तेवर तीखे हैं. इस दौरान जीएसटी संशोधन बिल समेत 6 अहम विधेयकों पर नजर रहेगी.",
+                "image": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/20/67e23c537b9117453c4596a5e9c69f4e17977895027431368_original.png?impolicy=abp_cdn&imwidth=1200",
+                "url": "https://www.abplive.com/news/india/parliament-winter-session-2026-congress-plan-target-modi-government-on-sir-voter-chori-issue-3229708",
+                "source": "ABP News",
+                "date": "2026-12-20T18:23:08Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "'गठबंधन टूटा तो सोच लीजिए ज्यादा नुकसान किसका होगा', आजम खान की कांग्रेस को दो टूक",
+                "desc": "उत्तर प्रदेश में आगामी विधानसभा चुनाव को लेकर समाजवादी पार्टी और कांग्रेस के बीच सीट शेयरिंग को लेकर चल रही खींचतान के बीच आजम खान ने बड़ा बयान देते हुए कह दिया है कि गठबंधन नहीं टूटेगा.",
+                "image": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b27e92a52fb0-azam-khan-on-samajwadi-party-20414527-16x9.jpg",
+                "url": "https://www.aajtak.in/elections/assembly-chunav/story/up-assembly-election-2027-azam-khan-on-samajwadi-party-congress-alliance-ntc-acwi-rptc-2726778-2026-12-20",
+                "source": "AajTak",
+                "date": "2026-12-20T18:06:24Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "बांग्लादेश में और उग्र हुआ अवामी लीग समर्थकों का प्रदर्शन, झड़पों में आठ की मौत",
+                "desc": "120 घंटे के लॉकडाउन के तहत शेख़ हसीना की अवामी लीग के कार्यकर्ताओं और समर्थकों ने ढाका-खुलना और ढाका-बरिशाल राजमार्गों पर कई जगहों पर पेड़ काटकर सड़क पर गिरा दिए और रास्ते बंद कर दिए.",
+                "image": "https://ichef.bbci.co.uk/news/1200/branded_hindi/4e76/live/a7470200-fc83-11f1-8935-49374a003b59.jpg",
+                "url": "https://www.bbc.com/hindi/articles/cqwyy5pe61nko",
+                "source": "BBC",
+                "date": "2026-12-20T18:04:26Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "यूपी में CM कमल योजना में 20 दिसंबर को कितने फॉर्म भरे गए? सामने आ गई जानकारी",
+                "desc": "यूपी में CM कमल योजना में 20 दिसंबर को कितने फॉर्म भरे गए? मुख्यमंत्री योगी के सलाहकार ने खुद इस बात की जानकारी दी है।",
+                "image": "https://resize.indiatv.in/resize/newbucket/1200_-/2026/12/cm-1797789770.jpg",
+                "url": "https://www.indiatv.in/uttar-pradesh/over-2-point-01-crore-forms-filled-today-under-the-cm-kamal-scheme-in-up-2026-12-20-1260745",
+                "source": "India TV Hindi",
+                "date": "2026-12-20T18:03:10Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "चिनाकुड़ी खदान हादसा: अब तक 35 मजदूरों के शव निकाले गए, नाइट्रोजन कम करेगा जहरीली गैसों का प्रभाव; ड्रिलिंग शुरू",
+                "desc": "आसनसोल की चीनाकुड़ी कोयला खदान में हुए विस्फोट के आठवें दिन 35 शव निकाले गए हैं, जबकि 16 मजदूर अभी भी फंसे हैं। जहरीली गैसों के प्रभाव को कम करने और फंसे मजदूरों का पता लगाने के लिए नाइट्रोजन गैस पहुंचाने हेतु ड्रिलिंग शुरू की गई है।",
+                "image": "https://www.jagranimages.com/images/2026/12/20/template/image/chinakuri-coal-mine-1797787126163_v.webp",
+                "url": "https://www.jagran.com/west-bengal/kolkata-chinakuri-mine-blast-35-bodies-recovered-drilling-begins-40475618.html",
+                "source": "Jagran",
+                "date": "2026-12-20T17:20:00Z",
+                "priority": "CRITICAL_ALERT"
+            },
+            {
+                "title": "मोदी बोले- भारत अब फ्रंट फुट पर खेलता है: 10 दिन में दुनिया की 45% इकोनॉमी से ट्रेड डील की, ₹1500 लाख करोड़ का बाजार खुला - BJP National Executive Meeting",
+                "desc": "PM Modi closing speech BJP National Executive Delhi 2026 updates. Follow Dainik Bhaskar Latest Updates. भाजपा की दो दिवसीय राष्ट्रीय कार्यकारिणी बैठक का आज आखिरी दिन है। पीएम मोदी शाम 5 बजे समापन भाषण देंगे।",
+                "image": "https://images.bhaskarassets.com/thumb/730x0/web2images/521/2026/12/20/comp_6__10_1797780689966.gif",
+                "url": "https://www.bhaskar.com/g/national/news/bjp-national-executive-meeting-delhi-pm-modi-vikasit-bharat-speech-140038524.html",
+                "source": "Dainik Bhaskar",
+                "date": "2026-12-20T17:19:56Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "AI की बढ़ती मांग का असर! Nvidia के VP को ग्राफिक्स कार्ड खरीदने के लिए भरना पड़ा फॉर्म, जानें वजह",
+                "desc": "Nvidia के वाइस प्रेसिडेंट सनी माद्रा को अमेरिका में अपने बेटे के लिए एक ग्राफिक्स कार्ड खरीदते के लिए लंबी कागजी कार्रवाई से गुजरना पड़ा. उन्हें एक डिक्लेरेशन फॉर्म भरना पड़ा और खरीदारी की मंजूरी के लिए इंतजार करना पड़ा. उन्होंने सोशल मीडिया पर पोस्ट कर इसकी वजह बताई है.",
+                "image": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b280d55838b6-nvidia-vp-buy-graphics-card-for-son-asked-fill-kyc-201604141-16x9.png",
+                "url": "https://www.aajtak.in/world/story/nvidia-vp-buy-graphics-card-for-son-asked-fill-kyc-at-us-store-know-reason-ntc-drmt-dskc-2726827-2026-12-20",
+                "source": "AajTak",
+                "date": "2026-12-20T17:16:13Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "ग्लोबल ट्रेड डील से महिला आरक्षण तक, भाजपा राष्ट्रीय कार्यकारिणी में क्या",
+                "desc": "प्रधानमंत्री मोदी ने भाजपा राष्ट्रीय कार्यकारिणी में भारत के विकास पथ, वैश्विक व्यापार समझौतों और महिला आरक्षण विधेयक में राज्य सरकारों की भूमिका पर बात की।",
+                "image": "https://www.jagranimages.com/images/2026/12/20/template/image/PM-MOdii-BJP-1797784461861_v.webp",
+                "url": "https://www.jagran.com/news/national-pm-modi-on-global-trade-womens-quota-at-bjp-national-meet-40475576.html",
+                "source": "Jagran",
+                "date": "2026-12-20T16:38:00Z",
+                "priority": "STANDARD"
+            },
+            {
                 "title": "Brics 2027 Host Country: भारत ने ब्रिक्स 2027 की अध्यक्षता चीन को सौंपी, सदस्य देशों ने दिल्ली के नेतृत्व की जमकर की तारीफ",
                 "desc": "Brics 2027 Summit in China: भारत ने 2027 में ब्रिक्स की मेजबानी चीन को सौंप दी है। यानी 19वें ब्रिक्स सम्मेलन अब चीन में होगा। 18वें ब्रिक्स सम्मेलन का आयोजन भारत की राजधानी नई दिल्ली में हुआ था। इस सम्मेलन में चीन और रूस दोनों देश के राष्ट्रपति पहुंचे थे।",
                 "image": "https://static.langimg.com/nbt/thumb/136897165/brics-summit-2027-host-china.jpg?imgsize=568461&width=1600&height=900&resizemode=75",
@@ -450,99 +540,45 @@
                 "source": "AajTak",
                 "date": "2026-12-19T16:06:20Z",
                 "priority": "STANDARD"
-            },
-            {
-                "title": "Avengers Doomsday: 'यकीन नहीं होता इसके लिए सुबह 6 बजे उठा', महेश बाबू के बेटे को नहीं पसंद आई एवेंजर्स डूम्सडे, बताया औसत फिल्म",
-                "desc": "एवेंजर्स डूम्सडे मार्वल की तरफ से एक ऐसी फिल्म बनकर सामने आई है, जिसे देखकर महेश बाबू के बेटे गौतम भी खुश नहीं हुए हैं. उन्हें अफसोस है कि वो इसे देखने के लिए सुबह 6 बजे उठे.",
-                "image": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b2677e851690-mahesh-babu-son-reviews-avengers-doomsday-192610222-16x9.jpg",
-                "url": "https://www.aajtak.in/entertainment/south-movies/story/mahesh-babu-son-gautam-ghattamaneni-calls-avengers-doomsday-mid-movie-review-tmovj-dskc-2725904-2026-12-19",
-                "source": "AajTak",
-                "date": "2026-12-19T14:50:05Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "'गाजा अभियान का लक्ष्य अधूरा', इजरायली पीएम आइजनकोट की चेतावनी; 7 अरब डॉलर के अमेरिकी हथियार पैकेज पर विरोध",
-                "desc": "इजरायली पीएम गादी आइसेनकोट ने कहा है कि गाजा में हमास और इस्लामिक जिहाद को खत्म करने का लक्ष्य अभी पूरा नहीं हुआ है, और सेना हमले जारी रखेगी।\nइस बीच, अमेरिका ने इजरायल को 7 अरब डॉलर के हथियार देने को मंजूरी दी है, जिस पर डेमोक्रेटिक पार्टी ने संसद की मंजूरी के बिना विरोध जताया है।",
-                "image": "https://www.jagranimages.com/images/2026/12/19/template/image/israel-aisankot-pm-1797690717312_v.webp",
-                "url": "https://www.jagran.com/world/middle-east-israel-pm-gaza-goal-unmet-us-7-billion-dollar-arms-deal-faces-opposition-40474519.html",
-                "source": "Jagran",
-                "date": "2026-12-19T14:34:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "'BJP के लालच ने गोवा को नशे और अपराध का अड्डा बना दिया...', 'छात्रों की गूंज' में बोले राहुल गांधी",
-                "desc": "राहुल गांधी ने गोवा के मापुसा में BJP सरकार पर बेरोजगारी, नौकरी घोटाले और कैसीनो संस्कृति को लेकर हमला बोला. उन्होंने आरोप लगाया कि सरकारी नौकरियां बेची जा रही हैं और निजी क्षेत्र की नौकरियां युवाओं को नहीं मिल रही हैं. राहुल गांधी ने कहा कि बीजेपी का लालच गोवा को नशे और अपराध का अड्डा बना रहा है.",
-                "image": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b26920e8abc9-rahul-gandhi-attacks-bjp-191749247-16x9.jpg",
-                "url": "https://www.aajtak.in/elections/assembly-chunav/story/rahul-gandhi-attacks-bjp-chhatron-ki-goonj-goa-unemployment-casino-culture-ntc-drmt-dskc-2725972-2026-12-19",
-                "source": "AajTak",
-                "date": "2026-12-19T14:18:31Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "रोहित शर्मा की बादशाहत बरकरार, 21000 रन जड़ रचा इतिहास, वर्ल्ड कप से पहले भरी हुंकार",
-                "desc": "रोहित शर्मा ने श्रीलंका के खिलाफ तीसरे वनडे मैच में एक बड़ा रिकॉर्ड अपने नाम कर लिया है. रोहित एक बार फिर तेज तर्रार अंदाज में बल्लेबाजी कर रहे थे. लेकिन इस मुकाबले में वह 25 रन ही बना सके. इसके बावजूद हिटमैन के नाम एक बड़ा रिकॉर्ड दर्ज हो गया.",
-                "image": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b268c835d509-rohit-sharma-195410138-16x9.jpg",
-                "url": "https://www.aajtak.in/sports/cricket/story/rohit-sharma-becomes-4th-indian-batter-to-complete-21000-international-runs-aksp-dskc-2725966-2026-12-19",
-                "source": "AajTak",
-                "date": "2026-12-19T13:57:54Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "BJP का लालच गोवा को ड्रग्स-अपराध का अड्डा बना रहा, छात्रों की गूंज में राहुल गांधी ने उठाया विरासत का मुद्दा",
-                "desc": "Rahul Gandhi in Goa: राहुल गांधी ने गोवा में भाजपा सरकार पर निशाना साधते हुए ड्रग्स, अपराध और कैसीनो के बढ़ते चलन पर सवाल उठाए। जानें उन्होंने राज्य की संस्कृति और विरासत को लेकर क्या कहा।",
-                "image": "https://media.assettype.com/navbharatlive%2F2026-12-19%2F2m5246yz%2Frahul-gandhi-chhatron-ki-goonj.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-                "url": "https://navbharatlive.com/goa/rahul-gandhi-goa-speech-targets-bjp-over-drugs-crime-casinos-pollution-chhatron-ki-goonj-ars24",
-                "source": "Navbharat Live",
-                "date": "2026-12-19T13:57:13Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "King Advance Booking: अपना ही रिकॉर्ड तोड़ेंगे शाहरुख खान! 24 घंटों में किंग की एडवांस बुकिंग ने किया धमाका, बिके इतने टिकट",
-                "desc": "शाहरुख खान की आने वाली फिल्म किंग का फैंस के बीच कितना क्रेज है, इसका अंदाजा एडवांस बुकिंग से ही लगा लीजिए. महज 24 घंटों में किंग ने शाहरुख की पिछली ब्लॉकबस्टर जवान का रिकॉर्ड तोड़ डाला है.",
-                "image": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b267f6c34e68-king-advance-booking-19581982-16x9.jpg",
-                "url": "https://www.aajtak.in/entertainment/bollywood-news/story/king-advance-booking-shah-rukh-khan-beats-jawan-deepika-padukone-anil-kapoor-tmovj-dskc-2725925-2026-12-19",
-                "source": "AajTak",
-                "date": "2026-12-19T13:50:05Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "‘हम बच्चों को मार रहे हैं’, ईरान युद्ध से लौटे अमेरिकी सैनिक की आत्महत्या ने उठाए गंभीर सवाल",
-                "desc": "ईरान युद्ध से लौटे अमेरिकी वायुसेना के सार्जेंट निगेल पाजाकोव्स्की की आत्महत्या ने सैनिकों के मानसिक स्वास्थ्य और वापसी के बाद मिलने वाली सहायता पर सवाल उठाए हैं. परिवार जांच, निजी फोन और छोड़े गए नोट के जवाब मांग रहा है.",
-                "image": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b268674f2749-us-airman-suicide-192819524-16x9.jpg",
-                "url": "https://www.aajtak.in/defence-news/story/us-airman-nigel-pajakowski-suicide-iran-war-military-mental-health-dskc-2725943-2026-12-19",
-                "source": "AajTak",
-                "date": "2026-12-19T13:35:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "काव्या मारन की टीम छोड़ी, अब PSL से मिला करोड़ों का ऑफर? क्या मिचेल मार्श की तरह ट्रेविस हेड भी छोड़ेंगे IPL",
-                "desc": "ट्रेविस हेड का नाम दुनिया के सबसे खतरनाक टी20 ओपनर में शुमार हैं. लेकिन आईपीएल 2027 से पहले ट्रेविस हेड ने टूर्नामेंट से खुद को अलग कर लिया. हेड ने इसके पीछे वर्कलोड मैनज करने की बात कही थी.",
-                "image": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b264fa5c3e6d-travis-head-193428784-16x9.jpg",
-                "url": "https://www.aajtak.in/sports/cricket/story/travis-head-nears-multi-year-psl-deal-after-skipping-ipl-2027-said-by-report-aksp-dskc-2725780-2026-12-19",
-                "source": "AajTak",
-                "date": "2026-12-19T13:13:21Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "दुनिया की सबसे अनोखी सर्जरी, तीन दिन के बच्चे का फेफड़ा पांच महीने की बच्ची को लगाया",
-                "desc": "बच्ची जन्म से ही सांस लेने के लिए संघर्ष कर रही थी. पांच महीने से डॉक्टरों को एक ऐसे डोनर की तलाश थी जिसका फेफड़ा लगाया जा सके.",
-                "image": "https://ichef.bbci.co.uk/news/1200/branded_hindi/e1f7/live/b99d2320-fb4e-11f1-8aa5-3fbaad8be2f3.jpg",
-                "url": "https://www.bbc.com/hindi/articles/c6n909lqp4g5o",
-                "source": "BBC",
-                "date": "2026-12-19T13:09:21Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "सोनिया गांधी के ख़िलाफ़ अदालत ने क्यों दिया एफ़आईआर दर्ज करने का आदेश, बीजेपी ने राहुल गांधी से मांगा जवाब",
-                "desc": "नागरिकता मामले में सोनिया गांधी के ख़िलाफ़ शिकायत विकास त्रिपाठी नाम के एक व्यक्ति ने दर्ज कराई थी. कांग्रेस का आरोप है कि दिल्ली पुलिस ने सोनिया गांधी के ख़िलाफ़ बीजेपी के एक पदाधिकारी की निजी शिकायत के मामले में एक स्टेटस रिपोर्ट दाखिल की थी.",
-                "image": "https://ichef.bbci.co.uk/news/1200/branded_hindi/2829/live/f1ab7820-fba8-11f1-9e45-9b61e08bd868.jpg",
-                "url": "https://www.bbc.com/hindi/articles/cjg464ndqpkno",
-                "source": "BBC",
-                "date": "2026-12-19T12:56:02Z",
-                "priority": "STANDARD"
             }
         ],
         "business": [
+            {
+                "title": "Share Market Holiday: इस हफ्ते लगातार 3 दिन बंद रहेगा शेयर बाजार, NSE",
+                "desc": "क्रिसमस के त्योहार के कारण भारतीय शेयर बाजार NSE, BSE, MCX लगातार तीन दिन 25, 26, 27 दिसंबर 2026 बंद रहेंगे।\nनिवेशकों और ट्रेडर्स को सलाह दी गई है कि वे अपने जरूरी काम गुरुवार तक निपटा लें, क्योंकि बाजार 28 दिसंबर से दोबारा खुलेंगे।",
+                "image": "https://www.jagranimages.com/images/2026/12/20/template/image/bombay-stock-exchange-1797780337769_v.webp",
+                "url": "https://www.jagran.com/business/share-market-stock-market-holiday-december-25-2026-nse-bse-closed-3-days-40475529.html",
+                "source": "Jagran",
+                "date": "2026-12-20T15:26:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "पहली कार खरीदने वालों की बल्ले-बल्ले! छोटी कारों पर 1.75 लाख की छूट",
+                "desc": "Year End car Discount: इस महीने छोटी कारों पर बड़ा डिस्काउंट दिया जा रहा है. जिनकी खरीद पर पूरे 1.75 लाख रुपये तक की बचत कर सकते हैं. देखें लिस्ट-",
+                "image": "https://cf-img-a-in.tosshub.com/sites/visualstory/wp/2026/12/year-end-car-discount-decemberITG-1797765712227.jpg?size=*:675",
+                "url": "https://www.aajtak.in/visualstories/auto/year-end-car-discount-on-maruti-wagon-r-to-tata-tiago-auaw-288433-20-12-2026",
+                "source": "AajTak",
+                "date": "2026-12-20T14:07:35Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "320km रेंज, 152km/h टॉप-स्पीड, डेली यूज के लिए बेस्ट है स्पोर्टी डिजाइन वाला ये इलेक्ट्रिक स्कूटर",
+                "desc": "अगर आप डेली यूज के लिए कोई इलेक्ट्रिक स्कूटर लेना चाहते हैं तो ऐसे में Ola S1 Pro Sport बेस्ट हो सकता है. इसमें कई प्रीमियम फीचर्स और अच्छी रेंज मिलती है.",
+                "image": "https://c.ndtvimg.com/2026-12/8d2lf5kae_ola-scooter_625x300_20_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1600,height=900;Composite,image=(url=https://c.ndtvimg.com/2026-10/t0mulh68_ndtv-india_625x300_13_October_26.png),yPosition=25,xPosition=25,gravity=NorthWest",
+                "url": "https://ndtv.in/auto/320km-range-152-km-top-speed-ola-s1-pro-sport-features-and-other-specs-12490775",
+                "source": "NDTV India",
+                "date": "2026-12-20T13:15:41Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "सिंगल चार्ज में 810km तक दौड़ेगी, 20 मिनट में 80% चार्ज और 25-स्पीकर वाला साउंड सिस्टम, 2027 में आ रही हैं Volvo की दो धांसू इलेक्ट्रिक कारें",
+                "desc": "2027 में भारत आ रही हैं Volvo की ES90 और EX60 इलेक्ट्रिक कारें. जानिए 810km रेंज, 350kW फास्ट चार्जिंग और प्रीमियम फीचर्स की पूरी जानकारी.",
+                "image": "https://wpmedia.prabhatkhabar.com/uploads/2026/12/20/1797766932661/sizes/volvo-ex60-f3c0e3-hero.webp",
+                "url": "https://www.prabhatkhabar.com/automobile/volvo-to-launch-es90-sedan-and-ex60-suv-in-india-by-2027",
+                "source": "Prabhat Khabar",
+                "date": "2026-12-20T11:42:33Z",
+                "priority": "STANDARD"
+            },
             {
                 "title": "कीमत ₹2 लाख? रॉयल एनफील्ड का सम्राज्य हिलाने आ रही सबसे सस्ती Harley Davidson",
                 "desc": "Harley Davidson X350T को हीरो मोटोकॉर्प और हार्ले डेविडसन द्वारा मिलकर तैयार किया जा रहा है. ये कंपनी के पोर्टफोलियो की सबसे सस्ती बाइक होगी. बाजार में इसका सीधा मुकाबला Royal Enfield की बाइक्स से होगा.",
@@ -1046,45 +1082,99 @@
                 "source": "AajTak",
                 "date": "2026-12-18T06:50:58Z",
                 "priority": "STANDARD"
-            },
-            {
-                "title": "Gold-Silver Cheaper: डेढ़ लाख से नीचे फिसली चांदी... सोने में भी बड़ी गिरावट, जानिए 18k, 22k और 24k के रेट",
-                "desc": "सोने और चांदी की कीमतों में भारी गिरावट दिखाई दे रही है. कमोडिटी मार्केट में सोना और चांदी एक दिन की तेजी के बाद फिर से गिरे हैं और लगातार दबाव बना हुआ है. वहीं ग्‍लोबल मार्केट में भी सोने और चांदी के भाव में बिकवाली देखी गई है.",
-                "image": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b24d05c71af1-gold-silver-price-fall-161025515-16x9.jpg",
-                "url": "https://www.aajtak.in/business/utility/story/silver-big-crash-gold-sharp-fall-18k-22k-and-24k-rates-update-tutd-dskc-2724664-2026-12-18",
-                "source": "AajTak",
-                "date": "2026-12-18T06:22:26Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "30 दिन में 3.34 लाख लोगों ने खरीदी मिडिल क्लास की ये बेस्ट माइलेज बाइक, 70 kmpl माइलेज और कीमत ₹78,912 से शुरू",
-                "desc": "नवंबर 2026 के 30 दिनों में 3,34,801 लोगों ने खरीदी Hero की ये बाइक. ₹78,912 की शुरुआती कीमत, i3S टेक्नोलॉजी और 9.8 लीटर टैंक वाली Hero Splendor+ 70 kmpl माइलेज के साथ 686 km की रेंज देती है. देखें पूरी डिटेल.",
-                "image": "https://wpmedia.prabhatkhabar.com/uploads/2026/12/18/1797573992445/sizes/hero-splendor-plus-32db84-hero.webp",
-                "url": "https://www.prabhatkhabar.com/automobile/hero-splendor-sales-nov-2026-3-34-lakh-units-78912-price-70-kmpl-mileage-vs-honda-shine",
-                "source": "Prabhat Khabar",
-                "date": "2026-12-18T06:09:32Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "MARUTI यहां भी टॉप, विदेश में बज रहा डंका, सबसे ज्यादा कार एक्सपोर्ट करने वालों की लिस्ट",
-                "desc": "नवंबर महीने में भारत से एक्सपोर्ट होने वाली कारों की संख्या कम हुई है. हालांकि, मारुति सुजुकी अभी भी भारत से सबसे ज्यादा कारें एक्सपोर्ट करने वाली कंपनी है. एक्सपोर्ट ग्रोथ में फॉक्सवैगन सबसे ऊपर है. ईयर-ऑन-ईयर कंपनी ने 63.8 परसेंट की ग्रोथ हासिल की है. हुंडई ने भी पहले से ज्यादा कारों को भारत से एक्सपोर्ट किया है. आइए जानते हैं डिटेल्स.",
-                "image": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b23fd7e9ec2a-maruti-suzuki-jimny-171925626-16x9.jpg",
-                "url": "https://www.aajtak.in/auto/news/story/top-car-exporters-november-2026-maruti-hyundai-nissan-kia-auam-dskc-2724313-2026-12-18",
-                "source": "AajTak",
-                "date": "2026-12-18T06:06:34Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Bank Cash Crunch: बैंकों के पास ही हो गया 'नकदी' का संकट, 21 महीने में सबसे खराब स्थिति!",
-                "desc": "Indian Banks Liquidity Crunch: भारतीय बैंकों को इस समय एक अजीब संकट का सामना करना पड़ रहा है। यह संकट है नकदी या लिक्विडिटी का। इस वजह से बैंकों को ओवरनाइट बोरोइंग करना पड़ रहा है। जानते हैं पूरी बात...",
-                "image": "https://static.langimg.com/nbt/thumb/136840603/banks-are-facing-worst-cash-crunch-in-21-months.jpg?imgsize=205026&width=1600&height=900&resizemode=75",
-                "url": "https://navbharattimes.indiatimes.com/business/business-news/indian-banks-are-facing-worst-cash-crunch-in-21-months/articleshow/136840559.cms",
-                "source": "Navbharat Times",
-                "date": "2026-12-18T05:34:10Z",
-                "priority": "STANDARD"
             }
         ],
         "entertainment": [
+            {
+                "title": "Bigg Boss 20 winner: यंग डीएसए बने 'बिग बॉस 20' के विनर, काजी तौकीर और स्काउट को दी मात",
+                "desc": "यंग डीएसए उर्फ हर्ष मचारे ने 'बिग बॉस 20' की ट्रॉफी के साथ 50 लाख रुपये का नकद इनाम जीता है। उन्होंने काजी तौकीर और स्काउट ओपी को कड़ी टक्कर देते हुए सलमान खान के इस शो की ट्रॉफी अपने नाम कर ली। इसके साथ ही उन्होंने अपनी मां का सपना भी पूरा कर दिया।",
+                "image": "https://resize.indiatv.in/resize/newbucket/1200_-/2026/12/untitled-design-2026-12-21t001904-1797792826.jpg",
+                "url": "https://www.indiatv.in/entertainment/tv/bigg-boss-20-winner-yung-dsa-lifts-trophy-beats-qazi-touqeer-scoutop-gullu-and-arishfa-khan-2026-12-21-1260753",
+                "source": "India TV Hindi",
+                "date": "2026-12-20T18:54:02Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "बिग बॉस 20 लाइव:अरिशफा-गुल्लू के बाद बेघर हुए स्काउट, सबके सामने मां से किया झगड़ा; टॉप 2 में काजी और यंग",
+                "desc": "‘बिग बॉस 20’ का ग्रैंड फिनाले कुछ ही घंटों में शुरू हो जाएगा। \nट्रॉफी जीतने की होड़ में पांच प्रतिभागी आमने-सामने होंगे। \nयहां पढ़े इस 20वें सीजन के फिनाले से जुड़ी पल-पल की अपडेट",
+                "image": "https://staticimg.amarujala.com/assets/images/2026/12/20/bga-bsa-20-liva-apadata_9d9160e7aa07bd8e1c5fc554013e0e17.jpeg?w=1200&dpr=1.0",
+                "url": "https://www.amarujala.com/live/entertainment/bigg-boss-20-grand-finale-live-updates-winner-runner-up-finalists-photos-video-news-in-hindi-2026-12-20",
+                "source": "Amar Ujala",
+                "date": "2026-12-20T18:24:55Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Bigg Boss 20 scoutop mother fight: बिग बॉस 20 फिनाले में मां-बेटे के बीच बहस, लव गिल संग वीडियो को लेकर बवाल, भड़के स्काउटओपी",
+                "desc": "बिग बॉस 20 फिनाले शो के दौरान स्काउट की मां ने जमकर बवाल काटा. फिनाले के दौरान स्काउटओपी की मां का गुस्सा खुलकर सामने आया और उन्होंने बेटे के एक वीडियो को लेकर शो में बड़ा बवाल खड़ा कर दिया.",
+                "image": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b2813ac703d4-bigg-boss-20-scoutop-204307256-16x9.jpg",
+                "url": "https://www.aajtak.in/entertainment/ott/story/bigg-boss-20-finale-scout-op-mother-fight-love-gill-video-kashvi-salman-khan-tmovg-dskc-2726834-2026-12-20",
+                "source": "AajTak",
+                "date": "2026-12-20T17:43:43Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "छल्लड़े वाल' तक,भारत के युवा क्यों सुन रहे हैं पड़ोसी मुल्क पाकिस्तान के गाने",
+                "desc": "भारत के युवा क्यों सुन रहे हैं पड़ोसी मुल्क के गाने? क्या युवाओं ने संगीत के जरिए सरहद की दूरियों को मिटा दिया है? इस रिपोर्ट में दोनों देशों के संगीत की साझा विरासत की पड़ताल की गई है",
+                "image": "https://ichef.bbci.co.uk/news/1200/branded_hindi/3922/live/6b6145f0-fc7b-11f1-a601-dfcf3c550564.jpg",
+                "url": "https://www.bbc.com/hindi/articles/c9zr5rkrrzevo",
+                "source": "BBC",
+                "date": "2026-12-20T17:24:40Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Bigg Boss 20 Finale Live Update: टॉप 2 की रेस से बाहर हुए स्काउट ओपी, काजी-यंग के बीच होगी बिग बॉस की ट्रॉफी की जंग",
+                "desc": "सलमान खान के रियलिटी शो बिग बॉस के 20वें सीजन का ग्रैंड फिनाले है. टॉप 2 में अब काजी तौकीर और यंग डीएसए बचे हैं. अब देखना है कि दोनों में से किसके सिर इस सीजन का ताज सजेगा.",
+                "image": "https://akm-img-a-in.tosshub.com/aajtak/images/breaking_news/202612/6b28172cdb2ab-scout-op-eliminated-from-bigg-boss-20-20580460-16x9.png",
+                "url": "https://www.aajtak.in/entertainment/television/story/bigg-boss-20-finale-winner-live-updates-salman-khan-qazi-touqeer-scout-op-yung-dsa-gullu-arishfa-khan-tmovj-2726729-2026-12-20",
+                "source": "AajTak",
+                "date": "2026-12-20T17:08:53Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Namit Malhotra on Ramayana: 'आपको कितने पैसे मिलने वाले हैं?' रामायण की कमाई पर उठे सवाल, भड़के नमित मल्होत्रा",
+                "desc": "फिल्म रामायण को 4000 करोड़ के बजट में बनाया गया, और जबसे लोगों को ये बात पता लगी है सभी इसकी सफलता पर सवाल उठा रहे हैं. 1900 करोड़ कमाने के बावजूद, लोग इसे फ्लॉप मान रहे हैं. अब प्रोड्यूसर नमित मल्होत्रा ने लोगों के 'ऑब्सेशन' पर सवाल उठाए हैं.",
+                "image": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b27f6538f536-namit-malhotra-on-ramayana-box-office-run-203754326-16x9.jpg",
+                "url": "https://www.aajtak.in/entertainment/bollywood-news/story/namit-malhotra-reacts-ramayana-box-office-collection-4000-crore-budget-claims-tmovj-dskc-2726801-2026-12-20",
+                "source": "AajTak",
+                "date": "2026-12-20T15:58:47Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Pakistani Actress Mahira Khan: 'ऑडियंस सरहदें पार कर रही हैं', बोलीं एक्ट्रेस माहिरा खान, भारत में बैन पाकिस्तानी सीरीज",
+                "desc": "पाकिस्तानी एक्ट्रेस माहिरा खान ने 'जो बचे हैं संग समेट लो' को भारत में ब्लॉक करने के फैसले पर अपनी राय रखी है. फवाद खान और सनम सईद की यह सीरीज भारत के बाहर नेटफ्लिक्स पर स्ट्रीम हो रही है.",
+                "image": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b27ed8e8171d-mahira-khan-on-india-200029230-16x9.jpg",
+                "url": "https://www.aajtak.in/entertainment/news/story/pakistani-actress-mahira-khan-react-india-ban-jo-bachay-hain-sang-samait-lo-show-tmovg-dskc-2726782-2026-12-20",
+                "source": "AajTak",
+                "date": "2026-12-20T15:12:10Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "राकेश रोशन बोले- बेटे ऋतिक को सही मौके नहीं मिल रहे, वो अनटचेबल एक्टर, Krrish 4 की स्क्रिप्ट पर दिया अपडेट",
+                "desc": "हाल ही में एक्टर और फिल्ममेकर राकेश रोशन ने अपने बेटे ऋतिक को लेकर बात की और बताया कि 'कृष 4' पर भी काम चल रहा है। उन्होंने ऋतिक को लेकर कहा कि उन्हें सही मौके नहीं मिल रहे हैं वरना एक्टिंग के मामले में उनका तोड़ नहीं है।",
+                "image": "https://static.langimg.com/nbt/thumb/136898329/rakesh-roshan-calls-son-hrithik-roshan-untouchable-actor-he-is-not-getting-right-opportunities.jpg?imgsize=118301&width=1600&height=900&resizemode=75",
+                "url": "https://navbharattimes.indiatimes.com/entertainment/news-from-bollywood/rakesh-roshan-calls-son-hrithik-roshan-untouchable-actor-he-is-not-getting-right-opportunities/articleshow/136898236.cms",
+                "source": "Navbharat Times",
+                "date": "2026-12-20T14:49:43Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Namit Malhotra on Ramayana Trolling: 'मेरे से बेहतर रामायण बनाकर दिखाओ', रणबीर-यश की फिल्म के आलोचकों को नमित मल्होत्रा का दो टूक जवाब",
+                "desc": "फिल्म रामायण पर सोशल मीडिया दो हिस्सों में बंट गया था. कई लोगों ने इसकी जमकर आलोचना की थी, कोई इसकी कहानी से खुश नहीं था तो किसी को VFX में गड़बड़ दिखी. अब प्रोड्यूसर नमित मल्होत्रा ने सभी ट्रोल्स को खुला चैलेंज दिया है.",
+                "image": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b27e489f2def-namit-malhotra-breaks-silence-on-criticism-of-ramayana-202200669-16x9.jpg",
+                "url": "https://www.aajtak.in/entertainment/bollywood-news/story/namit-malhotra-reacts-to-ramayana-critics-ranbir-kapoor-yash-1900-crore-record-collection-tmovj-dskc-2726752-2026-12-20",
+                "source": "AajTak",
+                "date": "2026-12-20T14:40:06Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "17 साल तक किया संघर्ष, निराश होकर 'क्राइम पेट्रोल' ने छोड़ा बॉलीवुड, बोले- मेरे ना हो सके",
+                "desc": "अभिनेता शमीम खान, जिन्होंने 'क्राइम पेट्रोल' और 'सावधान इंडिया' जैसे लोकप्रिय टीवी शो में काम किया, ने 17 सालों के संघर्ष के बाद बॉलीवुड को अलविदा कह दिया है.",
+                "image": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b27d6e5e3b75-saheem-khan-202348784-16x9.jpg",
+                "url": "https://www.aajtak.in/entertainment/bollywood-news/story/crime-patrol-actor-shamim-khan-bids-quit-bollywood-after-17-years-of-struggle-gets-emotional-tmovb-dskc-2726723-2026-12-20",
+                "source": "AajTak",
+                "date": "2026-12-20T14:16:02Z",
+                "priority": "STANDARD"
+            },
             {
                 "title": "Eetha vs Toxic: यश की टॉक्सिक से डर गई थीं श्रद्धा कपूर? ईठा की रिलीज टालने पर डायरेक्टर ने खोला राज",
                 "desc": "श्रद्धा कपूर की फिल्म ईठा पहले 28 अगस्त 2026 को रिलीज होने वाली थी लेकिन फिर यश की टॉक्सिक उस दौरान आ गई, जिसके बाद ये टाला गया. कहा गया कि टॉक्सिक से क्लैश नहीं करने के कारण ऐसा फैसला लिया गया. अब लक्ष्मण उतेकर ने इसके पीछे की पूरी सच्चाई बताई है.",
@@ -1534,99 +1624,99 @@
                 "source": "Dainik Bhaskar",
                 "date": "2026-12-19T09:55:00Z",
                 "priority": "STANDARD"
-            },
-            {
-                "title": "3 साल की उम्र में हुआ यौन शोषण, दर्द भुलाने के लिए सिंगर बने जस्टिन टिंबरलेक",
-                "desc": "जस्टिन टिंबरलेक ने ऐप्पल टीवी की अपनी डॉक्यूमेंट्री सीरीज के तीसरे एपिसोड में यह खुलासा किया. इस दौरान वह अपने आंसुओं को थामने की कोशिश करते नजर आए.",
-                "image": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b2647b9e4c9e-justin-timberlake-molestation-190040858-16x9.jpg",
-                "url": "https://www.aajtak.in/entertainment/hollywood/story/justin-timberlake-sexual-molestation-abused-church-documentary-rttm-strc-2725720-2026-12-19",
-                "source": "AajTak",
-                "date": "2026-12-19T09:53:29Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "सीमा पाहवा बोलीं- दारू पीना, स‍िगरेट पीना फेम‍िन‍िज्म नहीं! 'मर्दों की जरूरत' पर पूछा सवाल, तो बिदक गए यूजर्स",
-                "desc": "द‍िग्‍गज एक्‍ट्रेस Seema Pahwa सोशल मीडिया पर आलोचनाओं का श‍िकार हो गई हैं। एक हाल‍िया बातचीत में उन्‍होंने आज की 'फेम‍िन‍िज्‍म' की सोच पर सवाल उठाए। कहा क‍ि स‍िगरेट पीना, शराब पीना, छोटे कपड़े पहनना नारीवाद नहीं है। उन्‍होंने औरतों से पूछा क‍ि क्‍या वह पुरुषों के ब‍िना अपना काम चला सकती हैं?",
-                "image": "https://static.langimg.com/nbt/thumb/136872970/seema-pahwa-on-feminism.jpg?imgsize=787820&width=1600&height=900&resizemode=75",
-                "url": "https://navbharattimes.indiatimes.com/tv/news/seema-pahwa-slammed-for-saying-drinking-smoking-is-not-feminism-woman-can-not-manage-without-men/articleshow/136872957.cms",
-                "source": "Navbharat Times",
-                "date": "2026-12-19T09:26:55Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "IIM अहमदाबाद से पोस्ट ग्रेजुएट हुईं अमिताभ बच्चन की नातिन, इमोशनल हुईं मां श्वेता, बोलीं- मुझे तुम पर बहुत गर्व है नव्या...",
-                "desc": "अमिताभ बच्चन की नातिन नव्या नवेली नंदा ने साबित किया है कि उनकी पहचान सिर्फ फिल्मी परिवार से जुड़ी होने तक सीमित नहीं है. बिजनेस की दुनिया में अपनी जगह बनाने की तैयारी कर रहीं नव्या ने IIM अहमदाबाद से मैनेजमेंट की पढ़ाई पूरी कर ली है. इसे लेकर उनका मां ने डिग्री लेते हुए नव्या की  कुछ तस्वीरें शेयर की हैं और कैप्शन में उनके लिए कुछ प्यारी बातें लिखी हैं.",
-                "image": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b264aaa4c581-20261219-191312914-16x9.jpg",
-                "url": "https://www.aajtak.in/education/career/story/amitabh-bachchan-granddaughter-navya-naveli-nanda-iim-ahmedabad-graduation-shweta-bachchan-ngix-dskc-2725756-2026-12-19",
-                "source": "AajTak",
-                "date": "2026-12-19T09:13:54Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "बाल ठाकरे की रैलियों में बेचा वड़ा पाव-साफ किए गंदे टॉयलेट, ईठा के डायरेक्टर ने ठेला लगाकर भरा पेट, पाई-पाई के थे मोहताज",
-                "desc": "लक्ष्मण उतेकर की फिल्म ईठा बॉक्स ऑफिस पर जबरदस्त कमाई कर रही है. महाराष्ट्र के रायगढ़ जिले के एक छोटे से गांव से मुंबई तक के उनके सफर में कई कठिनाइयां आईं, जिसमें वड़ा पाव बेचना और टॉयलेट साफ करना शामिल था.",
-                "image": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b264acdeb4a7-laxman-uetkar-191349148-16x9.jpg",
-                "url": "https://www.aajtak.in/entertainment/bollywood-news/story/eetha-director-laxman-utekar-struggle-sold-his-vada-pav-bal-thackeray-rally-cleaned-studio-toilets-tmovh-dskc-2723420-2026-12-19",
-                "source": "AajTak",
-                "date": "2026-12-19T08:51:38Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Cricketer MS Dhoni Wife Sakshi Dhoni: लाखों की मिडी पहन अंबानी के फंक्शन में पहुंची थीं धोनी की पत्नी, साक्षी के हुस्न पर फिदा फैंस",
-                "desc": "भारतीय क्रिकेट टीम के पूर्व कप्‍तान और मिस्टर कूल के नाम से फेमस एमएस धोनी की वाइफ साक्षी धोनी इस समय हेडलाइन्स में बनी हुई हैं. दरअसल, साक्षी बीते दिनों धीरूभाई अंबानी इंटरनेशनल स्कूल के एनुअल डे पर अपनी बेटी जीवा संग नजर आईं.",
-                "image": "https://akm-img-a-in.tosshub.com/aajtak/images/photo_gallery/202612/6b262b457a7ea-ms-dhoni-wife-sakshi-dhoni-transformation-195916254-16x9.jpg",
-                "url": "https://www.aajtak.in/entertainment/bollywood-news/photo/cricketer-ms-dhoni-wife-sakshi-dhoni-wore-midi-dress-worth-2-lakh-rupees-daughter-ziva-flaunts-new-look-photos-tmovf-2725618-2026-12-19",
-                "source": "AajTak",
-                "date": "2026-12-19T07:46:59Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "अमिताभ की मां बनने से पहले इंडिया की सुपरहीरो थीं निरूपा रॉय, 1960 में उड़कर करती थी विलेन से मुकाबला!",
-                "desc": "1960 की फिल्म 'सुपरमैन' में निरूपा रॉय बॉलीवुड की पहली उड़ने वाली सुपरहीरो बनी थीं. वैसे तो वे अक्सर पर्दे पर अपने बेटों के लिए रोती-बिलखती नजर आती थीं, लेकिन एक बार उन्होंने दुनिया को बचाने के लिए बुराई से लड़ाई भी लड़ी थी.",
-                "image": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b25ad0976d80-nirupa-roy-superman-1960-movie-180040170-16x9.jpg",
-                "url": "https://www.aajtak.in/entertainment/bollywood-news/story/nirupa-roy-first-superman-1960-bollywood-female-superhero-doomsday-tmovg-dskc-2725360-2026-12-19",
-                "source": "AajTak",
-                "date": "2026-12-19T07:20:15Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "80 के दशक की रेड ड्रेस पहन छा गईं कपूर खानदान की बहू, पोल्का डॉट्स ब्लेजर और व्हाइट हील्स में लगीं बेहद स्टाइलिश, Photos",
-                "desc": "आलिया भट्ट फिल्म 'लव एंड वॉर' के प्रमोशन में 80 के दशक की विंटेज ड्रेस पहनकर पहुंचीं. लाल-सफेद पोल्का डॉट्स वाली मिनी ड्रेस के साथ उन्होंने मैचिंग ब्लेजर और सफेद हील्स पहनी थीं. जानिए आलिया के इस रेट्रो लुक की खासियत और उनकी ड्रेस की डिटेल्स.",
-                "image": "https://akm-img-a-in.tosshub.com/aajtak/images/photo_gallery/202612/6b261f6e49310-alia-bhatt-1908451-16x9.jpg",
-                "url": "https://www.aajtak.in/lifestyle/fashion/photo/alia-bhatt-stuns-in-vintage-80s-red-polka-dot-mini-dress-retro-look-with-husband-ranbir-kapoor-vicky-kaushal-love-and-war-promotion-tvisx-2725610-2026-12-19",
-                "source": "AajTak",
-                "date": "2026-12-19T07:08:24Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "काजी तौकीर के भाई काजी तौसीफ के सा‍थ हादसा, मुंबई में फैन मीट के दौरान लगा बिजली का करंट, स्‍टेज से नीचे गिरे",
-                "desc": "'बिग बॉस 20' के फिनाले से पहले काजी तौकीर के भाई काजी तौसीफ को मुंबई के गोवंडी में फैन मीट के दौरान बिजली का झटका लग गया। हादसे का वीडियो वायरल होने के बाद फैंस उनकी सलामती की दुआ कर रहे हैं।",
-                "image": "https://static.langimg.com/nbt/thumb/136871106/qazi-touqeers-brother-touseef-suffers-electric-shock-during-fan-meet.jpg?imgsize=1014231&width=1600&height=900&resizemode=75",
-                "url": "https://navbharattimes.indiatimes.com/tv/bigg-boss/qazi-tauqeer-brother-qazi-tausif-suffered-electric-shock-during-fan-meet-in-mumbai-fell-off-the-stage/articleshow/136870949.cms",
-                "source": "Navbharat Times",
-                "date": "2026-12-19T07:03:45Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "काजल राघवानी का पियवा हमार भोजपुरी गाना रिलीज, पिया को बताया लाखों में एक, कल्पना पटवारी की आवाज",
-                "desc": "कल्पना पटवारी की आवाज और काजल राघवानी की अदायगी हो तो हर गाना हिट हो जाता है. ऐसा ही कुछ नए भोजपुरी गाना पियवा हमार के साथ हुआ है, जिसे यूट्यूब पर 4.8 व्यूज मिल चुके हैं.",
-                "image": "https://c.ndtvimg.com/2026-12/8qvqs3okx_piywa-hamar-bhojpuri-song_625x300_19_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1600,height=900;Composite,image=(url=https://c.ndtvimg.com/2026-10/t0mulh68_ndtv-india_625x300_13_October_26.png),yPosition=25,xPosition=25,gravity=NorthWest",
-                "url": "https://ndtv.in/bhojpuri-cinema/piywa-hamar-bhojpuri-song-kajal-raghwani-romance-in-ajab-sas-ke-gajab-bahuriya-kalpana-patowary-singing-win-hearts-12486299",
-                "source": "NDTV India",
-                "date": "2026-12-19T06:57:13Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Aaradhya Bachchan Ziva Dhoni Taimur Jeh Transformation: बड़े हो गए धोनी-ऐश्वर्या-करीना के बच्चे, मम्मी जितनी लंबी हुईं आराध्या बच्चन, जीवा धोनी-तैमूर-जेह का बदला लुक",
-                "desc": "वक्त इतनी तेजी से बीत रहा है कि पता ही नहीं चलता. इसी बीच स्टारकिड्स भी तेजी से बड़े हो रहे हैं और उनका लुक भी काफी बदल चुका है. हाल ही में धीरूभाई अंबानी इंटरनेशनल स्कूल के एनुअल डे पर स्टारकिड्स नया अंदाज देख हर कोई हैरान रह गया.",
-                "image": "https://akm-img-a-in.tosshub.com/aajtak/images/photo_gallery/202612/6b26106bd000e-aaradhya-bachchan-ms-dhoni-sakshi-daughter-ziva-transformation-190442677-16x9.jpg",
-                "url": "https://www.aajtak.in/entertainment/bollywood-news/photo/aishwarya-rai-aaradhya-bachchan-ms-dhoni-sakshi-daughter-ziva-transformation-kareena-kapoor-saif-ali-khan-taimur-jeh-new-look-tmovf-2725552-2026-12-19",
-                "source": "AajTak",
-                "date": "2026-12-19T06:42:05Z",
-                "priority": "STANDARD"
             }
         ],
         "sports": [
+            {
+                "title": "'गलत लोगों के साथ...', ग्लेन फिलिप्स ने किया खुलासा, क्यों ठुकराया PSL का ऑफर?",
+                "desc": "न्यूजीलैंड के ऑलराउंडर ग्लेन फिलिप्स ने संकेत दिया कि पाकिस्तान सुपर लीग से उन्हें भी आकर्षक प्रस्ताव मिले. उन्होंने साफ किया कि वह गुजरात टाइटंस को धोखा नहीं देंगे, जिन्होंने उन्हें रिटेन किया.",
+                "image": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/20/eef6f481e1ec53b66885f7e597edcd8b17977885139991212_original.jpg?impolicy=abp_cdn&imwidth=1200",
+                "url": "https://www.abplive.com/sports/cricket/glenn-phillips-has-hinted-at-receiving-offer-from-pakistan-super-league-3229696",
+                "source": "ABP News",
+                "date": "2026-12-20T17:55:44Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "'आपका योदगान बहुत बड़ा रहा', टीम इंडिया के सदस्य की विदाई पर भावुक हुए हेड कोच गौतम गंभीर",
+                "desc": "हेड कोच गौतम गंभीर ने भारतीय टीम के हेड फिजियोथेरेपिस्ट कमलेश जैन को भावुक विदाई दी, उनके साढ़े चार साल के शानदार योगदान की सराहना की।\nकमलेश जैन भी इस दौरान भावुक हुए और उन्होंने खिलाड़ी के रूप में असफल होने के बाद भी खेल से जुड़े रहने की अपनी यात्रा साझा की।",
+                "image": "https://www.jagranimages.com/images/2026/12/20/template/image/Gautam-Gambhir-1797785937212_v.webp",
+                "url": "https://www.jagran.com/cricket/apni-baat-gautam-gambhir-gets-emotional-bidding-farewell-to-physio-kamlesh-jain-recalls-kkr-days-40475599.html",
+                "source": "Jagran",
+                "date": "2026-12-20T17:02:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "IPL रजिस्ट्रेशन के बाद PSL का रुख पड़ा भारी? श्रीलंका क्रिकेट ला रहा सख्त NOC नीति, अब नहीं चलेगी मनमानी",
+                "desc": "श्रीलंका क्रिकेट अपने खिलाड़ियों को लेकर विदेशी टी20 लीग में हिस्सा लेने के लिए एक नई नीति लाने जा रहा है। श्रीलंका क्रिकेट की कोशिश इस नई नीति को लाने के पीछे यह रोकना है कि खिलाड़ी ऑक्शन के लिए रजिस्ट्रेशन कराने के बाद टूर्नामेंट से अपना नाम वापस न लें।",
+                "image": "https://resize.indiatv.in/resize/newbucket/1200_-/2026/12/sri-lanka-cricket-team-8-1797781706.jpg",
+                "url": "https://www.indiatv.in/sports/cricket/did-opting-for-the-psl-after-registering-for-the-ipl-prove-costly-sri-lanka-cricket-is-introducing-a-strict-noc-policy-no-more-doing-as-one-pleases-2026-12-20-1260732",
+                "source": "India TV Hindi",
+                "date": "2026-12-20T16:04:54Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "साउथ अफ्रीका की हार से WTC 2025-27 की प्वाइंट्स टेबल में मची हलचल, फाइनल में पहुंचने की रेस हुई रोमांचक",
+                "desc": "साउथ अफ्रीका की टीम को अपने घर पर इंग्लैंड के खिलाफ खेली जा रही तीन मैचों की टेस्ट सीरीज के पहले मुकाबले में 218 रनों की बड़ी हार का सामना करना पड़ा है। इसी के साथ WTC 2025-27 की प्वाइंट्स टेबल में उनकी नंबर-1 की कुर्सी पर अब खतरा मंडरा रहा है।",
+                "image": "https://resize.indiatv.in/resize/newbucket/1200_-/2026/12/south-africa-vs-england-1797779440.jpg",
+                "url": "https://www.indiatv.in/sports/cricket/south-africa-defeat-shakes-up-the-wtc-2025-27-points-table-making-the-race-to-reach-the-final-an-exciting-one-2026-12-20-1260728",
+                "source": "India TV Hindi",
+                "date": "2026-12-20T15:29:19Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "218 रन से जीतकर इंग्लैंड ने मारी छलांग, भारत के सिर पर मंडराया खतरा? WTC में साउथ अफ्रीका अब भी नंबर-1",
+                "desc": "इंग्लैंड ने साउथ अफ्रीका को 551 रन का टारगेट दिया था. चौथी पारी में इतने रन बनाना किसी भी टीम के लिए आसान नहीं होता. हालांकि, साउथ अफ्रीकी बल्लेबाजों ने टारगेट के आस पास आने की कोशिश की, लेकिन वह जीत हासिल करने में नाकाम रहे.",
+                "image": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b27efad4ef88-england-players-200931714-16x9.jpg",
+                "url": "https://www.aajtak.in/sports/cricket/story/updated-wtc-points-table-after-englands-thumping-win-over-south-africa-in-1st-test-aksp-dskc-2726786-2026-12-20",
+                "source": "AajTak",
+                "date": "2026-12-20T15:28:24Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "नामीबिया और यूएई ने विश्व कप 2027 के क्वालीफायर का कटाया टिकट, नेपाल ने भी बनाई जगह",
+                "desc": "संयुक्त अरब अमीरात यूएई ने नामीबिया को 21 रनों से हराकर आईसीसी पुरुष क्रिकेट विश्व कप क्वालीफायर में अपनी जगह पक्की कर ली। हार के बावजूद नामीबिया ने भी विश्व कप क्वालीफायर के लिए क्वालीफाई कर लिया, जिसमें नेपाल पहले ही शामिल था।",
+                "image": "https://www.jagranimages.com/images/2026/12/20/template/image/UAE-vs-Namibia-1797780055565_v.webp",
+                "url": "https://www.jagran.com/cricket/match-report-uae-book-2027-world-cup-qualifier-berth-after-defending-228-against-namibia-in-nepal-40475530.html",
+                "source": "Jagran",
+                "date": "2026-12-20T15:24:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "इशान किशन हैं रैना से पीछे, श्रेयस टॉप-5 में, रोहित टॉप पर; श्रीलंका के खिलाफ T20I में सबसे ज्यादा रन बनाने वाले टॉप-8 भारतीय",
+                "desc": "श्रीलंका के खिलाफ टी20आई में भारत की तरफ से सबसे ज्यादा रन बनाने का रिकॉर्ड इस वक्त रोहित शर्मा के नाम पर दर्ज है जिन्होंने इस टीम के खिलाफ 19 मैचों में 411 रन बनाए थे जबकि दूसरे नंबर पर 12 मैचों में 375 रन बनाने वाले शिखर धवन मौजूद हैं।",
+                "image": "https://images.jansatta.com/2026/12/IshanSuryakumar2.jpg",
+                "url": "https://www.jansatta.com/khel/ishan-kishan-behind-suresh-raina-shreyas-iyer-on-5th-position-rohit-on-top-most-runs-in-t20i-for-india-vs-sri-lanka-ind-vs-sl/4826436/",
+                "source": "Jansatta",
+                "date": "2026-12-20T14:43:59Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "पिछले साल हुई थी इंगेजमेंट, अब केकेआर के स्टार खिलाड़ी को तोड़ना पड़ा रिश्ता, सोशल मीडिया पर लिखा भावुक पोस्ट",
+                "desc": "Vaibhav Arora Seperation: केकेआर के तेज गेंदबाज वैभव अरोड़ा ने बताया कि वेदिका के साथ उनका रोका जून 2026 में आपसी सहमति से रद्द हो गया था और अब दोनों अलग हो चुके हैं।",
+                "image": "https://static.langimg.com/nbt/thumb/136898214/vaibhav-arora.jpg?imgsize=455177&width=1600&height=900&resizemode=75",
+                "url": "https://navbharattimes.indiatimes.com/sports/cricket/cricket-news/kkr-pacer-vaibhav-arora-confirms-mutual-split-after-june-roka-called-off/articleshow/136896303.cms",
+                "source": "Navbharat Times",
+                "date": "2026-12-20T14:29:53Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "वैभव सूर्यवंशी बाहर, सूरज कश्यप कप्तान; विजय हजारे ट्रॉफी 2026-27 के चौथे मैच के लिए बदल गई बिहार की टीम",
+                "desc": "वैभव सूर्यवंशी ने बिहार की कप्तानी विजय हजारे ट्रॉफी टूर्नामेंट 2026-27 के पहले तीन मैचों में की थी, लेकिन टीम को किसी भी मैच में जीत नहीं मिली और ये टीम ग्रुप ए की अंकतालिका में अब तक खाता भी नहीं खोल पाई है।",
+                "image": "https://images.jansatta.com/2026/12/Vaibhav93-1.jpg",
+                "url": "https://www.jansatta.com/khel/vaibhav-sooryavanshi-out-suraj-kashyap-captainj-bihar-team-for-4th-match-vs-madhya-pradesh-vijay-hazare-trophy-2026-27/4826409/",
+                "source": "Jansatta",
+                "date": "2026-12-20T13:49:26Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "मोहसिन नकवी की फिर हुई बेइज्जती! भारत ने जीता U19 एशिया कप, लेकिन उनके हाथों ट्रॉफी लेने से किया इनकार",
+                "desc": "Asia Cup Trophy Controversy: भारत ने श्रीलंका को 65 रन से हराकर अंडर-19 महिला एशिया कप 2026 जीता। लेकिन मोहसिन नकवी से ट्रॉफी लेने से इनकार के बाद विवाद खड़ा हो गया।",
+                "image": "https://media.assettype.com/navbharatlive%2F2026-12-20%2Fk0ys7zkm%2FAsia-Cup-Trophy-Controversy.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+                "url": "https://navbharatlive.com/sports/cricket/india-u19-women-asia-cup-2026-trophy-controversy-mohsin-naqvi-ars24",
+                "source": "Navbharat Live",
+                "date": "2026-12-20T13:49:19Z",
+                "priority": "STANDARD"
+            },
             {
                 "title": "शुभमन गिल नंबर 1, रोहित शर्मा से आगे वीरेंद्र सहवाग; वनडे में सबसे बड़ी पारी खेलने वाले टॉप-7 भारतीय कप्तान",
                 "desc": "वनडे क्रिकेट में भारत की तरफ से बतौर कप्तान सबसे बड़ी पारी खेलने वाले बल्लेबाजों की लिस्ट में शुभमन गिल पहले नंबर पर हैं तो वहीं इस लिस्ट में रोहित शर्मा से आगे वीरेंद्र सहवाग हैं।",
@@ -2076,101 +2166,101 @@
                 "source": "AajTak",
                 "date": "2026-12-19T12:12:47Z",
                 "priority": "STANDARD"
-            },
-            {
-                "title": "IND vs SL: अंपायर के पास जाकर ये क्या कर बैठे विराट कोहली? लाइव मैच में डांस मूव वायरल, फैन्स ने लिए जमकर मजे",
-                "desc": "श्रीलंका के खिलाफ तीसरे वनडे मैच के दौरान मैदान पर विराट कोहली मस्ती भरे अंदाज में नजर आए. लाइव मैच के दौरान विराट कोहली ने अंपायर के पास जाकर कुछ ऐसा किया जिसका वीडियो सोशल मीडिया पर वायरल हो गया.",
-                "image": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b266d5330521-ind-vs-sl-3rd-odi-virat-kohli-19410659-16x9.jpg",
-                "url": "https://www.aajtak.in/sports/cricket/story/ind-vs-sl-3rd-odi-virat-kohli-shoulder-shrug-dance-move-while-chatting-with-umpire-in-ahmedabad-aksp-dskc-2725867-2026-12-19",
-                "source": "AajTak",
-                "date": "2026-12-19T11:41:13Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "IPL के 20वें सीजन को खास बनाना चाहती है BCCI: रेट्रो जर्सी पहन सकती हैं टीमें; जनवरी में 10 फ्रेंचाइजी के साथ मीटिंग संभव - BCCI IPL Franchise Meeting 2027",
-                "desc": "BCCI plans IPL 2027 season 20th anniversary celebration with franchise owners meeting. Latest Updates. BCCI और IPL फ्रेंचाइजी के मालिकों के बीच जनवरी 2027 के आखिर में बैठक हो सकती है। इसमें IPL के 20 साल पूरे होने के मौके पर अगले सीजन को खास बनाने की योजनाओं पर चर्चा होगी।",
-                "image": "https://images.bhaskarassets.com/thumb/730x0/web2images/521/2026/12/19/the-bcci-is-preparing-a-documentary-marking-20-yea_1797680400730.jpg",
-                "url": "https://www.bhaskar.com/g/sports/cricket/news/bcci-ipl-franchise-meeting-2027-season-retro-jersey-planning-140035660.html",
-                "source": "Dainik Bhaskar",
-                "date": "2026-12-19T11:40:19Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "ज्वाला गुट्टा ने खोली भारतीय बैडमिंटन की जमीनी हकीकत, बोलीं, बेंच स्ट्रैंथ की कमी सबसे बड़ी चुनौती",
-                "desc": "भारतीय बैडमिंटन की पूर्व स्टार खिलाड़ी ज्वाला गुट्टा ने सिस्टम की कमियों पर खुलकर अपनी बात रखी है. ज्वाला के मुताबिक भारत में जमीनी स्तर पर खिलाड़ियों को सही अवसर और समर्थन नहीं मिल पाता, जिसकी वजह से नए खिलाड़ियों को लाने की बड़ी चुनौती है.",
-                "image": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b2665e1b3813-badminton-player-jwala-gutta-190920506-16x9.jpg",
-                "url": "https://www.aajtak.in/sports/news/story/badminton-player-jwala-gutta-participant-at-the-india-today-telangana-roundtable-in-hyderabad-aksp-dskc-2725857-2026-12-19",
-                "source": "AajTak",
-                "date": "2026-12-19T11:13:24Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "पहले ही टीम में जगह को लेकर सवाल, अब हाथों से छोड़ दिया लड्डू कैच, मोहम्मद सिराज की यह गलती कैसे होगी माफ",
-                "desc": "Mohammed Siraj Drop Catch: तीसरे वनडे में रविंद्र जडेजा की गेंद पर पथुम निसांका (33) का कैच छोड़ने के दौरान मोहम्मद सिराज को चोट भी लग गई।",
-                "image": "https://static.langimg.com/nbt/thumb/136874574/mohammed-siraj-1.jpg?imgsize=263357&width=1600&height=900&resizemode=75",
-                "url": "https://navbharattimes.indiatimes.com/sports/cricket/cricket-news/mohammed-siraj-drops-pathum-nissanka-off-ravindra-jadeja-in-3rd-odi-against-sri-lanka/articleshow/136874149.cms",
-                "source": "Navbharat Times",
-                "date": "2026-12-19T10:48:14Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "ट्रेविस हेड के 151 रन, जोश इंग्लिस शतक से चूके, ऑस्ट्रेलिया 363 पर आउट, न्यूजीलैंड के पास 46 रनों की बढ़त",
-                "desc": "न्यूजीलैंड ने अपनी पहली पारी में 384 रन बनाए, जिसके जवाब में ऑस्ट्रेलिया की पूरी टीम 363 रन पर सिमट गई। इस तरह न्यूजीलैंड को 21 रनों की बढ़त मिल गई। अपनी दूसरी पारी में, न्यूजीलैंड ने बिना किसी नुकसान के 25 रन बना लिए हैं। न्यूजीलैंड के पास कुल 46 रनों की बढ़त है।",
-                "image": "https://images.jansatta.com/2026/12/Aus-vs-NZ-2nd-Test-Travis-Head.jpg",
-                "url": "https://www.jansatta.com/khel/travis-head-151-josh-inglis-misses-century-australia-bowled-out-for-363-new-zealand-holds-46-run-lead/4825336/",
-                "source": "Jansatta",
-                "date": "2026-12-19T10:44:52Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "यशस्वी जायसवाल का शतक, सरफराज खान ने बनाए 91 रन; मुंबई को मिली जीत, शार्दुल, मुशीर ने झटके विकेट",
-                "desc": "मुंबई ने यशस्वी जायसवाल की शतकीय पारी के दम पर झारखंड की टीम को 7 विकेट से हरा दिया। मुंबई की तरफ से शार्दुल ठाकुर और मुशीर खान ने अच्छी गेंदबाजी भी की।",
-                "image": "https://images.jansatta.com/2026/12/YashasviJaiswal8.jpg",
-                "url": "https://www.jansatta.com/khel/yashasvi-jaiswal-hundred-sarfaraz-khan-scored-91-runs-shivam-dube-shardul-thakur-musheer-khan-mumbai-beat-jharkhand-vijay-hazare-trophy-2026-27-vht/4825339/",
-                "source": "Jansatta",
-                "date": "2026-12-19T10:32:55Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Vaibhav Arora Breakup: शाहरुख की टीम के इस क्रिकेटर का हुआ ब्रेकअप, शेयर किया इमोशनल नोट",
-                "desc": "वैभव अरोड़ा ने अब तक 43 आईपीएल मैचों में 47 विकेट लिए हैं. उनका सर्वश्रेष्ठ प्रदर्शन 27 रन देकर तीन विकेट रहा है. फर्स्ट क्लास क्रिकेट में उनके नाम पर 32 मैचों में 108 विकेट दर्ज हैं. जबकि 29 लिस्ट-ए मैचों में वैभव ने 45 विकेट हासिल किए हैं.",
-                "image": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b265ce163947-vaibhav-arora-193056221-16x9.excehxi9dg73bzqtjgtlkgcvhqmqw-kmmkuij3xeta0",
-                "url": "https://www.aajtak.in/sports/cricket/story/kkr-pacer-vaibhav-arora-calls-off-roka-ceremony-with-fiancee-vedika-confirms-breakup-on-instagram-tspoa-dskc-2725800-2026-12-19",
-                "source": "AajTak",
-                "date": "2026-12-19T10:32:11Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Andhra vs Bihar: वैभव सूर्यवंशी की कप्तानी में बिहार की लगातार तीसरी हार, पीयूष और बिपिन सौरभ का शतक बेकार",
-                "desc": "Andhra vs Bihar: आंध्र प्रदेश ने पहले बल्लेबाजी करते हुए 375 रन बनाए. जवाब में बिहार की टीम 286 रन ही बना करी और मुकाबले को 89 रन से गंवा दिया",
-                "image": "https://wpmedia.prabhatkhabar.com/uploads/2026/12/14/1797253973213/sizes/vaibhav-sooryavanshi-bihar-e65aa6-hero.webp",
-                "url": "https://www.prabhatkhabar.com/sports/andhra-vs-bihar-live-score-vijay-hazare-trophy-match-no-45-scorecard-update-in-hindi-from-rajkot",
-                "source": "Prabhat Khabar",
-                "date": "2026-12-19T10:25:44Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Japrit Bumrah: बुमराह ने एक ओवर में पलट दिया मैच का रुख, शेर की तरह खेल रही श्रीलंकाई टीम बन गई गीदड़",
-                "desc": "IND vs SL: भारत और श्रीलंका के बीच वनडे सीरीज के तीसरे मुकाबले में जसप्रीत बुमराह ने एक ही ओवर में 2 विकेट लिए और कोई रन भी नहीं दिया। उनके शानदार ओवर के दम पर टीम इंडिया ने मैच में जोरदार वापसी की।",
-                "image": "https://static.langimg.com/nbt/thumb/136873941/jasprit-bumrah.jpg?imgsize=486271&width=1600&height=900&resizemode=75",
-                "url": "https://navbharattimes.indiatimes.com/sports/cricket/cricket-news/ind-vs-sl-3rd-odi-jasprit-bumrah-changed-match-double-wicket-medan-over/articleshow/136873877.cms",
-                "source": "Navbharat Times",
-                "date": "2026-12-19T10:15:48Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "रिंकू सिंह की फिफ्टी, आर्यन जुयाल-प्रियम गर्ग के शतक; यूपी को मिली 179 रन से जीत, भुवनेश्वर-कार्तिक ने लिए 3-3 विकेट",
-                "desc": "करन शर्मा की कप्तानी में यूपी ने पुडुचेरी को 179 रन के बड़े अंतर से हराया। यूपी के लिए रिंकू सिंह ने अर्धशतकीय पारी खेली जबकि आर्यन जुयाल-प्रियम गर्ग ने शतक लगाया।",
-                "image": "https://images.jansatta.com/2026/12/RinkuSingh27.jpg",
-                "url": "https://www.jansatta.com/khel/rinku-singh-fifty-priyam-garg-aryan-juyal-hundred-bhuvneshwar-kumar-kartik-tyagi-took-3-wickets-uttar-pradesh-beat-puducherry-vijay-hazare-trophy-2026-27/4825314/",
-                "source": "Jansatta",
-                "date": "2026-12-19T10:12:18Z",
-                "priority": "STANDARD"
             }
         ]
     },
     "en": {
         "general": [
+            {
+                "title": "College Football Playoff grades: BYU earns 'A' mark, Tennessee gets 'C-' in 2026 first round report card",
+                "desc": "Handing out grades for the eight teams in action during the first round of the 2026 College Football Playoff",
+                "image": "https://sportshub.cbsistatic.com/i/r/2026/12/20/40652f69-c6d1-4de3-974d-607c6003917c/thumbnail/1200x675/668473cbe396facd5b3dd0edbbb686b5/byu-grades.png",
+                "url": "https://www.cbssports.com/college-football/news/college-football-playoff-grades-first-round-2026-each-team/",
+                "source": "CBS Sports",
+                "date": "2026-12-20T19:31:27Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Sen. Kennedy says Lutnick is \"good at dodging\" on Nvidia, but he needs to \"tell us what's going on\"",
+                "desc": "GOP Sen. John Kennedy of Louisiana said that lawmakers need answers from Commerce Secretary Howard Lutnick after his Senate hearing last week.",
+                "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/20/15264a24-53e7-4f34-8e7e-b2766aa29beb/thumbnail/1200x630/3945441bf09b00ab50d03f5f5a541cb8/1797788858239.png",
+                "url": "https://www.cbsnews.com/news/john-kennedy-nividia-howard-lutnick-testimony-senate/",
+                "source": "CBS News",
+                "date": "2026-12-20T19:08:15Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "'RHOBH' star Bozoma Saint John hospitalized with 'severe' injuries after 'devastating' fall at hotel",
+                "desc": "\"RHOBH\" star Bozoma \"Boz\" Saint John has been hospitalized with \"severe\" injuries after suffering a \"devastating\" fall at a hotel while on her honeymoon.",
+                "image": "https://pagesix.com/wp-content/uploads/sites/3/2026/12/152764888.jpg?quality=75&strip=all&w=1200",
+                "url": "https://pagesix.com/2026/12/20/celebrity-news/rhobh-star-bozoma-saint-john-hospitalized-with-severe-injuries-after-falling-from-hotel-balcony/",
+                "source": "Page Six",
+                "date": "2026-12-20T18:44:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Trump claims US report on election fraud and foreign interference submitted",
+                "desc": "Trump says report ‘will be declassified at ​the ​appropriate ⁠time’ without giving further ⁠details",
+                "image": "https://i.guim.co.uk/img/media/7d6653e7f62633b4b580f73a9916cd4de5d79a0c/369_0_6139_4912/master/6139.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=4db05ad5128016fcb1a69aed56a6fa97",
+                "url": "https://www.theguardian.com/us-news/2026/dec/20/trump-report-election-fraud-interference",
+                "source": "The Guardian",
+                "date": "2026-12-20T18:41:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "CFP winners and losers of playoff first round include Iowa, Miami",
+                "desc": "The were thrilling finishes and a blowout in the first round of the College Football Playoff. A look at the highs and lows in our winners and losers.",
+                "image": "https://www.usatoday.com/gcdn/authoring/authoring-images/2026/12/20/USAT/93318075007-20261219-t-204427-z-1868318329-mt-1-usatoday-30627673-rtrmadp-3-ncaafootballcfpnationalplayofffirstroundiowaattennessee.JPG?crop=3648,2052,x0,y548&width=3200&height=1800&format=pjpg&auto=webp",
+                "url": "https://www.usatoday.com/story/sports/ncaaf/2026/12/20/cfp-first-round-winners-losers-college-football-iowa-miami/93317682007/",
+                "source": "USA Today",
+                "date": "2026-12-20T18:39:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Senate passes chip export control legislation, sends package to House",
+                "desc": "The US Senate approved a package of export control legislation in a fast-track process early Sunday.",
+                "image": "https://s.yimg.com/lo/mysterio/api/84f1c686bb0f4a9be55781707442d6c5282a43a676ae35085e7495c76e0d10b9/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2F76ace88c-2cbc-4f47-bf50-f957aa33f42f_39d2a952e68f86891e22833f9fc83d857363b6c00ab14413677cdb0f3f432321.jpg",
+                "url": "https://finance.yahoo.com/markets/article/senate-passes-chip-export-control-legislation-sends-package-to-house-162220496.html",
+                "source": "Yahoo Finance",
+                "date": "2026-12-20T18:31:45Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Senate approves spy authority while defense bill falls short in final sprint",
+                "desc": "The Senate approved the reauthorization of a key spy authority, while failing to advance a defense policy bill in a marathon overnight session to finalize their work for the year.",
+                "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/20/99759679-93fc-4f22-b2d9-691dcdc7864f/thumbnail/1200x630/582fcd317cc3f16c1d725eee0f9231cb/gettyimages-2309956974.jpg",
+                "url": "https://www.cbsnews.com/news/senate-fisa-ndaa-iran-war/",
+                "source": "CBS News",
+                "date": "2026-12-20T18:30:19Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "A storm sweeping the country could disrupt Christmas travel",
+                "desc": "Millions of people traveling for the holidays could run into trouble as a storm sweeps across the central and eastern US early next week, bringing a mix of severe thunderstorms, heavy snow and rain just as the Christmas travel rush gets underway.",
+                "image": "https://media.cnn.com/api/v1/images/stellar/prod/web-rain-and-snow-accum-euro-1219.png?c=16x9&q=w_800,c_fill",
+                "url": "https://www.cnn.com/2026/12/20/weather/a-storm-sweeping-the-country-could-disrupt-christmas-travel-climate",
+                "source": "CNN",
+                "date": "2026-12-20T18:01:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Transcript: Sen. John Kennedy on \"Face the Nation with Margaret Brennan,\" Dec. 20, 2026",
+                "desc": "The following is the transcript of the interview with Sen. John Kennedy, Republican of Louisiana, that aired on \"Face the Nation with Margaret Brennan\" on Dec. 20, 2026.",
+                "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/20/15264a24-53e7-4f34-8e7e-b2766aa29beb/thumbnail/1200x630/3945441bf09b00ab50d03f5f5a541cb8/1797788858239.png",
+                "url": "https://www.cbsnews.com/news/john-kennedy-louisiana-republican-face-the-nation-transcript-12-20-2026/",
+                "source": "CBS News",
+                "date": "2026-12-20T17:50:14Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Transcript: Scott Gottlieb on \"Face the Nation with Margaret Brennan,\" Dec. 20, 2026",
+                "desc": "The following is the transcript of the interview with Dr. Scott Gottlieb, who is on the boards of Pfizer and UnitedHealthCare, that aired on \"Face the Nation with Margaret Brennan\" on Dec. 20, 2026.",
+                "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/20/7a7d2936-7694-45ad-a13e-c11540394b87/thumbnail/1200x630/cf18bc71a476bbd889b38d49e67d064e/1797788568530.png",
+                "url": "https://www.cbsnews.com/news/scott-gottlieb-face-the-nation-transcript-12-20-2026/",
+                "source": "CBS News",
+                "date": "2026-12-20T17:43:00Z",
+                "priority": "STANDARD"
+            },
             {
                 "title": "Iran bans GTA VI over drug use, sexual content and ‘unconventional relationships’",
                 "desc": "Iran on Sunday banned the sale and distribution of the “Grand Theft Auto VI” game following a similar move from neighboring Iraq, with the country’s gaming regulator citing concerns over drug and alcohol use among other issues.",
@@ -2620,99 +2710,99 @@
                 "source": "USA Today",
                 "date": "2026-12-19T14:42:00Z",
                 "priority": "STANDARD"
-            },
-            {
-                "title": "Top 25 And 1: Kansas' Tyran Stokes takes center stage as the CBS Sports Classic tips off inside MSG",
-                "desc": "The Jayhawks are No. 11 in Saturday's Top 25 & 1, while Texas keeps a hold on the No. 1 spot. Third-ranked LSU defeated previously undefeated High Point on Friday night",
-                "image": "https://sportshub.cbsistatic.com/i/r/2026/12/19/451b583e-5c42-4f9d-9478-15b91342dbc6/thumbnail/1200x675/ad5e7102569d3b2e5c7d4fbd88556f60/kansas-rankings.png",
-                "url": "https://www.cbssports.com/college-basketball/news/college-basketball-rankings-kansas-tyran-stokes-cbs-sports-classic-top-25-and-1/",
-                "source": "CBS Sports",
-                "date": "2026-12-19T14:39:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Amazon’s Super Saturday sale starts today: Score last-minute Christmas deals from Apple, Yeti, Ugg, Ninja, Columbia and more",
-                "desc": "Spotted: An adorable Lego build, snuggly Ugg throw and more gift-worthy markdowns that should arrive in time.",
-                "image": "https://s.yimg.com/lo/mysterio/api/b535a46e8ac65882cbac86b7b442de420a4a34b45de61fd75e18982c142b40a8/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Feffccca5-35f5-44bd-bf65-d00dc37fbe6a",
-                "url": "https://shopping.yahoo.com/deals/article/amazons-super-saturday-sale-starts-today-score-last-minute-christmas-deals-from-apple-yeti-ugg-ninja-columbia-and-more-140731664.html",
-                "source": "Yahoo",
-                "date": "2026-12-19T14:07:31Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
-                "desc": "Rtings found multiple references to its tests in the firmware of TVs from companies including Hisense, LG, Samsung, and TCL. Most look innocuous.﻿",
-                "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/rtings-firmware-featured.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-                "url": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
-                "source": "The Verge",
-                "date": "2026-12-19T14:00:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "How to Watch Bears vs. Bills: TV Channel, Live Stream, Time",
-                "desc": "Bears vs. Bills kicks off Saturday, Dec. 19, at 8:20 p.m. ET on CBS. Get the streaming info and players to watch for this game in Orchard Park.",
-                "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/e005d0788c36774ca3fa0ea04771130332914e88851c0c87e8f6609c544b829e.png?ve=1&tl=1",
-                "url": "https://www.foxsports.com/stories/nfl/how-to-watch-bears-vs-bills-tv-channel-live-stream-time-dec-19-2026",
-                "source": "FOX Sports",
-                "date": "2026-12-19T13:53:04Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Quiet quitting? In Congress, lawmakers grab Kleenex and cry",
-                "desc": "Once a political weakness, both Republicans and Democrats are crying during their tearful farewells after the \"Bluenami.\"",
-                "image": "https://www.usatoday.com/gcdn/authoring/authoring-images/2026/12/19/USAT/93308612007-screenshot-20261219-082259-1.png?crop=572,323,x0,y71&width=572&height=323&format=pjpg&auto=webp",
-                "url": "https://www.usatoday.com/story/news/politics/2026/12/19/congress-jon-husted-jasmine-crockett-politicians-crying/93269854007/",
-                "source": "USA Today",
-                "date": "2026-12-19T13:47:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "France deploys police nationwide ahead of cost-of-living protests",
-                "desc": "Interior Ministry bans protests in key cities following October 17 clashes and looting incidents.",
-                "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2674d30a74-1797682387.jpg?resize=1920%2C1440",
-                "url": "https://www.aljazeera.com/news/2026/12/19/france-deploys-police-nationwide-ahead-of-cost-of-living-protests",
-                "source": "Al Jazeera",
-                "date": "2026-12-19T13:30:06Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "BYU dethrones Indiana in CFP opener dominated by Bear Bachmeier",
-                "desc": "There will be a new national champion in college football after Brigham Young defeated Indiana in the first round of the CFP",
-                "image": "https://www.usatoday.com/gcdn/authoring/authoring-images/2026/12/19/USAT/93305433007-20261218-t-233338-z-1899523683-mt-1-usatoday-30622136-rtrmadp-3-ncaafootballcfpnationalplayofffirstroundindianaatbrighamyoung.JPG?crop=2487,1399,x25,y223&width=2487&height=1399&format=pjpg&auto=webp",
-                "url": "https://www.usatoday.com/story/sports/ncaaf/2026/12/18/byu-indiana-cfp-bear-bachmeier/93303095007/",
-                "source": "USA Today",
-                "date": "2026-12-19T13:18:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "El Niño's grip on winter weather is tightening",
-                "desc": "Forecasters are offering an early look at the new year's weather. Expect the unexpected as El Niño sends a mixed bag of wintry chaos.",
-                "image": "https://www.usatoday.com/gcdn/authoring/authoring-images/2026/12/17/USAT/93284114007-off-01-prcp.gif?crop=3297,1854,x0,y30&width=3200&height=1800&format=pjpg&auto=webp",
-                "url": "https://www.usatoday.com/story/news/weather/2026/12/19/el-nino-winter-weather-forecast/93277991007/",
-                "source": "USA Today",
-                "date": "2026-12-19T13:16:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Nick Cannon asks his twins if there’s ‘a chance’ that Mariah Carey would take him back on new reality show",
-                "desc": "Moroccan and Monroe, 15, became breakout stars of “Raising the Cannons.”",
-                "image": "https://s.yimg.com/lo/mysterio/api/cee363a47168cb6a41832336f6502c7ccbb9b6a2a7478bea8650f8eb99aaa395/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fentertainment_weekly_785%2F395b155712b68d937ea2ca7788041b7f.jpg",
-                "url": "https://uk.news.yahoo.com/nick-cannon-asks-twins-chance-131500483.html",
-                "source": "Yahoo News UK",
-                "date": "2026-12-19T13:15:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "SpaceX rocket launch rumbles early Saturday on Amazon Leo delivery",
-                "desc": "A SpaceX Falcon 9 launch occurred 6:18 a.m. Dec. 19 on an Amazon Leo satellite delivery. The rocket finally left the pad after multiple weather delays.",
-                "image": "https://www.floridatoday.com/gcdn/authoring/authoring-images/2026/12/19/PBRE/93308222007-space-x-amazon-leo-launch.jpg?crop=4534,2550,x0,y0&width=3200&height=1800&format=pjpg&auto=webp",
-                "url": "https://www.floridatoday.com/story/tech/science/space/spacex/2026/12/18/spacex-rocket-launch-from-cape-canaveral-to-ring-in-weekend--live/93292321007/",
-                "source": "Florida Today",
-                "date": "2026-12-19T11:20:37Z",
-                "priority": "STANDARD"
             }
         ],
         "business": [
+            {
+                "title": "testing incident affecting Washington, DC customers”",
+                "desc": "Douglas writes: \"DC Area friends, anyone else get their credit cards hit with fraudulent attempted transactions last night? This was deeply unpleasant to wake up to today.\" and \"Dear PoPville, PSA me, my husband, and three of our friends had fraudulent charges of $0.01 from Solace Outpost between 12:30am and 1:30am last night. Wanted to",
+                "image": "https://www.popville.com/wp-content/uploads/2026/12/IMG_7674.jpeg",
+                "url": "https://www.popville.com/2026/12/urgent-tip-suspected-multi-merchant-credit-card-testing-incident-affecting-washington-dc-customers/",
+                "source": "PoPville",
+                "date": "2026-12-20T19:24:48Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Gas prices fall to $3.34, lowest since March as Christmas travel begins",
+                "desc": "Gas prices fell to a national average of $3.34 for regular gasoline, AAA reports and the White House hails, the lowest since early March as holiday travel gets underway.",
+                "image": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/09/0/0/gas-station-texas.jpg?ve=1&tl=1",
+                "url": "https://www.foxbusiness.com/economy/gas-prices-drop-3-34-gallon-lowest-since-march-white-house-memo-hails",
+                "source": "Fox Business",
+                "date": "2026-12-20T19:20:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Elon Musk joins Trump's former AI czar in slamming Warren Buffett's will. His wife and kids got 0.1% of his $160B riches",
+                "desc": "David Sacks says Buffett gave to charity so the press would leave him alone, or to win a glowing obituary. Musk agreed. Buffett’s son says the money was always meant to go back to society. Here’s what each side says, and what the will actually says.",
+                "image": "https://s.yimg.com/lo/mysterio/api/354fd1d616b74e5c7bb2948dd6e4f63d5319e8e741239d924b7adec384f5d655/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmoneywise_327%2F5b7c299521bf235923b6d9d94db51056.jpg",
+                "url": "https://finance.yahoo.com/technology/ai/articles/elon-musk-joins-trumps-former-191500225.html",
+                "source": "Yahoo Finance",
+                "date": "2026-12-20T19:15:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "The half-mile of hell plaguing SoCal’s $1.3B ultra-luxe new airport: ‘Shocked to see it’",
+                "desc": "For some fliers the surprising squalor is one of the first things they see after walking through the new luxurious air terminal.",
+                "image": "https://s.yimg.com/lo/mysterio/api/d158716d2229e743260abe9d6d305ed9e1b67fa9cda95b440d55c3a65d364d0e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcalifornia_post_772%2F6fe266e0e2917c32bfeaddc0731ffff7.jpg",
+                "url": "https://www.yahoo.com/news/us/articles/half-mile-hell-plaguing-socal-190000819.html",
+                "source": "Yahoo",
+                "date": "2026-12-20T19:00:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "LA trash-filled RVs plague Metrolink path to Burbank Airport",
+                "desc": "Ahead of the Thanksgiving rush, trash-piled RVs on LA’s side of Cohasset Street are rattling travelers walking from the train to the new Burbank Airport.",
+                "image": "https://nypost.com/wp-content/uploads/sites/2/2026/11/newspress-collage-w5srtamfa-1795641867978.jpg?quality=75&strip=all&1795623920&w=1200",
+                "url": "https://nypost.com/2026/12/20/us-news/filthy-la-homeless-rvs-line-metrolink-walk-to-new-1-3b-burbank-airport-terminal/",
+                "source": "New York Post",
+                "date": "2026-12-20T19:00:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Apple settlement could pay iPhone owners up to $95",
+                "desc": "Some iPhone owners could get up to $95 from Apple. Here's who qualifies and how to claim the money before the deadline.",
+                "image": "https://www.usatoday.com/gcdn/authoring/authoring-images/2026/12/09/USAT/93159884007-20240920-t-042525-z-658580700-rc-204-aaco-53-h-rtrmadp-3-applechina.JPG?crop=2735,1539,x0,y182&width=2735&height=1539&format=pjpg&auto=webp",
+                "url": "https://www.usatoday.com/story/money/personal-finance/income/2026/12/20/apple-settlement-for-iphone-owners/93309785007/",
+                "source": "USA Today",
+                "date": "2026-12-20T18:40:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "'Holiday lights after all': Wall Street eyes odds of a Santa Claus rally amid recent AI trade shakiness",
+                "desc": "Wall Street strategists are optimistic about a year-end stock market rally as investors look past Nvidia's drama and Micron's forecast, which failed to impress investors.",
+                "image": "https://s.yimg.com/lo/mysterio/api/a36c73505d6b5b5e9fd031c7f1d504e0fb4098cf57623037e5b97e63d64787e8/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F17fb7d72-0cf4-4c77-a34a-827fc44be025",
+                "url": "https://finance.yahoo.com/markets/article/holiday-lights-after-all-wall-street-eyes-odds-of-santa-claus-rally-amid-recent-ai-trade-shakiness-182942624.html",
+                "source": "Yahoo Finance",
+                "date": "2026-12-20T18:29:42Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Obnoxious Lufthansa Business Class Flyer Has A Point About Vegetarian Meals",
+                "desc": "A Lufthansa business class passenger to India is blasting the airline over a lack of vegetarian meals. He's a jerk, but I sort of agree with his point.",
+                "image": "https://cdn.onemileatatime.com/wp-content/uploads/2026/07/Lufthansa-Allegris-Business-Class-787-74-1.jpeg",
+                "url": "https://onemileatatime.com/news/obnoxious-lufthansa-business-class-flyer-vegetarian-meals/",
+                "source": "One Mile at a Time",
+                "date": "2026-12-20T18:25:05Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Taste testers ranked Costco's prepared foods best to worst, loser isn't even close",
+                "desc": "Costco's Kirkland Signature Rotisserie Chicken earned the top spot in a Food & Wine taste test, scoring 9.5 out of 10 from a chef and food stylist, while the item in dead list was a big flop.",
+                "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/11/costco-food-court-bbq-beef-brisket-sandwich-sign-2014-enhanced.jpg",
+                "url": "https://www.foxnews.com/food-drink/costco-prepared-foods-ranked-best-worst-dead-last-oily-comfort-food-flop",
+                "source": "Fox News",
+                "date": "2026-12-20T17:34:52Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Waymo Wants Robotaxis in New York. What It Means for Uber Stock",
+                "desc": "Waymo is quietly lobbying Albany to let driverless cars into the nation's biggest rideshare market, and Uber's stock has already been bleeding. Does one meeting with legislators change the story, or is the real threat somewhere else entirely?",
+                "image": "https://247wallst.com/wp-content/uploads/2018/07/google-waymo-rect.png",
+                "url": "https://247wallst.com/investing/2026/12/20/waymo-wants-robotaxis-in-new-york-what-it-means-for-uber-stock/",
+                "source": "24/7 Wall St.",
+                "date": "2026-12-20T17:28:00Z",
+                "priority": "STANDARD"
+            },
             {
                 "title": "Amazon’s Super Sunday sale: 18 of the best deals from Apple, Yeti, Ugg, Ninja, Columbia and more up to 50% off",
                 "desc": "Spotted: An adorable Lego build, snuggly Ugg throw and more gift-worthy markdowns that should arrive in time.",
@@ -3162,99 +3252,99 @@
                 "source": "Business Insider",
                 "date": "2026-12-19T10:17:00Z",
                 "priority": "STANDARD"
-            },
-            {
-                "title": "Charlie Munger Said ‘The Mungers Are Different’ When Warren Buffett Chose an Index Fund for His Wife. Here’s Which Rule Fits a 71-Year-Old Husband With $600,000 in One Stock",
-                "desc": "Charlie Munger wanted his family to hold Berkshire. Warren Buffett's will is reported to put his wife's $100 million in index funds. Here is how $1 million in each plan has done since 2017, and which one fits a 71-year-old husband with $600,000 in one stock.",
-                "image": "https://s.yimg.com/lo/mysterio/api/a0303452ee594a9e13a3bbb926f72d487c4260b41e6a29ab53123881a4506115/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2F573475735beed8ca8e80b2738c5e51c8.jpg",
-                "url": "https://finance.yahoo.com/markets/stocks/articles/charlie-munger-said-mungers-different-101200967.html",
-                "source": "Yahoo Finance",
-                "date": "2026-12-19T10:12:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "A $400 tire blemish? Hertz's AI scanners face scrutiny",
-                "desc": "A U.S. senator is demanding answers from Hertz over questionable damage charges flagged by AI scanners and customers' struggles to dispute them.",
-                "image": "https://www.usatoday.com/gcdn/authoring/authoring-images/2026/12/19/USAT/93303308007-20160507-t-120000-z-1889800801-s-1-betcovfhaa-rtrmadp-3-hertzresults.JPG?crop=1883,1060,x0,y98&width=1883&height=1060&format=pjpg&auto=webp",
-                "url": "https://www.usatoday.com/story/money/2026/12/19/hertz-ai-scanners-rental-car-damage-charges/93262216007/",
-                "source": "USA Today",
-                "date": "2026-12-19T10:05:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Former employees allege AI labs set safety aside to win : NPR",
-                "desc": "In lawsuit filings, former employees detailed how company leadership relaxed their safety commitments and revealed new information about OpenAI's hack on Hugging Face.",
-                "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2400x1350+0+0/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb9%2Fb5%2F168df2524b74a57b8193e84a8b3c%2F3-images-2.png",
-                "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-                "source": "NPR",
-                "date": "2026-12-19T10:00:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Why the AI ‘hackpocalypse’ has the internet on edge, and 4 things you need to do right now to protect yourself",
-                "desc": "AI scams and major service outages are on the rise, so take these four straightforward steps now to safeguard your accounts and home network.",
-                "image": "https://cdn.mos.cms.futurecdn.net/RkBrAwTPRMQPneNjmtUYaW-2000-80.jpg",
-                "url": "https://www.tomsguide.com/ai/why-the-ai-hackpocalypse-has-the-internet-on-edge-and-4-things-you-need-to-do-right-now-to-protect-yourself",
-                "source": "Tom's Guide",
-                "date": "2026-12-19T09:30:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Ford recalls 343,122 Mustangs over airbag defect in new NHTSA notice",
-                "desc": "Ford is recalling 343,122 Mustangs for an airbag defect that could prevent proper front passenger airbag deployment, the NHTSA announced.",
-                "image": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/0/0/ford-mustang-dealership.jpg?ve=1&tl=1",
-                "url": "https://www.foxbusiness.com/lifestyle/ford-recalls-343000-mustangs-over-defect-could-send-dashboard-fragments-flying",
-                "source": "Fox Business",
-                "date": "2026-12-19T08:30:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Vaccine shows promise in treating bladder cancer, developers say",
-                "desc": "Moderna and Merck said the encouraging findings came from an interim analysis of an early-stage clinical trial that is still underway.",
-                "image": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https%3A%2F%2Farc-anglerfish-washpost-prod-washpost.s3.amazonaws.com%2Fpublic%2FYACITID25AI63O4X6R6UORTLTI_size-normalized.jpg&w=1200",
-                "url": "https://www.washingtonpost.com/health/2026/12/18/vaccine-shows-promise-treating-bladder-cancer-developers-say/",
-                "source": "The Washington Post",
-                "date": "2026-12-19T07:06:28Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Small modular nuclear reactors and who pays for them",
-                "desc": "Nuclear is back in fashion — and governments are turning to cheaper, quicker small modular reactors.",
-                "image": "https://image.cnbcfm.com/api/v1/image/108574505-1797596390656-gettyimages-2160675715-vcg111505643036.jpeg?v=1797596564&w=1920&h=1080",
-                "url": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html",
-                "source": "CNBC",
-                "date": "2026-12-19T06:00:01Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Cybersecurity leaders are not alright",
-                "desc": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
-                "image": "https://techcrunch.com/wp-content/uploads/2026/12/office-window-187783642.jpg?resize=1200,819",
-                "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
-                "source": "TechCrunch",
-                "date": "2026-12-19T02:45:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Nvidia offers new details of White House pressure campaign to reinstate CEO Jensen Huang",
-                "desc": "Attorneys for the embattled AI chip giant Nvidia provided new details this week about the Trump administration’s highly unusual pressure campaign to convince Nvidia’s directors to reinstate its scandal-plagued co-founder and CEO, Jensen Huang.",
-                "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261210-jensen-huang-mb-1307-8e5030.jpg",
-                "url": "https://www.nbcnews.com/politics/congress/nvidia-offers-new-details-white-house-pressure-campaign-reinstate-ceo-rcna615421",
-                "source": "NBC News",
-                "date": "2026-12-19T00:56:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "FAA's AI software could lead to fatal crashes, whistleblower warns",
-                "desc": "Air traffic controller says fatal accidents are more likely with FAA's rapid implementation of AI software known as SMART.",
-                "image": "https://helios-i.mashable.com/imagery/articles/06WDRxbfJXrtKPSw8nRCeyT/hero-image.fill.size_1200x675.v1797626981.jpg",
-                "url": "https://mashable.com/travel/faa-ai-whistleblower-complaint",
-                "source": "Mashable",
-                "date": "2026-12-19T00:36:42Z",
-                "priority": "STANDARD"
             }
         ],
         "entertainment": [
+            {
+                "title": "Olivia Rodrigo's 'you seem pretty sad' Back to No. 1 on Billboard 200",
+                "desc": "Olivia Rodrigo sets a career-best with six weeks atop the Billboard 200 chart with 'you seem pretty sad for a girl so in love.'",
+                "image": "https://www.billboard.com/wp-content/uploads/2026/06/olivia-rodrigo-press-olivia-parker-billboard-1800.jpg?w=1024",
+                "url": "https://www.billboard.com/music/chart-beat/olivia-rodrigo-6th-wk-no1-billboard200-you-seem-pretty-sad-1236410914/",
+                "source": "Billboard",
+                "date": "2026-12-20T20:00:13Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Doomsday' Fans React to MCU's Lowest Rotten Tomatoes Score",
+                "desc": "Marvel fans react to \"Avengers: Doomsday\" receiving the MCU's lowest Rotten Tomatoes critics score despite a record-breaking box office opening.",
+                "image": "https://variety.com/wp-content/uploads/2026/12/MCDAVDO_WD055_0229ed.jpg?w=1000&h=563&crop=1",
+                "url": "https://variety.com/2026/film/news/avengers-doomsday-marvel-fans-rotten-tomatoes-reactions-1236980603/",
+                "source": "Variety",
+                "date": "2026-12-20T19:23:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "A Studio Exec Oversaw a Fitting to Ensure I Didn't Look Fat",
+                "desc": "Kat Dennings said that a studio exec was instructed to oversee her fitting for “Nick & Norah's Infinite Playlist\" to ensure she didn’t look fat.",
+                "image": "https://variety.com/wp-content/uploads/2026/12/MCDNIAN_EC056.jpg?w=1000&h=563&crop=1",
+                "url": "https://variety.com/2026/film/news/kat-dennings-nick-norahs-infinite-playlist-costume-fat-1236980610/",
+                "source": "Variety",
+                "date": "2026-12-20T18:49:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "'RHOBH' star Bozoma Saint John hospitalized with 'severe' injuries after 'devastating' fall at hotel",
+                "desc": "\"RHOBH\" star Bozoma \"Boz\" Saint John has been hospitalized with \"severe\" injuries after suffering a \"devastating\" fall at a hotel while on her honeymoon.",
+                "image": "https://pagesix.com/wp-content/uploads/sites/3/2026/12/152764888.jpg?quality=75&strip=all&w=1200",
+                "url": "https://pagesix.com/2026/12/20/celebrity-news/rhobh-star-bozoma-saint-john-hospitalized-with-severe-injuries-after-falling-from-hotel-balcony/",
+                "source": "Page Six",
+                "date": "2026-12-20T18:44:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Part Three's Rain On Arrakis And Connection To David Lynch, Explained",
+                "desc": "A moment that happens early in Dune: Part Three feels like a reference to the controversial ending of David Lynch's Dune movie.",
+                "image": "https://www.slashfilm.com/img/gallery/dune-part-threes-opening-revisits-one-of-david-lynchs-most-controversial-creative-choices/l-intro-1797340382.jpg",
+                "url": "https://www.slashfilm.com/2346375/dune-part-three-rain-arrakis-david-lynch-connection-explained/",
+                "source": "SlashFilm",
+                "date": "2026-12-20T18:30:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Kylie Jenner and Timothée Chalamet flaunt their romance at ‘SNL’ after-party",
+                "desc": "Kylie Jenner and Timothée Chalamet flaunted their romance with a loved-up display at the \"SNL\" after-party.",
+                "image": "https://pagesix.com/wp-content/uploads/sites/3/2026/12/152759482.jpg?quality=75&strip=all&w=1200",
+                "url": "https://pagesix.com/2026/12/20/celebrity-news/kylie-jenner-and-timothee-chalamet-flaunt-their-romance-at-snl-after-party/",
+                "source": "Page Six",
+                "date": "2026-12-20T18:15:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "10 Best Saturday Morning Cartoons Of The '70s, Ranked",
+                "desc": "The 1970s boasted an iconic lineup of cartoons that aired on Saturday mornings. Here were the 10 greatest and most well-known, ranked.",
+                "image": "https://www.tvline.com/img/gallery/10-best-saturday-morning-cartoons-of-the-70s-ranked/l-intro-1797203989.jpg",
+                "url": "https://www.tvline.com/2351538/best-saturday-morning-cartoons-70s-ranked/",
+                "source": "TVLine",
+                "date": "2026-12-20T18:02:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Sunday Preview - The Seeker Elite strike from the shadows",
+                "desc": "New elite infantry for the Legiones Astartes spearhead next week’s pre-orders.",
+                "image": "https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/sundaypreview-dec20-2-share-gsdn7ckfdh.jpg",
+                "url": "https://www.warhammer-community.com/en-gb/articles/x6ca6vsf/sunday-preview-the-seeker-elite-strike-from-the-shadows/",
+                "source": "Warhammer Community",
+                "date": "2026-12-20T17:57:23Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "The Bad Plus plans its goodbye, from the stage where it all began : NPR",
+                "desc": "The long-running group, which blurred the lines between jazz and rock — and drew audiences from both genres — is ending its farewell tour at the Minneapolis club where it played its very first shows.",
+                "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3600x2024+0+299/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa4%2F8f%2F29d20d3a478d97d4fc9708e17ee5%2Fmac1215-the-bad-plus-by-evelyn-freja-300dpi-rgb-pr549-c.jpg",
+                "url": "https://www.npr.org/2026/12/20/nx-s1-6080253/the-bad-plus-goodbye-dakota",
+                "source": "NPR",
+                "date": "2026-12-20T17:50:20Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Taste testers ranked Costco's prepared foods best to worst, loser isn't even close",
+                "desc": "Costco's Kirkland Signature Rotisserie Chicken earned the top spot in a Food & Wine taste test, scoring 9.5 out of 10 from a chef and food stylist, while the item in dead list was a big flop.",
+                "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/11/costco-food-court-bbq-beef-brisket-sandwich-sign-2014-enhanced.jpg",
+                "url": "https://www.foxnews.com/food-drink/costco-prepared-foods-ranked-best-worst-dead-last-oily-comfort-food-flop",
+                "source": "Fox News",
+                "date": "2026-12-20T17:34:52Z",
+                "priority": "STANDARD"
+            },
             {
                 "title": "Timothée Chalamet calls for AI guardrails during Saturday Night Live end speech",
                 "desc": "The star of \"Dune\" made the appeal in an impassioned speech that included an on-air expletive.",
@@ -3704,99 +3794,99 @@
                 "source": "Yahoo",
                 "date": "2026-12-19T11:00:00Z",
                 "priority": "STANDARD"
-            },
-            {
-                "title": "Will Smith makes candid admission about 29-year marriage to wife Jada",
-                "desc": "‘It hasn’t been easy,’ the actor says",
-                "image": "https://static.the-independent.com/2026/12/19/10/2307953823..?trim=454,0,2879,0&width=1200&height=800&crop=1200:800",
-                "url": "https://www.the-independent.com/life-style/will-smith-2026-jada-pinkett-b3105643.html",
-                "source": "The Independent",
-                "date": "2026-12-19T10:29:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Sasha Obama Just Wore 2027's Devoré Fashion Trend",
-                "desc": "The former first daughter attended a holiday party in L.A. with Megan Thee Stallion.",
-                "image": "https://cdn.mos.cms.futurecdn.net/9eJ42X97fcLztcYsUhd7h3-1900-80.jpg",
-                "url": "https://www.whowhatwear.com/fashion/celebrity-style/sasha-obama-holiday-party-black-dress",
-                "source": "Who What Wear",
-                "date": "2026-12-19T09:45:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Part Three' China Premiere With Denis Villeneuve Canceled",
-                "desc": "The Beijing premiere of 'Dune: Part Three' was called off a day after advance screenings were pulled amid a row over Dalai Lama remarks.",
-                "image": "https://variety.com/wp-content/uploads/2026/12/MCDDUPA_WB127.jpg?w=1000&h=563&crop=1",
-                "url": "https://variety.com/2026/film/news/dune-part-three-china-premiere-denis-villeneuve-canceled-1236979734/",
-                "source": "Variety",
-                "date": "2026-12-19T08:50:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Is ‘Doomsday’ so bad that it will hurt Disney’s stock?",
-                "desc": "One analyst warned that so many negative reviews may have long-term repercussions",
-                "image": "https://morningbrew.com/cdn-cgi/image/fit=cover,format=png,width=1200,height=630,trim=466;0;465;0/https://storage.morningbrew.com/image/2026-12-18/image-8cc1e263827abf090e31ec9913ecdd48c8ce5de1-6592x4392-jpg/GettyImages-2309692489.jpg",
-                "url": "https://www.morningbrew.com/stories/is-doomsday-so-bad-that-it-will-hurt-disneys-stock",
-                "source": "Morning Brew",
-                "date": "2026-12-19T05:04:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Marvel Actor Salaries Revealed, Including 2 Stars With Reported Nine-Figure Paydays!",
-                "desc": "With Robert Downey Jr. back in the Marvel Cinematic Universe as Doctor Doom in Avengers: Doomsday, we're taking a closer look at how much some of the",
-                "image": "https://www.justjared.com/wp-content/uploads/2026/12/mcu-cast-salaries.jpg",
-                "url": "https://www.justjared.com/2026/12/18/marvel-actor-salaries-revealed-including-2-stars-with-reported-nine-figure-paydays/",
-                "source": "Just Jared",
-                "date": "2026-12-19T03:22:03Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Marvel Actor Salaries Revealed, Including 2 Stars With Reported Nine-Figure Paydays!",
-                "desc": "With Robert Downey Jr. back in the Marvel Cinematic Universe as Doctor Doom in Avengers: Doomsday, we’re taking a closer […]",
-                "image": "https://s.yimg.com/lo/mysterio/api/88f1a3993c6d2997b97a369f1bcb8bf1b00b3da1dc69aee8c61a8d0759ab1439/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fjust_jared_884%2Fc8a8bc202a4f0e79521765eb0b2a1770.jpg_up.jpg",
-                "url": "https://www.yahoo.com/entertainment/movies/articles/marvel-actor-salaries-revealed-including-032031697.html",
-                "source": "Yahoo",
-                "date": "2026-12-19T03:20:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Enrique Iglesias Details Anna Kournikova Relationship Over 25 Years",
-                "desc": "Enrique Iglesias made rare comments about his 25-year relationship with Anna Kournikova, who he met in 2001 while filming a music video, revealing what he promised her when they started dating.",
-                "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261218/8fcb2f49-661d-45af-bc82-ea538178b855_1797646185.jpg?fit=around%7C1200:1200&output-quality=90&crop=1200:1200;center,top",
-                "url": "https://www.eonline.com/news/1438957/enrique-iglesias-details-anna-kournikova-relationship-over-25-years",
-                "source": "E! News",
-                "date": "2026-12-19T02:35:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "‘Chicago Med’ star Marlyne Barrett accused husband of infidelity, abuse in divorce docs",
-                "desc": "Following \"Chicago Med\" star Marlyne Barrett’s death at 48, her attorney moved to dismiss her divorce case, which alleged abuse by Gavin Barrett.",
-                "image": "https://pagesix.com/wp-content/uploads/sites/3/2026/12/barrett-copy.jpg?quality=75&strip=all&w=1200",
-                "url": "https://pagesix.com/2026/12/18/celebrity-news/chicago-med-star-marlyne-barrett-accused-husband-of-infidelity-abuse-in-divorce-docs/",
-                "source": "Page Six",
-                "date": "2026-12-19T02:26:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Dune: Part Three Gets Audience Verdict After Rotten Tomatoes Record",
-                "desc": "The new entry is now part of one of the biggest weekends of the year.",
-                "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/scytale-robert-pattinson-holds-his-hand-on-his-chest-in-dune-part-three.jpg?w=1200&h=675&fit=crop",
-                "url": "https://www.cbr.com/dune-part-three-rotten-tomatoes-audience-score/",
-                "source": "Comic Book Resources",
-                "date": "2026-12-19T02:14:05Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Skydance to Make 'Halo' Movie, 'Warcraft' TV Series",
-                "desc": "Skydance is making 'Halo' Movie, 'Warcraft' TV series.",
-                "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/GettyImages-2250876270-e1797644809249.jpg?w=1440&h=810&crop=1",
-                "url": "https://www.hollywoodreporter.com/movies/movie-news/skydance-halo-movie-warcraft-tv-series-1236780621/",
-                "source": "The Hollywood Reporter",
-                "date": "2026-12-19T02:08:25Z",
-                "priority": "STANDARD"
             }
         ],
         "sports": [
+            {
+                "title": "CFP Rd 1 madness: Texas Tech-Miami stunner + PCSA passes: What changes now?",
+                "desc": "On this episode of CFE Andy Staples, Steven Godfrey, and Ross Dellenger react to a wild College Football Playoff first round highlighted by Miami’s stunning comeback over Texas Tech. Plus, Ross breaks down the Senate’s overwhelming passage of the Protect College Sports Act, and we spin the clock forward to examine what the future looks like under a 24-team Playoff.",
+                "image": "https://s.yimg.com/lo/mysterio/api/6665b6cd7404329ec561f8e9d85fa706e92a07ccf510bd51b4eb4fdd76e62ae1/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fcfp-round-1-reaction-article_1820.png",
+                "url": "https://sports.yahoo.com/college-football/article/cfp-rd-1-madness-texas-tech-miami-stunner--pcsa-passes-what-changes-now-200509382.html",
+                "source": "Yahoo Sports",
+                "date": "2026-12-20T20:05:09Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Netflix reportedly made World Cup bid under assumption FIFA mandates hydration breaks",
+                "desc": "Netflix and other World Cup bidders reportedly assumed FIFA would continue the practice of mandatory hydration breaks in 2030.",
+                "image": "https://cdn1.thecomeback.com/wp-content/uploads/sites/94/2026/06/2026-06-14T053536Z_106886970_UP1EM6E0FJB1V_RTRMADP_3_SOCCER-WORLDCUP-AUS-TUR-e1781575381144.jpg",
+                "url": "https://awfulannouncing.com/soccer/netflix-world-cup-bid-assumed-hydration-breaks.html",
+                "source": "Awful Announcing",
+                "date": "2026-12-20T20:04:52Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "NY Giants vs. Browns, Week 15: Giants beat Cleveland, close in on NFC East title",
+                "desc": "Follow and discuss Sunday’s Giants-Brown action right here.",
+                "image": "https://platform.bigblueview.com/wp-content/uploads/sites/27/2026/12/gettyimages-2310883030.jpg?quality=90&strip=all&crop=0%2C10.728722161889%2C100%2C78.542555676221&w=1200",
+                "url": "https://www.bigblueview.com/new-york-giants-discussion/184468/ny-giants-vs-cleveland-browns-week-15-live-updates-discussion-highlights-score",
+                "source": "Big Blue View",
+                "date": "2026-12-20T19:57:16Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "C.J. Gardner-Johnson visits Halas Hall, set to join depleted Bears",
+                "desc": "Gardner-Johnson played for them last year.",
+                "image": "https://cst.brightspotcdn.com/dims4/default/ba5be12/2147483647/strip/true/crop/4242x2422+0+0/resize/1461x834!/quality/90/?url=https%3A%2F%2Fchorus-production-cst-web.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd0%2F04%2F2ae689ca48758e507c71a4ffe855%2Fc-j-gardner-johnson.jpg",
+                "url": "https://chicago.suntimes.com/bears/2026/12/20/bears-c-j-gardner-johnson-hints-hes-re-joining-cornerback-bills-nfl",
+                "source": "Chicago Sun-Times",
+                "date": "2026-12-20T19:42:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "College Football Playoff grades: BYU earns 'A' mark, Tennessee gets 'C-' in 2026 first round report card",
+                "desc": "Handing out grades for the eight teams in action during the first round of the 2026 College Football Playoff",
+                "image": "https://sportshub.cbsistatic.com/i/r/2026/12/20/40652f69-c6d1-4de3-974d-607c6003917c/thumbnail/1200x675/668473cbe396facd5b3dd0edbbb686b5/byu-grades.png",
+                "url": "https://www.cbssports.com/college-football/news/college-football-playoff-grades-first-round-2026-each-team/",
+                "source": "CBS Sports",
+                "date": "2026-12-20T19:31:27Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Jake Dickert, Michigan Football reportedly have their next OC and DC",
+                "desc": "According to new reports, head coach Jake Dickert and Michigan Football appear to have their next offensive AND defensive coordinators:",
+                "image": "https://platform.maizenbrew.com/wp-content/uploads/sites/102/2026/12/reuters-tagreuters.com2026newsml_MT1USATODAY306118781627402300.jpg?quality=90&strip=all&crop=0%2C10.740408572964%2C100%2C78.519182854071&w=1200",
+                "url": "https://www.maizenbrew.com/football/24480861/michigan-football-jake-dickert-rob-ezell-scottie-hazelton-on3-pete-nakos-report",
+                "source": "Maize n Brew",
+                "date": "2026-12-20T19:24:51Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Josh Heupel got greedy, got reckless, and got Tennessee beat by Iowa",
+                "desc": "In a flash, with the stakes at their highest, Josh Heupel got too greedy against Iowa. The side effects were crippling. His error got Tennessee beat.",
+                "image": "https://www.usatoday.com/gcdn/authoring/authoring-images/2026/12/19/NABH/93312459007-20261219-t-205830-z-741017704-mt-1-usatoday-30627630-rtrmadp-3-tennesseecoachjoshheupelwalksoffthefieldafterlosing.JPG?crop=4221,2374,x0,y220&width=3200&height=1800&format=pjpg&auto=webp",
+                "url": "https://www.usatoday.com/story/sports/ncaaf/college-football-playoffs/2026/12/20/josh-heupel-tennessee-football-field-goal-drop-iowa-cfp/93230868007/",
+                "source": "USA Today",
+                "date": "2026-12-20T19:04:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Manchester United go bottom of Premier League table after defeat to Arsenal",
+                "desc": "Arsenal beat Manchester United 3-2 for a six-point lead at the top of the league as Pochettino’s side sink.",
+                "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-20T165852Z_994178105_UP1EMCK1B630U_RTRMADP_3_SOCCER-ENGLAND-ARS-MUN-1797786075.jpg?resize=1722%2C1080",
+                "url": "https://www.aljazeera.com/sports/2026/12/20/manchester-united-go-bottom-of-premier-league-table-after-defeat-to-arsenal",
+                "source": "Al Jazeera",
+                "date": "2026-12-20T19:03:10Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Khamzat Chimaev implores UFC to allow fighters to wrestle each other in RAF, Bo Nickal agrees to matchup",
+                "desc": "Khamzat Chimaev wonders why the UFC wouldn’t allow him to wrestle Bo Nickal.",
+                "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/06/gettyimages-2275390567.jpg?quality=90&strip=all&crop=0%2C5.3998346748155%2C100%2C78.534031413613&w=1200",
+                "url": "https://www.mmafighting.com/raf-wrestling/527313/khamzat-chimaev-implores-ufc-to-allow-fighters-to-wrestle-each-other-in-raf-bo-nickal-agrees-to-matchup",
+                "source": "MMA Fighting",
+                "date": "2026-12-20T19:00:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Why Michael Malone Was ‘Worried’ Before Kentucky Steamrolled UNC",
+                "desc": "Michael Malone revealed why he was “worried” about North Carolina ahead of its lopsided loss to Kentucky.",
+                "image": "https://s3media.247sports.com/Uploads/Assets/926/943/14943926.jpg?width=1200&height=628&crop=1.91:1&fit=cover",
+                "url": "https://247sports.com/college/north-carolina/article/why-michael-malone-was-worried-before-kentucky-steamrolled-unc-294668097/",
+                "source": "247Sports",
+                "date": "2026-12-20T18:50:57Z",
+                "priority": "STANDARD"
+            },
             {
                 "title": "College Football Playoff: Texas Tech defends decision that led Thomas Castellanos to throw fateful third-down interception late in loss to Miami",
                 "desc": "Thomas Castellanos' third-down throw into triple coverage with less than a minute to go sparked Miami's comeback.",
@@ -4246,98 +4336,8 @@
                 "source": "CBS Sports",
                 "date": "2026-12-19T14:39:00Z",
                 "priority": "STANDARD"
-            },
-            {
-                "title": "Oregon State All-American WR Jesse Legree reacts to Braden Atkinson's transfer portal decision: What's next?",
-                "desc": "The top first-year wideout in college football re-signed with the Beavers last month",
-                "image": "https://sportshub.cbsistatic.com/i/r/2026/12/19/78f8e234-7992-4fa4-8a41-8915afa7b523/thumbnail/1200x675/7213825000ba4f668005e419c5ba8a01/jesselegree.png",
-                "url": "https://www.cbssports.com/college-football/news/oregon-state-jesse-legree-reacts-braden-atkinsons-transfer-portal-decision/",
-                "source": "CBS Sports",
-                "date": "2026-12-19T14:35:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Packers Wire staff predictions: Week 15 vs. Dolphins",
-                "desc": "Here’s how the staff at Packers Wire believes the Week 15 showdown with the Dolphins will go down",
-                "image": "https://packerswire.usatoday.com/gcdn/authoring/images/smg/2024/10/19/SMGW/75752016007-57-31026.png?crop=1919,1079,x0,y0&width=1919&height=1079&format=pjpg&auto=webp",
-                "url": "https://packerswire.usatoday.com/story/sports/nfl/packers/2026/12/19/packers-wire-staff-predictions-week-15-vs-dolphins/93308624007/",
-                "source": "Packers Wire",
-                "date": "2026-12-19T13:52:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Source: TCU finalizing hire of ex-Alabama OC Ryan Grubb",
-                "desc": "Former Alabama offensive coordinator Ryan Grubb has finalized a deal to join Jason Eck's staff in the same role at TCU, a source told ESPN.",
-                "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0922%2Fr1720254_1296x729_16%2D9.jpg",
-                "url": "https://www.espn.com/college-football/story/_/id/50826803/source-tcu-finalizing-hire-ex-alabama-oc-ryan-grubb",
-                "source": "ESPN",
-                "date": "2026-12-19T13:51:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "How to Watch Boise State vs. Texas: TV Channel, Live Stream, Time",
-                "desc": "Boise State vs. Texas kicks off Saturday, Dec. 19, at 3:30 p.m. ET on TNT and truTV. Get the HBO Max streaming info and players to watch for the College Football Playoff First Round game in Austin.",
-                "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/3f3583ae99018e3cda3c252ceb46da19f5eb762e21134d783e1842dc28e347b8.png?ve=1&tl=1",
-                "url": "https://www.foxsports.com/stories/college-football/how-watch-boise-state-vs-texas-tv-channel-live-stream-time-dec-19-2026",
-                "source": "FOX Sports",
-                "date": "2026-12-19T13:50:26Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "How to Watch Texas Tech vs. Miami (FL): TV Channel, Live Stream, Time",
-                "desc": "Texas Tech vs. Miami kicks off Saturday, Dec. 19, at 7:30 p.m. ET on TNT and truTV. Get the HBO Max streaming info and players to watch for the College Football Playoff First Round game in Miami Gardens.",
-                "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/41a59d63e5f8412064f28cddecf79320a68e38aa30f0843576c929edc5c5ed9f.png?ve=1&tl=1",
-                "url": "https://www.foxsports.com/stories/college-football/how-watch-texas-tech-vs-miami-fl-tv-channel-live-stream-time-dec-19-2026",
-                "source": "FOX Sports",
-                "date": "2026-12-19T13:49:02Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "BYU dethrones Indiana in CFP opener dominated by Bear Bachmeier",
-                "desc": "There will be a new national champion in college football after Brigham Young defeated Indiana in the first round of the CFP",
-                "image": "https://www.usatoday.com/gcdn/authoring/authoring-images/2026/12/19/USAT/93305433007-20261218-t-233338-z-1899523683-mt-1-usatoday-30622136-rtrmadp-3-ncaafootballcfpnationalplayofffirstroundindianaatbrighamyoung.JPG?crop=2487,1399,x25,y223&width=2487&height=1399&format=pjpg&auto=webp",
-                "url": "https://www.usatoday.com/story/sports/ncaaf/2026/12/18/byu-indiana-cfp-bear-bachmeier/93303095007/",
-                "source": "USA Today",
-                "date": "2026-12-19T13:18:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "NFL legend Michael Irvin says Josh Allen has dethroned Patrick Mahomes as best player in the league",
-                "desc": "Michael Irvin said Josh Allen has overtaken Patrick Mahomes as the best player in the NFL, citing the Buffalo Bills star's ability to do it all on the field.",
-                "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/11/patrick-mahomes-josh-allen-chiefs-bills-playoff.jpg",
-                "url": "https://www.foxnews.com/outkick-sports/nfl-legend-michael-irvin-says-josh-allen-dethroned-patrick-mahomes-best-player-league",
-                "source": "Fox News",
-                "date": "2026-12-19T12:51:20Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Trey Hendrickson’s season ending could impact Bengals’ comp pick",
-                "desc": "Something to watch.",
-                "image": "https://platform.cincyjungle.com/wp-content/uploads/sites/65/2026/12/gettyimages-2301545482.jpg?quality=90&strip=all&crop=1.8973050541516%2C0%2C96.205389891697%2C75.560847090847&w=1200",
-                "url": "https://www.cincyjungle.com/cincinnati-bengals-news/208912/trey-hendrickson-injury-bengals-comp-pick-ravens",
-                "source": "Cincy Jungle",
-                "date": "2026-12-19T11:30:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Lawyer says Jameson Williams sex tape was part of extortion plot",
-                "desc": "Police reports say the woman accused him of abuse and posted a sex tape from his phone",
-                "image": "https://www.freep.com/gcdn/authoring/authoring-images/2026/09/27/PDTF/91973065007-092726-lionspre-002.jpg?crop=3560,2003,x0,y185&width=3200&height=1801&format=pjpg&auto=webp",
-                "url": "https://www.freep.com/story/sports/nfl/2026/12/19/lawyer-says-jameson-williams-sex-tape-was-part-of-extortion-plot/93251258007/",
-                "source": "Detroit Free Press",
-                "date": "2026-12-19T11:04:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Maxx Crosby leads all NFL defensive ends in snaps played, QB hurries",
-                "desc": "When the Ravens nixed a trade with the Raiders for defensive end Maxx Crosby, the reason given was that Baltimore's medical staff had concerns about Crosby's surgically repaired knee.",
-                "image": "https://nbcsports.brightspotcdn.com/dims4/default/a740a94/2147483647/strip/true/crop/4421x2487+0+298/resize/1440x810!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3d%2Fd5%2F4dc4453240feb8f153ed528d0dd7%2F2310004100.jpg",
-                "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/maxx-crosby-leads-all-nfl-defensive-ends-in-snaps-played-qb-hurries",
-                "source": "NBC Sports",
-                "date": "2026-12-19T10:38:18Z",
-                "priority": "STANDARD"
             }
         ]
     },
-    "lastGlobalSync": "2026-12-21T01:48:44.112714Z"
+    "lastGlobalSync": "2026-12-21T08:07:00.292848Z"
 }
