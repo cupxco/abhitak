@@ -2,6 +2,96 @@
     "hi": {
         "general": [
             {
+                "title": "अब सांसद फंड से खरीदी जा सकेंगी सरकारी बसें, शशि थरूर के प्रस्ताव पर केंद्र ने बदला MPLADS नियम",
+                "desc": "केंद्र सरकार ने कांग्रेस सांसद शशि थरूर के प्रस्ताव पर MPLADS नियमों में बदलाव किया है। अब सांसद अपनी निधि का उपयोग राज्य सड़क परिवहन उपक्रमों के लिए बसें खरीदने में कर सकेंगे, जिससे सार्वजनिक परिवहन मजबूत होगा।",
+                "image": "https://www.jagranimages.com/images/2026/12/23/template/image/shashi-tharoor-demand-accepted-1798033512565_v.webp",
+                "url": "https://www.jagran.com/news/national-mplads-funds-for-buses-shashi-tharoors-proposal-approved-by-central-government-40478832.html",
+                "source": "Jagran",
+                "date": "2026-12-23T13:49:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "यीशु का जन्म कब हुआ था, इसे लेकर क्या विवाद है?",
+                "desc": "ऐतिहासिक दस्तावेज़ों और इतिहासकारों के शोध के मुताबिक, यीशु का जन्म कैलेंडर में दर्ज़ तारीख से कुछ साल पहले हुआ था.",
+                "image": "https://ichef.bbci.co.uk/news/1200/branded_hindi/4960/live/04fefd60-fe98-11f1-8750-63ca3406c762.jpg",
+                "url": "https://www.bbc.com/hindi/articles/c62004337nr2o",
+                "source": "BBC",
+                "date": "2026-12-23T13:22:05Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "100 से ज्यादा सीटों की मांग छोड़ कांग्रेस ने बदला रुख, सपा को सौंपी 74 सीटों की लिस्ट",
+                "desc": "उत्तर प्रदेश के 2027 विधानसभा चुनाव के लिए इंडिया गठबंधन में सीट बंटवारे की प्रक्रिया तेज हो गई है. कांग्रेस ने अपनी पुरानी मांगों में कटौती करते हुए समाजवादी पार्टी को 74 संभावित सीटों की सूची सौंपी है. अब आखिरी फैसला अखिलेश यादव लेंगे.",
+                "image": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b2bca0f8f2b6-up-congress-hand-over-sp-74-names-list-231806440-16x9.jpeg",
+                "url": "https://www.aajtak.in/elections/assembly-chunav/story/up-congress-hand-over-sp-74-names-list-seat-sharing-agreement-ntc-drmt-rptc-2729012-2026-12-23",
+                "source": "AajTak",
+                "date": "2026-12-23T13:18:29Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "आजम खान और जौहर ट्रस्ट के खिलाफ ED ने दाखिल की चार्जशीट, 1170 करोड़ की यूनिवर्सिटी संपत्ति जब्त करने की मांग",
+                "desc": "प्रवर्तन निदेशालय ने मोहम्मद आजम खान और मौलाना मोहम्मद अली जौहर ट्रस्ट के खिलाफ मनी लॉन्ड्रिंग के मामले में गाजियाबाद की विशेष PMLA कोर्ट में प्रॉसिक्यूशन कंप्लेंट दाखिल की है.",
+                "image": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b2bc90c91731-azam-khan-on-samajwadi-party-20414527-16x9.jpg",
+                "url": "https://www.aajtak.in/india/news/story/ed-files-money-laundering-complaint-against-azam-khan-jauhar-trust-ntc-pvp-rptc-2729011-2026-12-23",
+                "source": "AajTak",
+                "date": "2026-12-23T13:14:35Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "नसीरुद्दीन शाह ने 'धुरंधर' पर क्या कहा, जिसकी करण जौहर, राकेश बेदी और फ़िल्म संगठनों ने की आलोचना",
+                "desc": "इस मामले पर फ़िल्म इंडस्ट्री से जुड़ी कई हस्तियों की टिप्पणी सामने आई है. कुछ ने बिना नाम लेकर नसीरुद्दीन शाह पर निशाना साधा, जबकि कुछ ने नाम लेकर उनके बयान की आलोचना की.",
+                "image": "https://ichef.bbci.co.uk/news/1200/branded_hindi/bcf1/live/3f124e20-fec6-11f1-85ac-257e9fa6abf3.png",
+                "url": "https://www.bbc.com/hindi/articles/cm4gg5v8xgpeo",
+                "source": "BBC",
+                "date": "2026-12-23T13:08:45Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "नमन धीर पर ICC का बड़ा एक्शन, राजकोट में जीत के 24 घंटे के अंदर ही सुनाई गंभीर सजा",
+                "desc": "भारतीय टीम के स्टार ऑलराउंडर नमन धीर को लेकर एक बड़ी खबर सामने आ रही है. राजकोट में श्रीलंका के खिलाफ मैच के दौरान नमन से हुई एक गलती उन पर भारी पड़ गई है.",
+                "image": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b2bc52ff0000-naman-dhir-235718700-16x9.jpg",
+                "url": "https://www.aajtak.in/sports/cricket/story/icc-sanctions-naman-dhir-for-breaching-code-of-conduct-in-india-vs-sri-lanka-1st-t20i-aksp-dskc-2729005-2026-12-23",
+                "source": "AajTak",
+                "date": "2026-12-23T13:00:06Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "पाकिस्तान के तेज गेंदबाज ने PSL पर उठाए सवाल, विदेशी खिलाड़ियों को करोड़ों देने पर दिया बयान",
+                "desc": "Haris Rauf Statement: पाकिस्तान के तेज गेंदबाज हारिस रऊफ ने PSL में विदेशी खिलाड़ियों को करोड़ों देने पर सवाल उठाए हैं. उन्होंने कहा कि लोकल खिलाड़ियों को भी पैसा मिलना चाहिए.",
+                "image": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/23/fd7438df3f71cf3bd448442e658607891798028187376143_original.jpg?impolicy=abp_cdn&imwidth=1200",
+                "url": "https://www.abplive.com/sports/cricket/pakistani-fast-bowler-haris-rauf-raises-questions-about-the-psl-comments-on-paying-millions-to-foreign-players-like-mitchell-marsh-3230942",
+                "source": "ABP News",
+                "date": "2026-12-23T12:41:27Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "King Box Office Day 1 Advance Booking: शाहरुख की 'किंग' ने एडवांस बुकिंग में रचा इतिहास, तोड़ा सलमान की 'मातृभूमि' का रिकॉर्ड",
+                "desc": "शाहरुख खान की फिल्म 'किंग' ने रिलीज़ से एक दिन पहले भारत में एडवांस बुकिंग से ₹47 करोड़ और दुनिया भर में ₹60 करोड़ की कमाई की है. इसी के साथ इसने एडवांस बुकिंग में सलमान खान की फिल्म का रिकॉर्ड तोड़ दिया.",
+                "image": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b2bbea584d65-king-box-office-day-1-advance-booking-232924159-16x9.jpg",
+                "url": "https://www.aajtak.in/entertainment/bollywood-news/story/shah-rukh-khan-king-beats-lifetime-collection-of-salman-khan-maatrubhumi-advance-booking-60-crore-before-release-tmovg-dskc-2728978-2026-12-23",
+                "source": "AajTak",
+                "date": "2026-12-23T12:39:38Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "आसनसोल खदान हादसे में 99 लाख के मुआवजे पर सवाल, HC ने सरकार से मांगा हलफनामा",
+                "desc": "आसनसोल कोयला हादसे के बाद केंद्र, राज्य सरकार और कोल इंडिया ने मृतकों के परिजनों को 99 लाख मुआवजा देने का ऐलान किया है. इसे लेकर कलकत्ता उच्च न्यायालय ने मृतक श्रमिकों के परिवारों को आर्थिक सहायता देने के फैसलों का विवरण पेश करने को कहा है. अदालत ने सरकार से मुआवजे का हलफनामा दाखिल करने को कहा है.",
+                "image": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b2bbd4d4bcae-asansol-coal-mine-accident-232340176-16x9.png",
+                "url": "https://www.aajtak.in/india/news/story/asansol-coal-mine-accident-hc-orders-compensation-affidavit-ntc-drmt-rptc-2728964-2026-12-23",
+                "source": "AajTak",
+                "date": "2026-12-23T12:23:48Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "इन 9 शेयरों में भारी तबाही, हर एक स्‍टॉक में लगा 20% का लोअर सर्किट",
+                "desc": "शेयर बाजार में आज भी 9 शेयरों में 20 फीसदी का लोअर सर्किट लगा. ये स्टॉक इंट्राडे के दौरान या मार्केट बंद होने तक 20 फीसदी गिरकर बंद हुए. वहीं कल भी इनमें से 6 शेयरों में 20 फीसदी की गिरावट आई थी.",
+                "image": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b2bb7f7eea22-sensex--nifty-crash-231627413-16x9.jpg",
+                "url": "https://www.aajtak.in/business/news/story/nse-nine-stocks-crash-20-percent-today-tutd-dskc-2728953-2026-12-23",
+                "source": "AajTak",
+                "date": "2026-12-23T12:01:48Z",
+                "priority": "STANDARD"
+            },
+            {
                 "title": "मिचेल स्टार्क से छिना ताज, इंग्लैंड का गेंदबाज बना टेस्ट क्रिकेट में दुनिया का नंबर-1 बॉलर",
                 "desc": "पिछले लंबे वक्त से ऑस्ट्रेलिया के मिचेल स्टार्क टेस्ट क्रिकेट में दुनिया के नंबर-1 गेंदबाज थे, लेकिन अब उनसे ताज छिन गया है. इंग्लैंड के तेज गेंदबाज ने ताजा रैंकिंग में नंबर-1 का ताज हासिल किया है.",
                 "image": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/23/13d8a4924af47ad0866356c897935a561798016184540143_original.jpg?impolicy=abp_cdn&imwidth=1200",
@@ -450,99 +540,36 @@
                 "source": "AajTak",
                 "date": "2026-12-22T08:20:54Z",
                 "priority": "STANDARD"
-            },
-            {
-                "title": "कोहरे का कहर! ग्रेटर नोएडा के दादरी बाईपास पर एक के बाद एक भिड़ीं कई गाड़ियां... मची अफरा-तफरी",
-                "desc": "ग्रेटर नोएडा के दादरी बाईपास पर घने कोहरे के चलते बड़ा सड़क हादसा हो गया. कम विजिबिलिटी की वजह से आधा दर्जन से ज्यादा गाड़ियां एक के बाद एक आपस में टकरा गईं. हादसे में कई लोग घायल हुए, जिन्हें अस्पताल में भर्ती कराया गया.",
-                "image": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b29f3c4c6d1d-greater-noida-dadri-bypass-fog-accident-multiple-vehicles-collide-225131665-16x9.jpg",
-                "url": "https://www.aajtak.in/uttar-pradesh/story/greater-noida-dadri-bypass-fog-accident-multiple-vehicles-collide-many-injured-up-weather-news-latest-update-lcly-strc-2727839-2026-12-22",
-                "source": "AajTak",
-                "date": "2026-12-22T03:54:37Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "दिल्ली बस हादसे पर लोगों ने सुनाई खौफनाक दास्तान, कहा- 'टायरों में फंसे थे शरीर के अंग'",
-                "desc": "दिल्ली के संगम विहार इलाके में सोमवार को DTC की एक बस बेकाबू हो गई और इसक चपेट में कई लोगों के आने से एक बड़ा हादसा हो गया. मौके पर मौजूद लोगों ने आंखों दोखा हाल बयां किया है.",
-                "image": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/22/406679ec952e538cfb7f538546b3da2817979093957591399_original.jpg?impolicy=abp_cdn&imwidth=1200",
-                "url": "https://www.abplive.com/states/delhi-ncr/delhi-dtc-bus-accident-bodies-trapped-in-tyres-organs-out-witness-tell-horrific-story-3230202",
-                "source": "ABP News",
-                "date": "2026-12-22T03:20:40Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "पिटी बातें', रेको डिक़ हमले के आरोपों पर भारत ने पाकिस्तान को क्या सलाह दी?",
-                "desc": "भारत ने पाकिस्तान को बलूचिस्तान की मौजूदा स्थिति के मद्देनज़र अपनी नीतियों की समीक्षा करने की सलाह दी. साथ ही कहा भारत सीमा पार 'आतंकवाद समेत हर तरह के आतंकवाद' को बिल्कुल बर्दाश्त नहीं करने की नीति पर चलता है.",
-                "image": "https://ichef.bbci.co.uk/news/1200/branded_hindi/47a3/live/c175eb60-fdb3-11f1-be4f-9f71e6ccfbe5.jpg",
-                "url": "https://www.bbc.com/hindi/articles/cvp88eep0weno",
-                "source": "BBC",
-                "date": "2026-12-22T03:11:12Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Gold-Silver Price: सोने-चांदी की कीमतों में गिरावट, जानें 22 दिसंबर को देश के प्रमुख शहरों का भाव",
-                "desc": "Gold-Silver Price: 22 दिसंबर को सोने-चांदी की कीमतों में गिरावट देखने को मिला है। 24 कैरेट गोल्ड ₹1,28,547 प्रति 10 ग्राम। वहीं, चांदी की कीमत का औसत भाव ₹1,51,778 प्रति किलोग्राम है।",
-                "image": "https://media.assettype.com/navbharatlive%2F2026-12-20%2Fqmjyyz63%2FGold-Silver-Price.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-                "url": "https://navbharatlive.com/business/gold-silver-price-fall-22-december-2026-city-wise-gold-silver-rates-india-ags10",
-                "source": "Navbharat Live",
-                "date": "2026-12-22T02:57:34Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "सियासी पिच पर 'रनअप': क्रिकेटर शमी रालोद से शुरू करेंगे राजनीतिक पारी, यूपी की इस सीट पर दावेदारी की चर्चा",
-                "desc": "क्रिकेटर मोहम्मद शमी जल्द ही राष्ट्रीय लोकदल रालोद से अपनी राजनीतिक पारी शुरू कर सकते हैं। रालोद अध्यक्ष जयन्त चौधरी 28 दिसंबर को अमरोहा में उन्हें पार्टी की सदस्यता दिला सकते हैं, और वह अमरोहा सदर से दावेदारी पेश कर सकते हैं।",
-                "image": "https://www.jagranimages.com/images/2026/12/22/template/image/mohammad-shami-1797908014646_v.webp",
-                "url": "https://www.jagran.com/uttar-pradesh/amroha-city-cricketer-mohammed-shami-to-join-rld-start-political-career-in-amroha-sadar-seat-40476936.html",
-                "source": "Jagran",
-                "date": "2026-12-22T02:57:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "2021 में थी ₹54000 करोड़ की कंपनी... अब कर्ज नहीं चुका पा रही, OLA पर क्यों गहराया संकट?",
-                "desc": "Ola Cabs Faces Crisis: एक समय देश के स्टार्टअप इकोसिस्टम की सबसे बड़ी सफलता की कहानियों में शामिल रही ओला कैब्स की हालत अब बिल्कुल बदल चुकी है. कैब सर्विस से लेकर क्विक कॉमर्स और विदेशों में विस्तार तक, कंपनी की कई योजनाएं बंद हो चुकी हैं. अब कर्ज चुकाने में नाकामी ने उसके भविष्य पर एक और बड़ा सवाल खड़ा कर दिया है.",
-                "image": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b29eb63ddbe6-from-73-billion-valuation-to-debt-default-what-went-wrong-with-ola-cabs-2215471-16x9.png",
-                "url": "https://www.aajtak.in/business/news/story/bhavish-aggarwal-ola-cabs-debt-default-ani-technologies-credit-rating-downgrade-valuation-dip-dpmx-smsr-2727786-2026-12-22",
-                "source": "AajTak",
-                "date": "2026-12-22T02:54:46Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Naseeruddin Shah on Dhurandhar: 'धुरंधर ऑफर करने आए तो घर से निकाल दूंगा', बोले नसीरुद्दीन शाह, खुद को बताया 'दिमागी नक्सल'",
-                "desc": "नसीरुद्दीन शाह ने धुरंधर जैसी फिल्म पर तीखा कमेंट किया है. उन्होंने कहा कि अगर उन्हें ऐसी फिल्म ऑफर हुई, तो वो सामने वाले को घर से भगा देंगे. एक्टर ने इसी के साथ खुद को दिमागी नक्सल भी बताया. आखिर वो ऐसा क्यों बोले?",
-                "image": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b296841e7a53-naseeruddin-shah-on-dhurandhar-215616500-16x9.jpg",
-                "url": "https://www.aajtak.in/entertainment/bollywood-news/story/naseeruddin-shah-on-dhurandhar-offer-called-himself-dimagi-naxal-jane-bhi-do-yaaro-mahabharat-scene-tmovj-dskc-2727705-2026-12-22",
-                "source": "AajTak",
-                "date": "2026-12-22T02:32:50Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "गोल्ड लोन लेने वालों को राहत? वित्त मंत्री और RBI ने गहनों की नीलामी पर कही बड़ी बात",
-                "desc": "भारत में लोग जरूरत पड़ने पर गोल्ड लोन लेते हैं. ऐसे में सोने की कीमतों में गिरावट के कारण बैंकों में गिरवी रखे गहने गंवाने का डर लोगों की परेशानी बढ़ा रहा है. इस मामले में अब सरकार और आरबीआई ने बैंकों से बड़ी बात कही है. इससे उन परिवारों को कुछ राहत मिलने की उम्मीद है, जो अपना सोना वापस पाने के लिए रकम जुटाने की कोशिश कर रहे हैं.",
-                "image": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b29dbf4b1362-rbi-says-auction-should-be-last-resort--fm-asks-banks-to-give-more-time-220955610-16x9.png",
-                "url": "https://www.aajtak.in/business/news/story/gold-loan-borrowers-pledged-jewellery-auction-relief-fm-nirmala-sitharaman-rbi-banks-nbfcs-dpmx-smsr-2727757-2026-12-22",
-                "source": "AajTak",
-                "date": "2026-12-22T02:10:07Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "अमेरिका-ईरान फिर आमने-सामने, कुवैत में पैट्रियट डिफेंस सिस्टम निशाने पर",
-                "desc": "ईरान के रिवोल्यूशनरी गार्ड्स ने दावा किया है कि उसने कुवैत के अली अल सलेम एयरबेस पर अमेरिकी पैट्रियट मिसाइल डिफेंस सिस्टम को निशाना बनाया है. ईरानी मीडिया के मुताबिक, यह कार्रवाई ईरानी हवाई क्षेत्र के उल्लंघन और दक्षिणी जास्क इलाके में अमेरिका के कथित नाकाम हमले के जवाब में की गई.",
-                "image": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b29d89f6ac85-iran-us-war--us-iran-news-today-225542180-16x9.png",
-                "url": "https://www.aajtak.in/world/story/iran-revolutionary-guards-claims-targeting-us-patriot-missile-system-kuwait-ali-al-salem-airbase-ntc-apdy-dskc-2727756-2026-12-22",
-                "source": "AajTak",
-                "date": "2026-12-22T01:52:10Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "बांग्लादेश में मचे बवाल के बीच शेख हसीना ने वतन लौटने की बता दी तारीख, 25 से 27 दिसंबर के बीच जाएंगी",
-                "desc": "बांग्लादेश की निर्वासित पूर्व पीएम शेख हसीना ने अपने वतन वापसी की तारीख का ऐलान कर दिया है। उन्होंने कहा है कि वो 25 से 27 दिसंबर के बीच कभी भी अपने देश वापस लौट सकती हैं।",
-                "image": "https://resize.indiatv.in/resize/newbucket/1200_-/2026/12/sheikh-hasina-1-1797901930.jpg",
-                "url": "https://www.indiatv.in/world/asia/between-bangladesh-violence-sheikh-hasina-reveals-date-for-return-to-country-december-25-to-27-2026-12-22-1260914",
-                "source": "India TV Hindi",
-                "date": "2026-12-22T01:19:05Z",
-                "priority": "STANDARD"
             }
         ],
         "business": [
+            {
+                "title": "16 साल बाद बैंकों में कैश की सबसे बड़ी कमी: कंपनियों ने एडवांस टैक्स के लिए पैसा निकाला; RBI से उधार लेने पड़े ₹3.4 लाख करोड़ - India Banks Cash Shortage; Liquidity Crisis Impact - RBI",
+                "desc": "India Banking System Liquidity Shortage RBI Action Update; देश के बैंकों में इन दिनों नकदी की भारी कमी हो गई है। बैंकों के पास रोजमर्रा के कामों के लिए ₹3.4 लाख करोड़ कम पड़ रहे हैं।",
+                "image": "https://images.bhaskarassets.com/thumb/730x0/web2images/521/2026/12/23/new_project__96_1798006846427.jpg",
+                "url": "https://www.bhaskar.com/g/business/news/rbi-banking-liquidity-crisis-india-tax-payment-impact-update-140072848.html",
+                "source": "Dainik Bhaskar",
+                "date": "2026-12-23T12:34:45Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "इन 9 शेयरों में भारी तबाही, हर एक स्‍टॉक में लगा 20% का लोअर सर्किट",
+                "desc": "शेयर बाजार में आज भी 9 शेयरों में 20 फीसदी का लोअर सर्किट लगा. ये स्टॉक इंट्राडे के दौरान या मार्केट बंद होने तक 20 फीसदी गिरकर बंद हुए. वहीं कल भी इनमें से 6 शेयरों में 20 फीसदी की गिरावट आई थी.",
+                "image": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b2bb7f7eea22-sensex--nifty-crash-231627413-16x9.jpg",
+                "url": "https://www.aajtak.in/business/news/story/nse-nine-stocks-crash-20-percent-today-tutd-dskc-2728953-2026-12-23",
+                "source": "AajTak",
+                "date": "2026-12-23T12:01:48Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "SME IPO Rule Change: सेबी ने बदले SME IPO के नियम, अब सिर्फ ₹1 लाख से कर सकेंगे निवेश",
+                "desc": "सेबी ने एसएमई आईपीओ को लेकर बड़ा बदलाव किया है. अब एसएमई आईपीओ में निवेश की रकम 2 लाख रुपये कम करके 1 लाख रुपये करने जा रहा है. इसके साथ ही कुछ और बदलाव लागू किए जाने वाले हैं.",
+                "image": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b2ba98e6e8d2-the-overhaul-comes-as-sme-ipo-fundraising-moderated-to-9-4006-crore-across-208-issues-through-dece-234524548-16x9.jpg",
+                "url": "https://www.aajtak.in/business/news/story/sebi-rules-change-sme-ipo-minimum-size-cut-to-one-lakh-tutd-dskc-2728914-2026-12-23",
+                "source": "AajTak",
+                "date": "2026-12-23T11:18:31Z",
+                "priority": "STANDARD"
+            },
             {
                 "title": "WhatsApp यूजर्स की हुई मौज! फोन ऑफलाइन होने पर ईमेल से पता चलेगा कितने मैसेज-कॉल छूटे",
                 "desc": "WhatsApp के मैसेज ईमेल पर आने लगें तो कैसा होगा? दरअसल कंपनी एक अनोखे फीचर की टेस्टिंग कर रही है. अगर आपका फोन बंद है और वॉट्सऐप पर मैसेज आ रहा है तो ये नोटिफिकेशन के जरिए आपको ईमेल पर बताया जाएगा.",
@@ -1055,36 +1082,99 @@
                 "source": "AajTak",
                 "date": "2026-12-21T12:02:56Z",
                 "priority": "STANDARD"
-            },
-            {
-                "title": "₹10 लाख से कम कीमत, पेट्रोल, सीएनजी और इलेक्ट्रिक के विकल्प... 2027 में लॉन्च होंगी ये 5 सस्ती कारें",
-                "desc": "साल 2027 में Maruti Suzuki, Tata Motors, Volkswagen, Renault और Hyundai जैसी कंपनियां, ₹10 लाख के अंदर नई गाड़ियां लॉन्च करने वाली हैं.",
-                "image": "https://wpmedia.prabhatkhabar.com/uploads/2026/12/21/1797853902057/sizes/volkswagen-tera-photo-vwgrupodietrichcom-eac4b2-hero.webp",
-                "url": "https://www.prabhatkhabar.com/automobile/5-upcoming-cars-under-10-lakh-in-india-2027-maruti-tata-hyundai-volkswagen-renault",
-                "source": "Prabhat Khabar",
-                "date": "2026-12-21T11:54:11Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "गौतम अदाणी ने तोड़ी चुप्पी, एयरलाइन बिजनेस में एंट्री और राकेश गंगवाल के साथ साझेदारी पर दिया ये जवाब",
-                "desc": "अदाणी एंटरप्राइजेज ने इंडिगो के सह-संस्थापक राकेश गंगवाल के साथ एयरलाइन सेक्टर में एंट्री के लिए किसी बड़ी साझेदारी की खबरों का खंडन किया है। कंपनी ने कहा कि फिलहाल ऐसी कोई महत्वपूर्ण गतिविधि विचाराधीन नहीं है, हालांकि मीडिया रिपोर्ट्स में शुरुआती बातचीत का जिक्र है।",
-                "image": "https://www.jagranimages.com/images/2026/12/21/template/image/adani-group-on-airline-business-1797849059883_v.webp",
-                "url": "https://www.jagran.com/business/biz-gautam-adani-group-denies-airline-venture-talks-with-rakesh-gangwal-40476269.html",
-                "source": "Jagran",
-                "date": "2026-12-21T10:45:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "सोना सस्ता हुआ तो गोल्ड लोन लेने वालों की बढ़ेगी टेंशन? संसद में सरकार ने दिया जवाब",
-                "desc": "सोना सस्ता होने पर गोल्ड लोन कंपनियां आपसे एक्स्ट्रा सोना या फिर पैसे मांग सकती हैं. लोन नहीं चुकाने पर नियमों के तहत गहनों की नीलामी भी हो सकती है. जानिए पूरी बात.",
-                "image": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/21/b4e02786122c06ff4ba0f666b055cb3f17978492449331216_original.png?impolicy=abp_cdn&imwidth=1200",
-                "url": "https://www.abplive.com/business/drop-in-gold-prices-cause-concern-for-those-with-gold-loans-government-responds-in-parliament-3229974",
-                "source": "ABP News",
-                "date": "2026-12-21T10:34:47Z",
-                "priority": "STANDARD"
             }
         ],
         "entertainment": [
+            {
+                "title": "नसीरुद्दीन शाह ने 'धुरंधर' पर क्या कहा, जिसकी करण जौहर, राकेश बेदी और फ़िल्म संगठनों ने की आलोचना",
+                "desc": "इस मामले पर फ़िल्म इंडस्ट्री से जुड़ी कई हस्तियों की टिप्पणी सामने आई है. कुछ ने बिना नाम लेकर नसीरुद्दीन शाह पर निशाना साधा, जबकि कुछ ने नाम लेकर उनके बयान की आलोचना की.",
+                "image": "https://ichef.bbci.co.uk/news/1200/branded_hindi/bcf1/live/3f124e20-fec6-11f1-85ac-257e9fa6abf3.png",
+                "url": "https://www.bbc.com/hindi/articles/cm4gg5v8xgpeo",
+                "source": "BBC",
+                "date": "2026-12-23T13:08:45Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "King Box Office Day 1 Advance Booking: शाहरुख की 'किंग' ने एडवांस बुकिंग में रचा इतिहास, तोड़ा सलमान की 'मातृभूमि' का रिकॉर्ड",
+                "desc": "शाहरुख खान की फिल्म 'किंग' ने रिलीज़ से एक दिन पहले भारत में एडवांस बुकिंग से ₹47 करोड़ और दुनिया भर में ₹60 करोड़ की कमाई की है. इसी के साथ इसने एडवांस बुकिंग में सलमान खान की फिल्म का रिकॉर्ड तोड़ दिया.",
+                "image": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b2bbea584d65-king-box-office-day-1-advance-booking-232924159-16x9.jpg",
+                "url": "https://www.aajtak.in/entertainment/bollywood-news/story/shah-rukh-khan-king-beats-lifetime-collection-of-salman-khan-maatrubhumi-advance-booking-60-crore-before-release-tmovg-dskc-2728978-2026-12-23",
+                "source": "AajTak",
+                "date": "2026-12-23T12:39:38Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Govinda OTT Debut: सुनीता के बाद OTT पर गोविंदा का डेब्यू, फिल्म से पहले रियलिटी शो में मचाएंगे धमाल, खत्म हुआ वनवास",
+                "desc": "गोविंदा प्राइम वीडियो के रियलिटी शो 'अलायंस' सीजन 2 में शामिल हो गए हैं. शो का पहला प्रोमो आउट हो चुका है. वो शो में कंटेस्टेंट्स बनकर आ रहे हैं या होस्ट अब तक ये साफ नहीं हो पाया है.",
+                "image": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b2ba494425de-sunita-ahuja-takes-dig-at-husband-govinda-over-his-affair-190256652-16x9.jpg",
+                "url": "https://www.aajtak.in/entertainment/ott/story/govinda-alliance-season-2-ott-debut-after-wife-sunita-ahuja-video-fans-surprised-tmovb-dskc-2728890-2026-12-23",
+                "source": "AajTak",
+                "date": "2026-12-23T11:56:05Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "क्लिंट ईस्टवुड के निधन पर बॉलीवुड सितारों ने जताया दुख: अनुपम खेर बोले- शिमला में उनकी फिल्म देखकर खरीदी थी काउबॉय हैट - Anupam Kher Tribute to Clint Eastwood",
+                "desc": "Anupam Kher recalls buying cowboy hat after watching Clint Eastwood film in Shimla. Latest Updates. हॉलीवुड के दिग्गज अभिनेता और फिल्ममेकर क्लिंट ईस्टवुड के निधन से दुनियाभर के सिनेमा जगत में शोक की लहर है। अनुपम खेर ने बताया कि शिमला में उनकी फिल्म द गुड, द बैड एंड द अग्ली देखने के बाद वह उनके इतने बड़े फैन बन गए थे कि उन्होंने काउबॉय हैट खरीद ली थी।",
+                "image": "https://images.bhaskarassets.com/thumb/730x0/web2images/521/2026/12/23/comp_1__3_1798024153454.gif",
+                "url": "https://www.bhaskar.com/g/entertainment/bollywood/news/anupam-kher-shimla-clint-eastwood-tribute-cowboy-hat-bollywood-140075912.html",
+                "source": "Dainik Bhaskar",
+                "date": "2026-12-23T11:51:41Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "गोविंदा बने 'अलायंस 2' के पहले कंफर्म कंटेस्टेंट, जनवरी 2027 में शुरू होगा कुणाल खेमू का शो",
+                "desc": "गोविंदा प्राइम वीडियो के 'अलायंस सीजन 2' में पहले 'एलाई' के तौर पर नजर आएंगे। अभिनेता को एक खास वीडियो के जरिए पेश किया गया, जिसमें उनकी मशहूर 'नंबर 1' फिल्मों की झलक देखने को मिली।",
+                "image": "https://resize.indiatv.in/resize/newbucket/1200_-/2026/12/untitled-design-2026-12-23t153346-1798020144.jpg",
+                "url": "https://www.indiatv.in/entertainment/ott/govinda-joins-alliance-season-2-as-first-confirmed-contestant-kunal-kemmu-hosted-show-to-premiere-in-january-2026-12-23-1261187",
+                "source": "India TV Hindi",
+                "date": "2026-12-23T10:33:01Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "बिग बॉस 20: सलमान ख़ान की टिप्पणी से नाराज़ एमसी स्टैन ने टॉयलेट में फेंकी विनिंग ट्रॉफ़ी",
+                "desc": "बिग बॉस से जुड़ा विवाद तब और बढ़ गया जब सीज़न 16 के विजेता एमसी स्टैन ने टॉयलेट में फेंकी हुई अपनी ट्रॉफ़ी की फ़ोटो सोशल मीडिया पर साझा की. इससे पहले अभिनेता सलमान ख़ान ने उन पर एक टिप्पणी की थी.",
+                "image": "https://ichef.bbci.co.uk/news/1200/branded_hindi/f313/live/d41c82d0-feb5-11f1-9254-ef00a0bb8b1e.png",
+                "url": "https://www.bbc.com/hindi/articles/c6z77jd1jz2ro",
+                "source": "BBC",
+                "date": "2026-12-23T10:32:04Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Actress Bikini Photos: बिकिनी में 33 साल की हसीना, समंदर की लहरों के बीच दिखाई बोल्डनेस, दिल हारे फैंस",
+                "desc": "शाहरुख खान के बेटे आर्यन खान की वेब सीरीज 'द बैड्स ऑफ बॉलीवुड' में खास रोल निभाकर आन्या सिंह चर्चा में आईं. आन्या को फैंस का तगड़ा प्यार मिला.",
+                "image": "https://akm-img-a-in.tosshub.com/aajtak/images/photo_gallery/202612/6b2b45f035110-photo-instagram-anyasinghofficial-235422664-16x9.jpg",
+                "url": "https://www.aajtak.in/entertainment/news/photo/actress-anya-singh-slayed-in-reveling-bikini-beach-sensuous-photos-fans-surprised-tmovf-2728575-2026-12-23",
+                "source": "AajTak",
+                "date": "2026-12-23T10:31:38Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "एक ही धुन पर बने 4 गाने, अलग-अलग संगीतकारों ने दिया संगीत; कभी अलका तो कभी Kumar Sanu ने दी आवाज",
+                "desc": "बॉलीवुड में ऐसे चार गाने हैं जिनकी धुनें एक जैसी हैं, जबकि उनके संगीतकार अलग-अलग रहे हैं। यह दिखाता है कि कैसे संगीतकार कभी-कभी मिलती-जुलती धुनों से प्रेरणा लेते हैं, खासकर 90 के दशक में।",
+                "image": "https://www.jagranimages.com/images/2026/12/23/template/image/kumarsanualkaa-1798015885514_v.webp",
+                "url": "https://www.jagran.com/entertainment/bollywood-four-bollywood-songs-made-with-same-melody-sung-by-alka-yagnik-kumar-sanu-udit-narayan-and-anuradha-paudwal-40478449.html",
+                "source": "Jagran",
+                "date": "2026-12-23T09:58:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Arvind Akela Kallu Kajal Raghwani Bhojpuri Song: कल्लू का सॉन्ग 'मुसुकिया' यूट्यूब पर मचा रहा धूम, छाई अरविंद अकेला और काजल राघवानी की जोड़ी",
+                "desc": "अरविंद अकेला कल्लू और काजल राघवानी की रोमांटिक जोड़ी ने भोजपुरी गाने ‘मुसुकिया’ में प्यार का रंग जमा दिया है. फिल्म ‘प्रेम विवाह’ के इस गाने को कल्लू और खुशी कक्कड़ ने अपनी आवाज दी है.",
+                "image": "https://c.ndtvimg.com/2026-12/gm2ttnppm_arvind_625x300_23_December_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1600,height=900;Composite,image=(url=https://c.ndtvimg.com/2026-10/t0mulh68_ndtv-india_625x300_13_October_26.png),yPosition=25,xPosition=25,gravity=NorthWest",
+                "url": "https://ndtv.in/bhojpuri-cinema/bhojpuri-song-musukiya-takes-youtube-by-storm-arvind-akela-kallu-kajal-raghwani-romantic-chemistry-khushi-kakkar-voice-12503637",
+                "source": "NDTV India",
+                "date": "2026-12-23T09:45:04Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Christmas पर सोनम कपूर ने बेटे वायु संग सजाया घर, खिलौनों वाला क्रिसमस ट्री...रॉयल डेकोर, आप भी लें आइडियाज",
+                "desc": "क्रिसमस पर सोनम कपूर ने बेटे वायु के साथ अपने घर को बेहद खूबसूरती से सजाया है. कहीं खिलौनों और रंगीन रिबन वाला क्रिसमस ट्री है, तो कहीं लाल गुलाब, मोमबत्तियां और बड़े क्रिस्टल झूमर घर को रॉयल लुक दे रहे हैं. देखें उनके घर की तस्वीरें और लें शानदार क्रिसमस डेकोर आइडियाज.",
+                "image": "https://akm-img-a-in.tosshub.com/aajtak/images/photo_gallery/202612/6b2b934055934-sonam-kapoor-christmas-decoration-ideas-photo-itg-232414888-16x9.jpg",
+                "url": "https://www.aajtak.in/lifestyle/home-living/photo/sonam-kapoor-christmas-home-decoration-with-son-vayu-rudralokh-christmas-tree-decor-photos-tvist-2728825-2026-12-23",
+                "source": "AajTak",
+                "date": "2026-12-23T09:43:22Z",
+                "priority": "STANDARD"
+            },
             {
                 "title": "अलायंस सीजन 2:रियलिटी शो में नजर आएंगे गोविंदा, एंट्री कन्फर्म करते हुए साझा किया वीडियो; जानें कब होगा शुरू?",
                 "desc": "गोविंदा जल्द बड़े पर्दे से निकल कर रियलिटी शो में एंट्री लेने वाले है। \nवह रियलिटी शो ‘अलायंस 2' में नजर आएंगे। \nमेकर्स द्वारा जारी किये गए प्रोमो में वह इसकी घोषणा करते दिखाई दिये।",
@@ -1534,99 +1624,99 @@
                 "source": "AajTak",
                 "date": "2026-12-22T03:50:07Z",
                 "priority": "STANDARD"
-            },
-            {
-                "title": "नसीरुद्दीन शाह ने 'धुरंधर' की आलोचना की: बोले- ऐसी फिल्म का ऑफर देने वाले को लात मारकर घर से निकाल दूंगा - Naseeruddin Shah Criticizes Film Dhurandhar",
-                "desc": "Naseeruddin Shah slams Dhurandhar movie offer, slams filmmakers in recent statement. Latest updates on Dainik Bhaskar. नसीरुद्दीन शाह ने धुरंधर की आलोचना की है। उन्होंने कहा कि अगर उन्हें धुरंधर जैसी फिल्म में काम करने का ऑफर मिला, तो वह फिल्म बनाने वाले को अपने घर से बाहर निकाल देंगे।",
-                "image": "https://images.bhaskarassets.com/thumb/730x0/web2images/521/2026/12/22/dbgifmagic__65_1797909651401.gif",
-                "url": "https://www.bhaskar.com/g/entertainment/bollywood/news/naseeruddin-shah-criticizes-dhurandhar-film-statement-bollywood-140061567.html",
-                "source": "Dainik Bhaskar",
-                "date": "2026-12-22T03:35:24Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Govinda Son Yashvardhan Emotional Post: 63 साल के हुए गोविंदा, पापा के लिए बेटे यशवर्धन की इमोशनल पोस्ट, दिखाई पुरानी यादों की झलक",
-                "desc": "गोविंदा के 63वें जन्मदिन पर फैंस की दुआओं के बीच बेटे यशवर्धन ने बचपन की अनसीन फोटो शेयर कर सबसे खास तोहफा दिया. 'हीरो नंबर 1' को मिले बर्थडे सरप्राइज ने सोशल मीडिया पर फैंस का दिल जीत लिया.",
-                "image": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b29e74cb1687-govinda-son-yashvardhan-ahuja-emotional-225819432-16x9.jpg",
-                "url": "https://www.aajtak.in/entertainment/bollywood-news/story/govinda-63rd-birthday-son-yashvardhan-ahuja-emotional-post-unseen-photo-debut-movie-hero-ki-heroine-tmovf-dskc-2727791-2026-12-22",
-                "source": "AajTak",
-                "date": "2026-12-22T03:10:06Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Naseeruddin Shah on Dhurandhar: 'धुरंधर ऑफर करने आए तो घर से निकाल दूंगा', बोले नसीरुद्दीन शाह, खुद को बताया 'दिमागी नक्सल'",
-                "desc": "नसीरुद्दीन शाह ने धुरंधर जैसी फिल्म पर तीखा कमेंट किया है. उन्होंने कहा कि अगर उन्हें ऐसी फिल्म ऑफर हुई, तो वो सामने वाले को घर से भगा देंगे. एक्टर ने इसी के साथ खुद को दिमागी नक्सल भी बताया. आखिर वो ऐसा क्यों बोले?",
-                "image": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b296841e7a53-naseeruddin-shah-on-dhurandhar-215616500-16x9.jpg",
-                "url": "https://www.aajtak.in/entertainment/bollywood-news/story/naseeruddin-shah-on-dhurandhar-offer-called-himself-dimagi-naxal-jane-bhi-do-yaaro-mahabharat-scene-tmovj-dskc-2727705-2026-12-22",
-                "source": "AajTak",
-                "date": "2026-12-22T02:32:50Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Celebs Got Married In 2026: काव्या मारन-अनिरुद्ध से आमिर खान तक, 2026 में इन सितारों की शादियों की रही धूम",
-                "desc": "किसी ने शाही अंदाज में सात फेरे लिए गए, तो किसी ने परिवार और करीबी दोस्तों की मौजूदगी में सादगी से जश्न मनाया गया. आइए एक नजर डालते हैं 2026 की उन बड़ी शादियों पर, जिनकी चर्चा देशभर में सबसे ज्यादा रही.",
-                "image": "https://akm-img-a-in.tosshub.com/aajtak/images/photo_gallery/202612/6b2905dc2ca07-biggest-weddings-of-2026-215626881-16x9.jpg",
-                "url": "https://www.aajtak.in/entertainment/bollywood-news/photo/anirudh-ravichander-kavya-maran-aamir-khan-gauri-spratt-rashmika-mandanna-vijay-deverakonda-stars-got-married-in-2026-tmovf-2726839-2026-12-22",
-                "source": "AajTak",
-                "date": "2026-12-22T02:00:05Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Year Ender: 2026 में किन हस्तियों ने दुनिया को अलविदा कहा? देखें पूरी लिस्ट",
-                "desc": "Year Ender 2026: साल 2026 जाते-जाते राजनीति, सिनेमा, संगीत, साहित्य, कारोबार और खेल जगत की कई ऐसी दिग्गज हस्तियों को हमसे छीन ले गया, जिन्होंने दशकों तक अपने काम से दुनिया को दिशा दी.",
-                "image": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/21/66be5376d664303ce99d253f2235d9f217978623830721014_original.jpg?impolicy=abp_cdn&imwidth=1200",
-                "url": "https://www.abplive.com/gk/year-ender-2026-prominent-personalities-passed-away-ajit-pawar-nana-patekar-asha-bhosle-ayatollah-khamenei-3230086",
-                "source": "ABP News",
-                "date": "2026-12-22T01:53:41Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Superhero Movies 2026: सुपरहीरोज का दौर, नए विलेन और पुरानी फ्रेंचाइजी... 2026 में हॉलीवुड?",
-                "desc": "साल 2026 में सुपरहीरो मूवीज ने बॉक्स ऑफिस के साथ-साथ टीवी टीआरपी रेटिंग्स पर भी अपना दम दिखाया. स्पाइडरमैन जहां साल की सबसे कमाऊ फिल्म बनी, तो लैंटर्न्स शो ने अपने एक्सपेरिमेंट से कॉमिक लवर्स को इंप्रेस किया.",
-                "image": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b295e0c4ca33-from-avengers-doomsday-to-spider-man-top-superhero-movies-series-of-2026-211242798-16x9.jpg",
-                "url": "https://www.aajtak.in/entertainment/hollywood/story/hollywood-superhero-movies-2026-year-ender-spiderman-avengers-lanterns-marvel-dc-tmovj-dskc-2727688-2026-12-22",
-                "source": "AajTak",
-                "date": "2026-12-22T01:37:27Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "'दो महीने और शराब पीता तो जिंदा नहीं बचता', जितेंद्र को याद आए 27 साल पुराने दिन",
-                "desc": "अभिनेता जितेंद्र ने हाल ही में एक पॉडकास्ट में शराब की लत से अपने संघर्ष के बारे में खुलकर बात की. उन्होंने कहा 1995 के बाद उनकी ये लत बहुत बढ़ गई थी.",
-                "image": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b28c8a79fa9b-jeetendra-kapoor-213518421-16x9.jpg",
-                "url": "https://www.aajtak.in/entertainment/bollywood-news/story/veteran-actor-jeetendra-heavy-drinking-alcohol-addiction-27-years-ago-tmov-dskc-2727297-2026-12-22",
-                "source": "AajTak",
-                "date": "2026-12-22T01:00:07Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Koffee With Karan 9: 53 साल की मलाइका अरोड़ा के पीछे पड़े समय रैना! करण जौहर के शो पर किया रोस्ट, Video",
-                "desc": "करण जौहर के शो पर यूट्यूब की दुनिया में छा चुके तन्मय भट, समय रैना और कोरियोग्राफर फराह खान आने वाले हैं. उन्हें मलाइका अरोड़ा भी जॉइन करेंगी, जिनके साथ समय खूब मस्ती भी करते नजर आएंगे.",
-                "image": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b2948776656a-samay-raina-roasts-malaika-arora-in-kwk-9-214038188-16x9.jpg",
-                "url": "https://www.aajtak.in/entertainment/bollywood-news/story/samay-raina-mocks-malaika-arora-standup-act-tanmay-bhat-farah-khan-karan-johar-koffee-with-karan-season-9-tmovj-dskc-2727672-2026-12-21",
-                "source": "AajTak",
-                "date": "2026-12-21T16:00:07Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "राजा भेरवानी:'नागिन' फेम अभिनेता का 55 की उम्र में निधन, एक दिन पहले सोहेल खान की पार्टी में हुए थे शामिल",
-                "desc": "राजा भेरवानी को मुंबई स्थित उनके घर पर कार्डियक अरेस्ट आया था।\nसोमवार को 4 बजे ही उनका अंतिम संस्कार सांताक्रूज श्मशान घाट में किया गया।\nबताया जा रहा है कि अभिनेता निधन से एक दिन पहले सोहेल खान की पार्टी का हिस्सा बने थे।",
-                "image": "https://staticimg.amarujala.com/assets/images/2026/12/21/raja-bharavana_f8aa46954d0576cb7d8c81bd9a9905b6.jpeg?w=1200&dpr=1.0",
-                "url": "https://www.amarujala.com/entertainment/raja-bherwani-dies-tujhe-meri-kasam-actor-at-the-age-of-55-due-to-cardiac-arrest-2026-12-21",
-                "source": "Amar Ujala",
-                "date": "2026-12-21T15:44:26Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Pushpak Vimaan Trailer Review: पाताल लोक और कोहरा के बाद अब 'पुष्पक विमान' की होगी सवारी, कॉमेडी-गोलमाल से भरपूर, मजेदार है ट्रेलर",
-                "desc": "पाताल लोक और कोहरा के राइटर सुदीप शर्मा एक नई वेब सीरीज पुष्पक विमान लेकर आए हैं. हालांकि ये शो बाकी दोनों से बिल्कुल अलग है, क्योंकि इसमें कॉमेडी, कंफ्यूजन और गोलमाल- तीनों चीजों की भरमार है.",
-                "image": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b292c119f7d8-pushpak-vimaan-trailer-review-213928516-16x9.jpg",
-                "url": "https://www.aajtak.in/entertainment/bollywood-news/story/pushpak-vimaan-netflix-series-trailer-review-jaideep-ahlawat-abhishek-banerjee-barun-sobti-tmovj-dskc-2727627-2026-12-21",
-                "source": "AajTak",
-                "date": "2026-12-21T15:00:06Z",
-                "priority": "STANDARD"
             }
         ],
         "sports": [
+            {
+                "title": "आईपीएल से रिटायरमेंट, पंजाब किंग्स को धोखा, मारको यानसन ने कहा- ऐसा खिलाड़ी नहीं बनना जो सिर्फ लीग्स खेलता रहा",
+                "desc": "Marco Jansen: 7 करोड़ के रिटेंशन के बाद 26 वर्षीय मार्को यानसन के आईपीएल संन्यास से विवाद छिड़ गया है। अब उन्होंने एक बड़ा बयान दिया है।",
+                "image": "https://static.langimg.com/nbt/thumb/136986114/marco-jansen.jpg?imgsize=494936&width=1600&height=900&resizemode=75",
+                "url": "https://navbharattimes.indiatimes.com/sports/cricket/cricket-news/marco-jansen-on-ipl-retirement-said-do-not-want-to-be-seen-as-someone-who-just-played-leagues/articleshow/136985736.cms",
+                "source": "Navbharat Times",
+                "date": "2026-12-23T13:43:03Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "अरे ये क्या हुआ! मैदान में अचानक घुस गया शख्स, हरमनप्रीत और जेमिमा डर गईं, टला खतरा",
+                "desc": "IND A vs SA A: ब्लोमफोंटेन में दक्षिण अफ्रीका को 154 रनों से हराकर 3-0 से सीरीज जीतने के बाद पिच इनवेडर की घटना से भारतीय खेमा चौंक गया।",
+                "image": "https://static.langimg.com/nbt/thumb/136985601/indian-women-team.jpg?imgsize=309820&width=1600&height=900&resizemode=75",
+                "url": "https://navbharattimes.indiatimes.com/sports/cricket/cricket-news/pitch-invader-startles-india-women-after-3-0-odi-sweep-in-bloemfontein/articleshow/136981969.cms",
+                "source": "Navbharat Times",
+                "date": "2026-12-23T13:24:01Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "नमन धीर पर ICC का बड़ा एक्शन, राजकोट में जीत के 24 घंटे के अंदर ही सुनाई गंभीर सजा",
+                "desc": "भारतीय टीम के स्टार ऑलराउंडर नमन धीर को लेकर एक बड़ी खबर सामने आ रही है. राजकोट में श्रीलंका के खिलाफ मैच के दौरान नमन से हुई एक गलती उन पर भारी पड़ गई है.",
+                "image": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b2bc52ff0000-naman-dhir-235718700-16x9.jpg",
+                "url": "https://www.aajtak.in/sports/cricket/story/icc-sanctions-naman-dhir-for-breaching-code-of-conduct-in-india-vs-sri-lanka-1st-t20i-aksp-dskc-2729005-2026-12-23",
+                "source": "AajTak",
+                "date": "2026-12-23T13:00:06Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "बेहद खूबसूरत हैं आयरिश क्रिकेटर गैबी लुईस, आयरलैंड टीम के स्टार क्रिकेटर हैरी टेक्टर से की सगाई",
+                "desc": "आयरिश क्रिकेट के दो सितारे, गैबी लुईस और हैरी टेक्टर, अब एक हो गए हैं. दोनों ने सिडनी के खूबसूरत तट पर सगाई कर ली है, जिसकी तस्वीरें सोशल मीडिया पर वायरल हैं....",
+                "image": "https://wpmedia.prabhatkhabar.com/uploads/2026/12/23/1798030217684/sizes/gaby-lewis-07d708-hero.webp",
+                "url": "https://www.prabhatkhabar.com/sports/beautiful-irish-cricketer-gaby-lewis-harry-tector-engagement-ireland-cricket-couple-instagram",
+                "source": "Prabhat Khabar",
+                "date": "2026-12-23T12:57:53Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "पाकिस्तान के तेज गेंदबाज ने PSL पर उठाए सवाल, विदेशी खिलाड़ियों को करोड़ों देने पर दिया बयान",
+                "desc": "Haris Rauf Statement: पाकिस्तान के तेज गेंदबाज हारिस रऊफ ने PSL में विदेशी खिलाड़ियों को करोड़ों देने पर सवाल उठाए हैं. उन्होंने कहा कि लोकल खिलाड़ियों को भी पैसा मिलना चाहिए.",
+                "image": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/23/fd7438df3f71cf3bd448442e658607891798028187376143_original.jpg?impolicy=abp_cdn&imwidth=1200",
+                "url": "https://www.abplive.com/sports/cricket/pakistani-fast-bowler-haris-rauf-raises-questions-about-the-psl-comments-on-paying-millions-to-foreign-players-like-mitchell-marsh-3230942",
+                "source": "ABP News",
+                "date": "2026-12-23T12:41:27Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "'आखिर इतना पैसा आ कहां से रहा है?' PSL में भारी-भरकम डील्स देख नासिर हुसैन ने दिखाया आईना, PCB को दी गजब की सलाह",
+                "desc": "नासिर हुसैन ने PSL के मौजूदा रवैये पर गहरी चिंता जताते हुए कुछ जरूरी बातों का जिक्र किया है. हुसैन के मुताबिक दूसरे देशों से करोड़ों में खिलाड़ियों को पीएसएल में लाने की जगह पीसीबी को ग्रासरूट लेवल पर काम करना चाहिए और वहां पैसों का सही इस्तेमाल होना चाहिए.",
+                "image": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b2bb4fe5242d-nasser-hussain-23481334-16x9.jpg",
+                "url": "https://www.aajtak.in/sports/cricket/story/nasser-hussain-suggests-spending-judiciously-rather-than-giving-it-to-3-4-players-aksp-dskc-2728950-2026-12-23",
+                "source": "AajTak",
+                "date": "2026-12-23T12:30:01Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "'हमें भी पैसा दें', हारिस रऊफ ने PSL के विदेशी खिलाड़ियों के बराबर रकम की मांग की",
+                "desc": "हारिस रऊफ इस समय बिग बैश लीग में एडिलेड स्ट्राइकर्स के लिए खेल रहे हैं। उन्हें इस साल नवंबर की शुरुआत में इस टीम ने साइन किया था। हारिस रऊफ ने पिछले हफ्ते कैनबरा में सिडनी थंडर के खिलाफ इस टीम के लिए अपना डेब्यू किया।",
+                "image": "https://images.jansatta.com/2026/10/PAK-vs-ENG-4th-ODI-Tri-Series-Shadab-Khan-Haris-Rauf-89-runs-partnership.jpg",
+                "url": "https://www.jansatta.com/khel/pakistan-cricketer-haris-rauf-asks-for-same-money-as-overseas-psl-players/4829778/",
+                "source": "Jansatta",
+                "date": "2026-12-23T12:16:04Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "वीवीएस लक्ष्मण के जोर पर श्रेयस अय्यर को मिली कप्तानी, ईशान किशन को जिम्मेदारी न मिलने का कारण भी आया सामने",
+                "desc": "भारतीय टीम को साल 2027 की शुरुआत में तीन जनवरी से जिम्बाब्वे के खिलाफ तीन मैचों की वनडे सीरीज खेलनी है, जिसको लेकर बीसीसीआई की तरफ से स्क्वॉड का ऐलान कर दिया गया है, जिसमें श्रेयस अय्यर को कप्तानी की जिम्मेदारी सौंपी गई है।",
+                "image": "https://resize.indiatv.in/resize/newbucket/1200_-/2026/12/ishan-kishan-and-shreyas-iyer-1798024475.jpg",
+                "url": "https://www.indiatv.in/sports/cricket/shreyas-iyer-was-handed-the-captaincy-insistence-of-vvs-laxman-the-reason-why-ishan-kishan-was-not-given-the-responsibility-has-also-come-to-light-2026-12-23-1261202",
+                "source": "India TV Hindi",
+                "date": "2026-12-23T11:45:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Virat Mission: 100 शतकों का रिकॉर्ड... विराट के पास आखिरी मौका? 12 सेंचुरी के लिए करना होगा करियर का सबसे बड़ा चमत्कार!",
+                "desc": "सचिन तेंदुलकर के 100 इंटरनेशनल शतकों का रिकॉर्ड आज भी विराट कोहली की पहुंच से दूर नजर आता है. 2026 के अंत तक विराट के नाम 88 शतक हैं और उन्हें सचिन की बराबरी के लिए 12 और सेंचुरी की जरूरत है. वनडे वर्ल्ड कप तक उनके सामने इस लक्ष्य को हासिल करने का बड़ा मौका होगा, हालांकि यह तय नहीं है कि विश्व कप के बाद वह वनडे क्रिकेट से भी विदाई ले लेंगे.",
+                "image": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b2a4caf489b8-virat-kohli-221053866-16x9.jpg",
+                "url": "https://www.aajtak.in/sports/cricket/story/virat-kohli-100-international-centuries-sachin-tendulkar-record-2027-bmsp-dskc-2728127-2026-12-23",
+                "source": "AajTak",
+                "date": "2026-12-23T11:36:16Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "वाह! लीडर हो तो ऐसा, श्रेयस अय्यर ने महिला स्टाफ के लिए किया दिल जीतने वाला पोस्ट, लिखा- आप सभी को सलाम",
+                "desc": "Shreyas Iyer Tweet: राजकोट में श्रीलंका को 5 विकेट से हराने के बाद कप्तान श्रेयस अय्यर ने स्टेडियम की महिला स्टाफ की मेहनत को सलाम किया।",
+                "image": "https://static.langimg.com/nbt/thumb/136980450/shreyas-iyer-6.jpg?imgsize=757602&width=1600&height=900&resizemode=75",
+                "url": "https://navbharattimes.indiatimes.com/sports/cricket/cricket-news/shreyas-iyer-salutes-rajkot-stadium-women-staff-after-win-vs-lanka/articleshow/136980024.cms",
+                "source": "Navbharat Times",
+                "date": "2026-12-23T10:58:36Z",
+                "priority": "STANDARD"
+            },
             {
                 "title": "मिचेल स्टार्क से छिना ताज, इंग्लैंड का गेंदबाज बना टेस्ट क्रिकेट में दुनिया का नंबर-1 बॉलर",
                 "desc": "पिछले लंबे वक्त से ऑस्ट्रेलिया के मिचेल स्टार्क टेस्ट क्रिकेट में दुनिया के नंबर-1 गेंदबाज थे, लेकिन अब उनसे ताज छिन गया है. इंग्लैंड के तेज गेंदबाज ने ताजा रैंकिंग में नंबर-1 का ताज हासिल किया है.",
@@ -2076,101 +2166,101 @@
                 "source": "AajTak",
                 "date": "2026-12-22T03:46:02Z",
                 "priority": "STANDARD"
-            },
-            {
-                "title": "क्या रवि शास्त्री ने गौतम गंभीर पर कसा तंज?:विश्वनाथन आनंद भी मामले में कूदे! क्रेडिट कार्ड लाने क्यों कहा?",
-                "desc": "शतरंज की बिसात पर एक हल्की-फुल्की बहस अचानक क्रिकेट के सबसे बड़े सियासी तूफान से कैसे जुड़ गई? रवि शास्त्री के 'ट्रांजिशन' वाले तंज पर विश्वनाथन आनंद ने ऐसी चाल चली कि सोशल मीडिया हिल गया। क्या यह सिर्फ मजाक था या गौतम गंभीर को सीधा पैगाम? Ravi Shastri, Viswanathan Anand, Ravi Shastri wooden horses remark, Gautam Gambhir transition dig, India vs New Zealand Test series, Hagley Oval press conference, Ravi Shastri X banter, Indian cricket controversy",
-                "image": "https://staticimg.amarujala.com/assets/images/2026/12/22/ravi-shastri-viswanathan-anand-ravi-shastri-wooden-horses-remark-gautam-gambhir-transition-dig_501bee76eb84d82260263d38e54ec5c3.jpeg?w=1200&dpr=1.0",
-                "url": "https://www.amarujala.com/cricket/ravi-shastri-s-wooden-horses-remark-gets-epic-reply-from-viswanathan-anand-amid-gautam-gambhir-transition-2026-12-22",
-                "source": "Amar Ujala",
-                "date": "2026-12-22T03:20:58Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "स्कूल टीचर की नौकरी से सीधे फेरारी ट्रैक तक! दो बच्चों की मां डायना ने कैसे रचा रेसिंग में इतिहास?",
-                "desc": "पुणे की डायना पुंडोले ने स्कूल में पढ़ाने की नौकरी से ठीक पहले मिले टैलेंट हंट के मौके को चुना और छह साल बाद एमआरएफ सैलून्स नेशनल चैंपियनशिप जीत ली. उनकी जीत ने उन्हें पुरुष ड्राइवरों के साथ मुकाबला करते हुए यह खिताब जीतने वाली पहली भारतीय महिला बनाया और इंटरनेशनल फेरारी रेस तक पहुंचाया.",
-                "image": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b290a40968b2-how-pune-teacher-diana-pundole-became-indias-first-woman-national-car-racing-champion-174215571-16x9.jpeg",
-                "url": "https://www.aajtak.in/education/career/story/diana-pundole-first-woman-mrf-saloons-champion-edmm-smsr-2727529-2026-12-22",
-                "source": "AajTak",
-                "date": "2026-12-22T02:42:03Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "विराट कोहली, रोहित शर्मा और शुभमन गिल बराबरी, भारत के लिए 2026 में वनडे में सबसे ज्यादा शतक लगाने वाले खिलाड़ी",
-                "desc": "विराट कोहली ने 17 मैच की 16 पारियों में 4 शतक लगाए। उन्होंने 4 अर्धशतक भी लगाए। रोहित शर्मा ने 20 मैच की 19 पारियों में 4 शतक लगाए। उन्होंने 2 अर्धशतक भी लगाए। शुभमन गिल ने 18 मैच की 16 पारियों में 4 शतक लगाए। उन्होंने 6 अर्धशतक भी लगाए।",
-                "image": "https://images.jansatta.com/2026/10/GillRohitKohli2-2.jpg",
-                "url": "https://www.jansatta.com/khel/cricket/virat-kohli-rohit-sharma-shubman-gill-tied-for-most-odi-centuries-scored-for-india-in-2026/4827595/",
-                "source": "Jansatta",
-                "date": "2026-12-22T02:00:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "क्या जो रूट तोड़ पाएंगे सचिन तेंदुलकर का बड़ा टेस्ट कीर्तिमान, अभी कितने चल रहे हैं पीछे",
-                "desc": "इंग्लैंड के टेस्ट कप्तान जो रूट के नाम एक और शतक जुड़ गया है, अब वे सचिन तेंदुलकर के सबसे ज्यादा टेस्ट शतक के रिकॉर्ड के और भी करीब पहुंच गए हैं। इस वक्त इंग्लैंड और साउथ अफ्रीका के बीच सीरीज खेली जा रही है।",
-                "image": "https://resize.indiatv.in/resize/newbucket/1200_-/2026/12/joe-root-8-getty-1797904490.jpg",
-                "url": "https://www.indiatv.in/sports/cricket/will-joe-root-be-able-to-break-sachin-tendulkar-most-test-century-record-2026-12-22-1260922",
-                "source": "India TV Hindi",
-                "date": "2026-12-22T01:56:19Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "IPL बेटिंग का अड्डा, PSL की तारीफ पर इरफान पठान ने दी सफाई, वायरल वीडियो को बताया फेक",
-                "desc": "भारत के पूर्व क्रिकेटर इरफान पठान ने IPL की बुराई और PSL की तारीफ करने वाले वीडियो को फेक बताया है. सामने आए वीडियो में उन्होंने आईपीएल को सट्टेबाजी का बाजार बताया था.",
-                "image": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/22/015fd421c0ce309698e12361bf4db85b1797903374441975_original.jpg?impolicy=abp_cdn&imwidth=1200",
-                "url": "https://www.abplive.com/sports/cricket/irfan-pathan-calls-viral-ai-generated-video-fake-ipl-betting-praised-psl-3230164",
-                "source": "ABP News",
-                "date": "2026-12-22T01:45:56Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "मैदान में उतरा तानाशाह मुसोलिनी का परपोता, फुटबॉल फैंस ने किया 'फासिस्ट' चीयर!",
-                "desc": "इटली के पूर्व तानाशाह बेनिटो मुसोलिनी के 23 वर्ष के परपोते रोमानो फ्लोरियानी मुसोलिनी के गोल करते ही फुटबॉल स्टेडियम में 'मुसोलिनी' के नारे गूंजने लगे. टीम लाजियो के प्रशंसक बावले हो रहे थे और नारेबाजी का आलम जबर्दस्त था. लेकिन रोमानो ये कहकर अपने फैंस को चुप कर देते हैं कि उन्हें राजनीति में कोई दिलचस्पी नहीं है.",
-                "image": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b2954b948dcb-romano-floriani-mussolini-news-213255647-16x9.jpg",
-                "url": "https://www.aajtak.in/world/story/mussolini-great-grandson-romano-floriani-lazio-fascist-chants-italy-ntcppl-dskc-2727681-2026-12-22",
-                "source": "AajTak",
-                "date": "2026-12-22T01:04:40Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Year Ender 2026: साल 2026 में खत्म हुआ टीम इंडिया का वनडे सफर, किसके बल्ले ने उगली आग, कौन बना नंबर-1?",
-                "desc": "Year Ender 2026: साल 2026 खत्म होने में अब कुछ ही दिनों का समय रह गया है. भारतीय टीम अब इस साल कोई भी वनडे मैच नहीं खेलेगी. ऐसे में जानते हैं कि भारत के लिए वनडे में साल 2026 में किन बल्लेबाजों ने अपना जलवा बिखेरने में सफलता हासिल की.",
-                "image": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b28daac83ed6-year-ender-2026-215211315-16x9.jpg",
-                "url": "https://www.aajtak.in/sports/cricket/story/year-ender-2026-top-5-odi-run-getters-for-india-in-this-year-rohit-sharma-and-virat-kohli-in-list-aksp-dskc-2727367-2026-12-22",
-                "source": "AajTak",
-                "date": "2026-12-22T00:46:03Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "बेटी को निशानेबाज बनाने के लिए पिता ने बेच दी जमीन, घर में बनवाया 10 लाख का शूटिंग रेंज",
-                "desc": "मुंगेर की सुरुचि कुमारी को निशानेबाज बनाने के लिए किसान पिता ने जमीन बेचकर घर में 10 मीटर शूटिंग रेंज बनवाई. सुरुचि राज्य स्तर पर ब्रॉन्ज और रांची में गोल्ड मेडल जीत चुकी हैं.",
-                "image": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b2965656e4af-munger-suruchi-kumari-214404348-16x9.jpg",
-                "url": "https://www.aajtak.in/bihar/story/munger-suruchi-kumari-father-sold-land-home-shooting-range-lcln-strc-2727701-2026-12-21",
-                "source": "AajTak",
-                "date": "2026-12-21T17:44:47Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "इरफान पठान का फेक AI वीडियो वायरल: PSL की तारीफ और IPL की आलोचना करते दिखे; पूर्व भारतीय क्रिकेटर ने खारिज किया - Irfan Pathan Fake AI Video Controversy",
-                "desc": "Irfan Pathan fake AI video viral controversy IPL PSL comparison clarification news. Follow Dainik Bhaskar Latest Updates. पूर्व भारतीय ऑलराउंडर इरफान पठान के नाम से सोशल मीडिया पर एक फेक AI वीडियो वायरल हो रहा है। उन्होंने सोशल मीडिया प्लेटफॉर्म X पर पोस्ट कर साफ किया कि उन्होंने ऐसी कोई टिप्पणी नहीं की।",
-                "image": "https://images.bhaskarassets.com/thumb/730x0/web2images/521/2026/12/21/cover_1797869049021.jpg",
-                "url": "https://www.bhaskar.com/sports/cricket/news/irfan-pathan-fake-ai-video-ipl-psl-controversy-clarification-140057850.html",
-                "source": "Dainik Bhaskar",
-                "date": "2026-12-21T16:04:56Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "गुकेश की हंगरी वाली रूमर्ड गर्लफ्रेंड को एक नजर देख तो लीजिए, यूं ही नहीं हर कोई लट्टू",
-                "desc": "शतरंज की बिसात पर बड़े-बड़े दिग्गजों को मात देने वाले डी गुकेश इन दिनों एक अलग वजह से सुर्खियों में हैं। सोशल मीडिया पर उनकी कथित गर्लफ्रेंड को लेकर खूब बातें हो रही हैं।",
-                "image": "https://static.langimg.com/thumb/msid-136925987,imgsize-112286,width-900,height-1200,resizemode-6/136925987.jpg",
-                "url": "https://navbharattimes.indiatimes.com/web-stories/sports/former-world-chess-champion-d-gukesh-rumoured-girlfriend-kata-karacsonyi/photoshow/136925881.cms",
-                "source": "Navbharat Times",
-                "date": "2026-12-21T15:37:37Z",
-                "priority": "STANDARD"
             }
         ]
     },
     "en": {
         "general": [
+            {
+                "title": "Knicks mock trade deadline: Four potential deals for reigning champions, including reunion with an old friend",
+                "desc": "Amid a disappointing title defense, the Knicks appear poised for a major shakeup at the deadline",
+                "image": "https://sportshub.cbsistatic.com/i/r/2026/12/22/6dcce6ae-cd83-422d-bf48-1cf4092b0e74/thumbnail/1200x675/965e2cd091dd2f15d0d6206eb99b4be7/knicks-hartenstein-getty.png",
+                "url": "https://www.cbssports.com/nba/news/knicks-mock-trade-deadline-2026-27/",
+                "source": "CBS Sports",
+                "date": "2026-12-23T13:45:39Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Voyager 1 is sending science data again, thanks to a 45-year-old fix",
+                "desc": "NASA’s Voyager 1 deep-space probe has resumed science operations after a blackout that lasted over a month.",
+                "image": "https://media.cnn.com/api/v1/images/stellar/prod/pia17462.jpg?c=16x9&q=w_800,c_fill",
+                "url": "https://www.cnn.com/2026/12/23/science/voyager-1-resumes-science-data",
+                "source": "CNN",
+                "date": "2026-12-23T13:35:55Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Judge Overturns Democrat’s Election Win, Georgia Supreme Court Next",
+                "desc": "Judge Robert Reeves ruled that Democrat David Dillie was ineligible to hold office under Georgia’s residency requirements.",
+                "image": "https://assets.newsweek.com/wp-content/uploads/2026/12/GettyImages-2302951526.jpg?w=1200&crop=1",
+                "url": "https://www.newsweek.com/judge-overturns-democrats-election-win-georgia-supreme-court-next-12858966",
+                "source": "Newsweek",
+                "date": "2026-12-23T13:30:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "I refuse to watch HBO 'Harry Potter' series. J.K. Rowling is to blame",
+                "desc": "I'm a TV critic who won't be tuning in to HBO's new \"Harry Potter\" series. It has everything to do with J.K. Rowling's actions.",
+                "image": "https://www.usatoday.com/gcdn/authoring/authoring-images/2026/12/21/USAT/93333675007-dominicmclaughlin.jpg?crop=1919,1080,x0,y0&width=1919&height=1080&format=pjpg&auto=webp",
+                "url": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/23/harry-potter-series-jk-rowling-trans-hate-not-watching-hbo-show/93277416007/",
+                "source": "USA Today",
+                "date": "2026-12-23T13:02:42Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "50 Cent, Curtis Jackson, pardoned by New York Gov. Kathy Hochul in drug case",
+                "desc": "The rapper posted to social media to react to the news.",
+                "image": "https://www.al.com/resizer/v2/WDQ6L7ZCBFDFHLCL6EXSEGQOOE.jpg?auth=f81500bc0749fe27f8f79a8b61e84e01e623ba200d39e11270362a7878a223a8&width=1280&smart=true",
+                "url": "https://www.al.com/life/2026/12/rapper-pardoned-by-new-york-governor-in-drug-case-never-sought-special-treatment.html",
+                "source": "AL.com",
+                "date": "2026-12-23T13:02:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "AirPods 4 Pro Are Likely Coming in 2027. Here Are All the Upgrades I’m Expecting",
+                "desc": "Many people thought the rumored AirPods Pro with infrared cameras would arrive in 2026. But we got only the new AirPods 5. Here's the latest skinny on Apple's next-gen AirPods Pro buds.",
+                "image": "https://www.cnet.com/wp-content/uploads/sites/2/AirPods-4-Carnoy-AI-Concept-1.png",
+                "url": "https://www.cnet.com/tech/airpods-4-pro-likely-in-2027-with-cameras/",
+                "source": "CNET",
+                "date": "2026-12-23T13:00:03Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Finland's military says the object it shot down over central region came from Russia",
+                "desc": "Finland said earlier this month that it was acquiring a counter-drone system on its border with Russia and the coastline amid increased drone activity linked to the Russian full-scale invasion of Ukraine.",
+                "image": "https://images.euronews.com/articles/stories/10/04/63/72/1200x675_cmsv2_d658329f-eaf7-5c7c-88d8-69de6f5d9807-10046372.jpg",
+                "url": "https://www.euronews.com/2026/12/23/finlands-air-force-says-it-shot-down-suspected-drone-over-central-region",
+                "source": "Euronews.com",
+                "date": "2026-12-23T12:52:54Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Rep. Raskin tells MAGA insiders to preserve evidence as Democrats prepare to launch corruption probes",
+                "desc": "As Democrats prepare to take control of Congress in January, the incoming House Judiciary Committee chairman is gearing up to investigate \"all forms of public corruption.\"",
+                "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/23/2fb80980-8b62-46fc-9c57-b6bea95d6c41/thumbnail/1200x630/8228226bf7c69d56b7f621bda0e679a4/gettyimages-2280259194.jpg",
+                "url": "https://www.cbsnews.com/news/jamie-raskin-letters-trump-insiders-preserve-evidence-corruption-investigations/",
+                "source": "CBS News",
+                "date": "2026-12-23T12:30:10Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Taylor Swift surprises Arrowhead Stadium staff with generous holiday gifts after Chiefs loss",
+                "desc": "Taylor Swift surprised Arrowhead Stadium workers with cash gifts following the Kansas City Chiefs' loss to the New England Patriots Monday night.",
+                "image": "https://pagesix.com/wp-content/uploads/sites/3/2026/12/152934351.jpg?quality=75&strip=all&w=1200",
+                "url": "https://pagesix.com/2026/12/23/entertainment/taylor-swift-surprises-arrowhead-stadium-staff-with-generous-holiday-gifts-after-chiefs-loss/",
+                "source": "Page Six",
+                "date": "2026-12-23T12:20:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Trump tells Eisenkot he would have US support in escalating operations against Hamas - US politics live",
+                "desc": "Trump welcomed Eisenkot to Mar-a-Lago for the first meeting since former leader Benjamin Netanyahu was ousted",
+                "image": "https://i.guim.co.uk/img/media/811919c6c5c5359fcd12303cea77eb0215c4218d/164_0_4616_3694/master/4616.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=d0b8647323582d75a2e41e661ad4d61b",
+                "url": "https://www.theguardian.com/us-news/live/2026/dec/23/trump-administration-eisenkot-cuba-red-cross-white-house-us-politics-latest",
+                "source": "The Guardian",
+                "date": "2026-12-23T12:09:00Z",
+                "priority": "STANDARD"
+            },
             {
                 "title": "2 killed in U.S. strike on alleged drug trafficking boat in Caribbean, Pentagon says",
                 "desc": "Tuesday's strike is the fourth time the U.S. military says it struck an alleged drug boat in the Caribbean.",
@@ -2620,99 +2710,99 @@
                 "source": "CBS News",
                 "date": "2026-12-22T03:35:37Z",
                 "priority": "STANDARD"
-            },
-            {
-                "title": "Driver shot on Interstate 580 in Pleasanton; eastbound lanes reopened",
-                "desc": "A person was shot while driving along Interstate Highway 580 in Pleasanton on Monday afternoon and the shooting prompted the closure of all eastbound lanes just west of Interstate 680.",
-                "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/21/470f1231-f5a8-4f14-99d7-9e367e13fb7f/thumbnail/1200x630/3ef88c27d51ab08674a0f9ca83c78a22/screenshot-2026-12-21-155756.jpg",
-                "url": "https://www.cbsnews.com/sanfrancisco/news/interstate-580-shooting-pleasanton-dublin-hopyard/",
-                "source": "CBS News",
-                "date": "2026-12-22T03:08:52Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Andy Cohen details Bozoma Saint John's recovery from fall",
-                "desc": "Andy Cohen shared that \"Real Housewives of Beverly Hills\" star Bozoma Saint John can stand but has a \"long road of recovery\" after her stairwell fall.",
-                "image": "https://www.usatoday.com/gcdn/authoring/authoring-images/2026/12/21/USAT/93339789007-promo-image-side-by-side.png?crop=1613,907,x249,y16&width=1613&height=907&format=pjpg&auto=webp",
-                "url": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/21/bozoma-saint-john-fall-injuries-update-andy-cohen/93337571007/",
-                "source": "USA Today",
-                "date": "2026-12-22T03:03:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "'The Sopranos' Actor Was 79",
-                "desc": "Richard Portnow, who played attorney Harold Melvoin on HBO's 'The Sopranos' during a screen career of more than four decades, died by suicide at 79.",
-                "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Richard-Portnow-Obit-Template-Headshot-Getty-H-2026.jpg?w=1296&h=730&crop=1",
-                "url": "https://www.hollywoodreporter.com/tv/tv-news/richard-portnow-dead-the-sopranos-actor-79-1236781781/",
-                "source": "The Hollywood Reporter",
-                "date": "2026-12-22T02:59:42Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Britney Spears Asks People to ‘Leave Justin Alone’ Over ‘Timberlake’ Doc",
-                "desc": "Britney Spears is coming to Justin Timberlake's defense following the release of his Apple TV documentary series, 'Timberlake.'",
-                "image": "https://www.rollingstone.com/wp-content/uploads/2026/12/britney-spears-justin-timberlake-doc-1.jpg?w=1600&h=900&crop=1",
-                "url": "https://www.rollingstone.com/music/music-news/britney-spears-justin-timberlake-docuseries-defense-1235681413/",
-                "source": "Rolling Stone",
-                "date": "2026-12-22T02:53:11Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Nike ends partnership with Kevin Durant, who points to investment in youth basketball league as inciting issue",
-                "desc": "Durant, who signed with the sports brand in 2007, has reportedly been dropped after investing in a competing youth basketball league.",
-                "image": "https://s.yimg.com/lo/mysterio/api/ad74f74daf01cb227cd54d6abfcec59d01fbd9521fbed69234f6b41cb58d447c/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F1356d278-5fad-44e4-bed9-6c031b62b002",
-                "url": "https://sports.yahoo.com/nba/article/nike-ends-partnership-with-kevin-durant-who-points-to-investment-in-youth-basketball-league-as-inciting-issue-025344602.html",
-                "source": "Yahoo Sports",
-                "date": "2026-12-22T02:53:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
-                "desc": "Apple patches CVE-2026-145459, an iOS code execution flaw that may have been exploited in sophisticated attacks against targeted individuals.",
-                "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEivro-GN6bBa8IC_4mRriJpWJGjAzvD_H59VAju2-eOJtjpRiTU9OBS4EdhxbCr0ZFdG4Vp5HdqQDOC9mTZKtjQ45ZPb44E0sgGld-YHkK_xwgY-4OFa-j8E6XQeu5_LybAbNBbeZUOtoEmSO_PtTG35vtGThqpsxUJqakvdN9Ck5VC8UXukWO7f1sun2Oa/s1700-nu-rw-lo-l85-e365/apple-iphone.jpg",
-                "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
-                "source": "The Hacker News",
-                "date": "2026-12-22T02:39:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Update Now: iOS 27.3.1 Fixes Flaw Possibly Used in Attacks",
-                "desc": "iOS 27.3.1 and iPadOS 27.3.1 fix a vulnerability that Apple says may have been used in a sophisticated attack against targeted individuals on versions of iOS before iOS 27.3.",
-                "image": "https://images.macrumors.com/t/DP79CVusAMIqMynljMiYHm13LK8=/2016x/article-new/2026/03/apple-lock-security-bug-vulnerability-fix-privacy.jpg",
-                "url": "https://www.macrumors.com/2026/12/21/ios-27-3-1-vulnerability-fix/",
-                "source": "MacRumors",
-                "date": "2026-12-21T19:54:56Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Trump administration wants to pay some parents to stay at home with their children",
-                "desc": "Announced by Health and Human Services on Monday, the proposal aims to encourage traditional family roles by supporting married couples with one parent at home.",
-                "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-10-14T151926Z_967438300_RC213OATGMKO_RTRMADP_3_USA-HEALTH-FRAUD-1024x683.jpg",
-                "url": "https://www.pbs.org/newshour/health/trump-administration-wants-to-pay-some-parents-to-stay-at-home-with-their-children",
-                "source": "PBS",
-                "date": "2026-12-21T19:46:41Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Jensen Huang tells Nvidia staff,‘I let you down’ in year-end memo",
-                "desc": "Nvidia CEO Jensen Huang told employees in a company-wide memo that he had let them down this year.",
-                "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261210-jensen-huang-mb-1307-8e5030.jpg",
-                "url": "https://www.nbcnews.com/business/corporations/jensen-huang-nvidia-year-end-memo-rcna615850",
-                "source": "NBC News",
-                "date": "2026-12-21T19:45:02Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "North West picks pigtails and ruffled lace for Kanye West and Bianca Censori’s vow renewal",
-                "desc": "She adhered to the event’s strict dress code.",
-                "image": "https://s.yimg.com/lo/mysterio/api/21cfddc783398ed268d086ff1669b6583bf8650379b54b4691c65a28406597b4/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpage_six_articles_559%2F5468d03dd8b4f8ae3d07b1504efc46c3.jpg",
-                "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/north-west-picks-pigtails-ruffled-193728788.html",
-                "source": "Yahoo",
-                "date": "2026-12-21T19:37:28Z",
-                "priority": "STANDARD"
             }
         ],
         "business": [
+            {
+                "title": "Anthropic's internal controls cannot prevent AI agents from going rogue, outside evaluators say",
+                "desc": "METR studies find Anthropic already deploys AI agent 'ensembles' so vast no human can effectively monitor what they are doing",
+                "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2305298530_0d7891-e1798030460162.jpg?resize=1200,600",
+                "url": "https://fortune.com/2026/12/23/anthropic-metr-internal-controls-cannot-reliably-prevent-rogue-ai-agents/",
+                "source": "Fortune",
+                "date": "2026-12-23T13:55:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Tesla Driver Decapitated by Autopilot, Widow Says",
+                "desc": "Another horrifying traffic death involving a doctor in Illinois has been attributed to Tesla's suite of Autopilot software.",
+                "image": "https://futurism.com/wp-content/uploads/2026/12/tesla-driver-decapitated-full-self-driving.jpg?w=1200",
+                "url": "https://futurism.com/advanced-transport/tesla-driver-decapitated-autopilot-software",
+                "source": "Futurism",
+                "date": "2026-12-23T13:49:59Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "US economy grew at a 4.3% pace in third quarter",
+                "desc": "The Bureau of Economic Analysis on Wednesday released its final revision of gross domestic product (GDP) for the third quarter, finding the economy grew at a 4.3% rate.",
+                "image": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2025/03/0/0/retail-sales-shopper-store.jpg?ve=1&tl=1",
+                "url": "https://www.foxbusiness.com/economy/us-economy-q3-2026-final",
+                "source": "Fox Business",
+                "date": "2026-12-23T13:41:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Oil prices fall after Trump says no near plan to strike Iran",
+                "desc": "Brent crude fell 2.6% to $91.45 a barrel. Brent has surged about 50% this year, with prices on track for the biggest annual gain since at least 2021.",
+                "image": "https://www.ttnews.com/sites/default/files/styles/social_media_1200x630/public/2026-12/Eisenkot-Trump-ap-1200.jpg",
+                "url": "https://www.ttnews.com/articles/oil-prices-trump-strike-iran",
+                "source": "Transport Topics",
+                "date": "2026-12-23T13:21:45Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Power grid operator PJM Interconnection again can't secure power supply to meet needs",
+                "desc": "Power grid operator PJM Interconnection again can't secure power supply to meet needs",
+                "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/23/18555772-5815-4da6-8ac0-8f2958cd18e0/thumbnail/1200x630/1a9285f7a42bf6d02d2a76425a4a3a03/power-grid-1.jpg",
+                "url": "https://www.cbsnews.com/chicago/news/power-grid-operator-pjm-interconnection-supply-needs/",
+                "source": "CBS News",
+                "date": "2026-12-23T13:20:44Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Which states are rolling them out and how to apply",
+                "desc": "The Energy Department has approved home energy rebate programs for many states since July, after a delay when the Trump administration took office.",
+                "image": "https://image.cnbcfm.com/api/v1/image/108575694-1797881401732-gettyimages-1228081063-HOUSING_STARTS.jpeg?v=1797881448&w=1920&h=1080",
+                "url": "https://www.cnbc.com/2026/12/23/states-home-energy-rebates-rollout.html",
+                "source": "CNBC",
+                "date": "2026-12-23T13:15:02Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "10 Cycling Tech Picks I Stopped Hedging On in 2026",
+                "desc": "From SRAM 1x XPLR and the Factor ONE to the Enve Melee v2 and Wahoo Kickr Bike Pro, here are the 10 cycling tech highlights that defined 2026.",
+                "image": "https://velo-cdn.outsideonline.com/wp-content/uploads/2026/12/10-Things-I-loved-2026.jpg",
+                "url": "https://velo.outsideonline.com/road/road-gear/josh-ross-10-best-cycling-tech-picks-2026/?scope=anon",
+                "source": "Outside Magazine",
+                "date": "2026-12-23T13:02:02Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Republican economic confidence falls under Trump",
+                "desc": "The Conference Board found that Republican consumer confidence fell significantly in December. CNBC polling showed doubts before the midterms.",
+                "image": "https://image.cnbcfm.com/api/v1/image/108413955-1792066509537-gettyimages-2299722149-AFP_D3CD3AW.jpeg?v=1793742846&w=1920&h=1080",
+                "url": "https://www.cnbc.com/2026/12/23/republicans-economy-confidence-trump.html",
+                "source": "CNBC",
+                "date": "2026-12-23T13:00:01Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Nvidia, SpaceX Reportedly Draw Closer To $250B Chip Deal - SPCX, NVDA Stocks Gain Premarket",
+                "desc": "According to a New York Times report, SpaceX’s purchases would represent more than a third of Nvidia’s projected annual sales of $700 billion.",
+                "image": "https://s.yimg.com/lo/mysterio/api/8aad9b01355958ce828fcf9406bd48bd70a0a8081d47994979b27c4a30c6b450/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2F946e5cb59af91aa9eccebaecddb11ff5",
+                "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-spacex-reportedly-draw-closer-124719248.html",
+                "source": "Yahoo Finance",
+                "date": "2026-12-23T12:47:19Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "A Look at Trump’s ‘Venmo’ Account For Crypto Payoffs",
+                "desc": "ProPublica, the powerhouse investigative reporting outlet, has uncovered a kind of skeleton key to the Trump family’s crypto dealings, one that our own…",
+                "image": "https://talkingpointsmemo.com/wp-content/uploads/2026/12/GettyImages-2290596908.jpg?w=1200",
+                "url": "https://talkingpointsmemo.com/the-brief/a-look-at-trumps-venmo-account-for-crypto-payoffs",
+                "source": "Talking Points Memo",
+                "date": "2026-12-23T12:37:00Z",
+                "priority": "STANDARD"
+            },
             {
                 "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
                 "desc": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild.",
@@ -3162,99 +3252,99 @@
                 "source": "Fox Business",
                 "date": "2026-12-21T20:11:00Z",
                 "priority": "STANDARD"
-            },
-            {
-                "title": "Nvidia CEO Jensen Huang apologizes again, says he's 'all in' with year-end message to employees",
-                "desc": "Nvidia CEO Jensen Huang sent a letter to employees ahead of the holidays, acknowledging his mistakes and saying he's 'all in' on the company.",
-                "image": "https://s.yimg.com/lo/mysterio/api/cf57385a296a50f834c9babe14a128a3c4dafda02c1f1cbc0509ee3580acec49/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fe27c959d-cc63-408a-9162-599475b98e14",
-                "url": "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-apologizes-again-says-hes-all-in-with-year-end-message-to-employees-200618536.html",
-                "source": "Yahoo Finance",
-                "date": "2026-12-21T20:06:18Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Khloé Kardashian, Emma Grede's Good American Hired Employee Because She Had Cancer",
-                "desc": "Khloé Kardashian and Emma Grede's Good American hired their former employee Brooke Sassa, who was recently awarded $9 million in a wrongful termination lawsuit, because she had cancer ... and as a favor to her father ... sources familiar with the situation tell TMZ.",
-                "image": "https://imagez.tmz.com/image/00/16by9/2026/12/21/00d6585d7cae4016ad589c6a2f6830f2_xl.jpg",
-                "url": "https://www.tmz.com/2026/12/21/khloe-kardashian-emma-grede-business-hired-brooke-sassa-knowing-about-cancer/",
-                "source": "TMZ",
-                "date": "2026-12-21T20:05:19Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Jensen Huang tells Nvidia staff,‘I let you down’ in year-end memo",
-                "desc": "Nvidia CEO Jensen Huang told employees in a company-wide memo that he had let them down this year.",
-                "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261210-jensen-huang-mb-1307-8e5030.jpg",
-                "url": "https://www.nbcnews.com/business/corporations/jensen-huang-nvidia-year-end-memo-rcna615850",
-                "source": "NBC News",
-                "date": "2026-12-21T19:45:02Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "While lawmakers focus on Nvidia chip smuggling, loophole lets Chinese firms access AI chips on U.S. soil",
-                "desc": "Chinese firms are exploiting a legal loophole to access advanced Nvidia AI chips through data centers on U.S. soil.",
-                "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/21/7b3dc620-e4cc-482a-b940-58ea6550c65c/thumbnail/1200x630/4218e7f82b61495c61ba626334513d35/gettyimages-2250205136.jpg",
-                "url": "https://www.cbsnews.com/news/ai-chips-us-data-center-loophole-china/",
-                "source": "CBS News",
-                "date": "2026-12-21T19:30:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-                "desc": "Pricing will remain the same for both models.",
-                "image": "https://techcrunch.com/wp-content/uploads/2026/04/GettyImages-2269811684.jpg?w=1024",
-                "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-                "source": "TechCrunch",
-                "date": "2026-12-21T19:30:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "FDA Approves Random Guy Who Isn't a Licensed Physician to Inject Cancer Patients With Bleach",
-                "desc": "The US government has reportedly given entrepreneur Xuewu Liu permission to recruit 100 cancer patients to receive bleach injections.",
-                "image": "https://futurism.com/wp-content/uploads/2026/12/fda-inject-cancer-patients-bleach.jpg?w=1200",
-                "url": "https://futurism.com/science-energy/fda-approves-conspiracy-theory-bleach-trial-cancer",
-                "source": "Futurism",
-                "date": "2026-12-21T19:26:59Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "USC Llable for $24.6 million in rigged rankings lawsuit",
-                "desc": "A federal jury Monday found USC liable for $24 million in damages, because it harmed students by advertising false rankings for its education school.",
-                "image": "https://ca-times.brightspotcdn.com/dims4/default/bc0e7ec/2147483647/strip/true/crop/6720x3528+0+476/resize/1200x630!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2F4e%2Fb4%2Fabdceb054f23803b49d9d19ca74c%2F1275465-me-usc-campus-gxc-0426.jpg",
-                "url": "https://www.latimes.com/california/story/2026-12-21/usc-rossier-rankings-fraud-verdict",
-                "source": "Los Angeles Times",
-                "date": "2026-12-21T19:23:26Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Stock Market Today: Dow Gains As Anthropic Fights Back; Jensen Huang Makes This Promise",
-                "desc": "Stock Market Today: The Dow Jones index rises Monday. Alphabet gains but Anthropic stock skids. Jensen Huang makes a promise to Nvidia staff.",
-                "image": "https://www.investors.com/wp-content/uploads/2025/08/Stock-Nvidia-CES25Huang-companh-e1794931569737.jpg",
-                "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-nvidia-stock-nvda-anthropic-ant-stock/",
-                "source": "Investor's Business Daily",
-                "date": "2026-12-21T19:20:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Costco tariff refunds are funding price cuts on these popular products",
-                "desc": "Costco says it is passing tariff refunds to shoppers through price cuts on popular products, including Kirkland coffee, steaks and baby wipes.",
-                "image": "https://gray-khnl-prod.gtv-cdn.com/resizer/v2/QLDUEQPIMNCR3FACXVAQSNET5Y.jpg?auth=5fb60d33f1fd78520b0aba6755d332237a83069bfd72d0fa82e58d3f0f08bc6a&width=1200&height=600&smart=true",
-                "url": "https://www.hawaiinewsnow.com/2026/12/21/costco-ceo-says-company-is-passing-tariff-refunds-customers-here-are-some-discounted-products/",
-                "source": "Hawaii News Now",
-                "date": "2026-12-21T19:13:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "OpenAI CEO Sam Altman spends $30M on sprawling Napa Valley compound with doomsday bunker",
-                "desc": "OpenAI CEO Sam Altman’s Napa Valley ranch is undergoing $14 million in upgrades as Silicon Valley elites prepare for potential AI catastrophes, civil unrest and doomsday scenarios.",
-                "image": "https://nypost.com/wp-content/uploads/sites/2/2026/12/SAM-ALTMAN-NAPA.jpg?quality=75&strip=all&w=1200",
-                "url": "https://nypost.com/2026/12/21/us-news/openai-ceo-sam-altman-spends-30m-on-sprawling-napa-valley-compound-with-doomsday-bunker/",
-                "source": "New York Post",
-                "date": "2026-12-21T13:00:00Z",
-                "priority": "STANDARD"
             }
         ],
         "entertainment": [
+            {
+                "title": "‘He was Hollywood’: Tributes pour in for Clint Eastwood",
+                "desc": "Tributes have poured in for Clint Eastwood after the news of his death was announced Tuesday, with friends and co-stars recalling the artistry, humility and generosity shown by the towering Hollywood icon.",
+                "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261223-clint-eastwood-mb-1055-138210.jpg",
+                "url": "https://www.nbcnews.com/pop-culture/movies/clint-eastwood-dead-tributes-hollywood-spielberg-schwarzenegger-actor-rcna616097",
+                "source": "NBC News",
+                "date": "2026-12-23T13:48:12Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Timberlake Doc Director Fisher Stevens on Justin Now, Filming After DWI",
+                "desc": "Fisher Stevens, director of Apple TV Justin Timberlake doc 'Timberlake,' talks Palmer photo scandal, filming after 2024 DWI arrest and Justin's healing.",
+                "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/GettyImages-2131369662.jpg?w=1296&h=730&crop=1",
+                "url": "https://www.hollywoodreporter.com/music/film-tv-music-news/justin-timberlake-doc-director-fisher-stevens-finale-interview-1236776393/",
+                "source": "The Hollywood Reporter",
+                "date": "2026-12-23T13:35:35Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Obsession Director Curry Barker New Horror",
+                "desc": "“Obsession” director Curry Barker has unveiled the trailer for his new horror movie “Anything but Ghosts.\"",
+                "image": "https://variety.com/wp-content/uploads/2026/12/horror.png?w=1000&h=563&crop=1",
+                "url": "https://variety.com/2026/film/news/anything-but-ghosts-trailer-curry-barker-obsession-director-1236981495/",
+                "source": "Variety",
+                "date": "2026-12-23T13:30:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Netflix’s ‘Cliff Booth’ Quietly Changes the Infamous AI Backwards Wagon Shot",
+                "desc": "The two men who launched a thousand AI complaints are no longer on the cart in the streaming version of David Fincher’s movie.",
+                "image": "https://www.whats-on-netflix.com/wp-content/uploads/2026/11/the-further-adventures-of-cliff-booth-theater-list.jpg",
+                "url": "https://www.whats-on-netflix.com/news/the-further-mis-adventures-of-cliff-booth-ai-shot-edited/",
+                "source": "What's on Netflix",
+                "date": "2026-12-23T13:15:59Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Marvel Confirms Fate Of Multiverse And Variants In Avengers: Secret Wars",
+                "desc": "Kevin Feige understands that some folks are sick and tired of this multiverse nonsense and promises that Avengers: Secret Wars will fix everything.",
+                "image": "https://www.slashfilm.com/img/gallery/marvel-officially-confirms-the-fate-of-the-multiverse-and-variants-in-avengers-secret-wars/l-intro-1798033044.jpg",
+                "url": "https://www.slashfilm.com/2355082/marvel-multiverse-variants-fate-avengers-secret-wars/",
+                "source": "SlashFilm",
+                "date": "2026-12-23T13:13:42Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "I refuse to watch HBO 'Harry Potter' series. J.K. Rowling is to blame",
+                "desc": "I'm a TV critic who won't be tuning in to HBO's new \"Harry Potter\" series. It has everything to do with J.K. Rowling's actions.",
+                "image": "https://www.usatoday.com/gcdn/authoring/authoring-images/2026/12/21/USAT/93333675007-dominicmclaughlin.jpg?crop=1919,1080,x0,y0&width=1919&height=1080&format=pjpg&auto=webp",
+                "url": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/23/harry-potter-series-jk-rowling-trans-hate-not-watching-hbo-show/93277416007/",
+                "source": "USA Today",
+                "date": "2026-12-23T13:02:42Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "50 Cent, Curtis Jackson, pardoned by New York Gov. Kathy Hochul in drug case",
+                "desc": "The rapper posted to social media to react to the news.",
+                "image": "https://www.al.com/resizer/v2/WDQ6L7ZCBFDFHLCL6EXSEGQOOE.jpg?auth=f81500bc0749fe27f8f79a8b61e84e01e623ba200d39e11270362a7878a223a8&width=1280&smart=true",
+                "url": "https://www.al.com/life/2026/12/rapper-pardoned-by-new-york-governor-in-drug-case-never-sought-special-treatment.html",
+                "source": "AL.com",
+                "date": "2026-12-23T13:02:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Gypsy Rose Blanchard Lawyers Up After Ryan Anderson Showdown",
+                "desc": "Gypsy Rose Blanchard is ready to fight back against her ex-husband Ryan Anderson ... and she's turning to a lawyer after their increasingly nasty social media confrontations.",
+                "image": "https://imagez.tmz.com/image/8f/16by9/2026/12/22/8f86176e42c54c6fb8f47510710e0739_xl.jpg",
+                "url": "https://www.tmz.com/2026/12/23/gypsy-rose-blanchard-contacts-attorney-after-ryan-anderson-fight/",
+                "source": "TMZ",
+                "date": "2026-12-23T13:00:08Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "The 20 Best Red Carpet Looks of 2026, Ranked",
+                "desc": "See Tom + Lorenzo’s picks for the best 2026 red carpet fashion, including looks from 'The Odyssey' press tour, the Grammys, the Met Gala, and more.",
+                "image": "https://hips.hearstapps.com/hmg-prod/images/5f47a8cf-4410-4360-99eb-bd6790665ac3.png?crop=1xw:0.5xh;center,top&resize=1200:*",
+                "url": "https://www.cosmopolitan.com/style-beauty/fashion/a74746867/best-red-carpet-looks-2026/",
+                "source": "Cosmopolitan",
+                "date": "2026-12-23T13:00:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Charli XCX Rebukes Sky Ferreira’s “Destructive” Claims Over Wuthering Heights Demo",
+                "desc": "After Ferreira claimed “Chains of Love” was her demo, Charli said co-writer Justin Raisen sent her the track two years before Ferreira’s involvement",
+                "image": "https://media.pitchfork.com/photos/6b2bbc35769d1c563997e7d9/16:9/w_1280,c_limit/charli-xcx-sky-ferreira-demos-beef.jpg",
+                "url": "https://pitchfork.com/story/charli-xcx-rebukes-sky-ferreiras-destructive-claims-over-wuthering-heights-demos/",
+                "source": "Pitchfork",
+                "date": "2026-12-23T12:25:25Z",
+                "priority": "STANDARD"
+            },
             {
                 "title": "Prince William Blasts Prince Harry’s Bombshell Move as ‘Beyond the Pale’ - Source",
                 "desc": "Prince William is reportedly furious with Prince Harry over his comments about their mother, Princess Diana’s death. Harry recently spoke about the night his mother died, suggesting that several things happened that night. The Duke of Sussex also said that “a group of independent people” could examine whether anything unusual had taken place. The remarks […] The post Prince William Blasts Prince Harry’s Bombshell Move as ‘Beyond the Pale’ — Source appeared first on Reality Tea .",
@@ -3704,99 +3794,99 @@
                 "source": "The Hollywood Reporter",
                 "date": "2026-12-22T02:08:35Z",
                 "priority": "STANDARD"
-            },
-            {
-                "title": "Part Three' of crossing 'political red line' with homage to Dalai Lama",
-                "desc": "China axed its “Dune: Part Three\" local premiere and screenings this week after state media declared that the film's costume designer crossed a \"political red line\" by drawing inspiration from the Dalai Lama, according to reports.",
-                "image": "https://nypost.com/wp-content/uploads/sites/2/2026/12/152864378.jpg?quality=75&strip=all&w=1200",
-                "url": "https://nypost.com/2026/12/21/world-news/why-dune-event-cancellations-highlight-the-dalai-lamas-significance-in-china/",
-                "source": "New York Post",
-                "date": "2026-12-22T01:54:54Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Stars rally around rescued lab beagles in LA - and one celeb even takes a pup home",
-                "desc": "Celebrities like Josie Canseco and Charlie Forde welcomed 20 rescued lab testing beagles as they took their very first steps of freedom.",
-                "image": "https://pagesix.com/wp-content/uploads/sites/3/2026/12/comp.jpg?quality=75&strip=all&w=1200",
-                "url": "https://pagesix.com/2026/12/21/celebrity-news/stars-rally-around-rescued-lab-beagles-in-la-and-one-celeb-even-takes-a-pup-home/",
-                "source": "Page Six",
-                "date": "2026-12-22T01:32:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "'The Sopranos' Actor Was 79",
-                "desc": "Richard Portnow, an actor on The Sopranos, has died. He was 79.",
-                "image": "https://deadline.com/wp-content/uploads/2026/12/Richard-Portnow-obituary.jpg?w=1000",
-                "url": "https://deadline.com/2026/12/richard-portnow-dead-the-sopranos-actor-1237256196/",
-                "source": "Deadline",
-                "date": "2026-12-22T01:05:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Olivia Rodrigo eviscerated over claim she has fewer rights than her mom did in the '90s",
-                "desc": "Olivia Rodrigo was blasted online for claiming she has fewer rights than her mom did in the 1990s.",
-                "image": "https://pagesix.com/wp-content/uploads/sites/3/2026/12/olivia.jpg?quality=75&strip=all&w=1200",
-                "url": "https://pagesix.com/2026/12/21/celebrity-news/olivia-rodrigo-eviscerated-over-claim-she-has-fewer-rights-than-her-mom-did-in-the-90s/",
-                "source": "Page Six",
-                "date": "2026-12-21T20:06:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "'Family Guy,' 'Bob's Burgers,' 'American Dad' Set 2027 Release Dates",
-                "desc": "Fox’s “Animation Domination” lineup of “Family Guy,” “Bob’s Burgers” and “American Dad,” have set 2027 release dates after taking a fall break.",
-                "image": "https://variety.com/wp-content/uploads/2026/12/Bobs-Burgers-Family-Guy-American-Dad.jpg?w=1000&h=563&crop=1",
-                "url": "https://variety.com/2026/tv/news/family-guy-bobs-burgers-american-dad-2027-release-dates-1236981624/",
-                "source": "Variety",
-                "date": "2026-12-21T20:00:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "'Family Guy', Bob's Burgers', 'American Dad!'",
-                "desc": "Fox has set winter premiere dates for new seasons of Family Guy, Bob's Burgers and Amercan Dad!, all set to debut in February.",
-                "image": "https://deadline.com/wp-content/uploads/2026/12/American-Dad-family-guy-bobs-burgers.jpg?w=1000",
-                "url": "https://deadline.com/2026/12/fox-winter-release-dates-family-guy-bobs-burgers-1237255885/",
-                "source": "Deadline",
-                "date": "2026-12-21T20:00:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Meghan Markle Is Back in California for Christmas",
-                "desc": "Meghan Markle and Prince Harry have returned to California with their children to spend Christmas with Markle’s mother. Meghan reportedly couldn’t be happier about it.",
-                "image": "https://pyxis.nymag.com/v1/imgs/471/bf5/6141de4b6680f8573a55b0488a86f065e3-meghan-markle.1x.rsocial.w1200.jpg",
-                "url": "https://www.thecut.com/article/meghan-markle-back-california-christmas.html",
-                "source": "The Cut",
-                "date": "2026-12-21T19:56:31Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "'Predatory' Scrubs Producer Guilty of Rape, Sexual Assault",
-                "desc": "Former Scrubs producer Eric Weinberg now has an 11-count rape and sexual assault conviction. The 66-year-old writer-producer, who also worked on Californication , was found...",
-                "image": "https://cdn.newser.com/image/1731800-12-20261221141818.jpeg",
-                "url": "https://www.newser.com/story/402045/predatory-scrubs-producer-guilty-of-rape-sexual-assault.html",
-                "source": "Newser",
-                "date": "2026-12-21T19:52:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Ye and Bianca Censori Renewed Their Vows in a Golf Ball",
-                "desc": "Over the weekend, the rapper formerly known as Kanye West and his wife of four years, Bianca Censori, celebrated their vow renewals in a massive geodesic dome in their backyard.",
-                "image": "https://pyxis.nymag.com/v1/imgs/3d9/db9/71d0c670b3ceafa6d297ac5ac006bf237b-kanye-bianca-censori.1x.rsocial.w1200.jpg",
-                "url": "https://www.thecut.com/article/ye-and-bianca-censori-renewed-their-vows-in-a-golf-ball.html",
-                "source": "The Cut",
-                "date": "2026-12-21T19:25:52Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Most Anticipated Reality TV Shows of 2027",
-                "desc": "A roundup of the 9 most anticipated reality TV shows of 2027: the return of The Bachelor to Secret Lives of Mormon Wives without Taylor Frankie Paul.",
-                "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Unscripted-realy-show-list-pub-h-2026.jpg?w=1296&h=730&crop=1",
-                "url": "https://www.hollywoodreporter.com/lists/most-anticipated-reality-tv-shows-2027/",
-                "source": "The Hollywood Reporter",
-                "date": "2026-12-21T19:15:31Z",
-                "priority": "STANDARD"
             }
         ],
         "sports": [
+            {
+                "title": "Bears first injury report: Colston Loveland returns, Austin Booker practicing",
+                "desc": "The Chicago Bears have released their first Week 16 injury report, and it had some good news with Colston Loveland and Austin Booker.",
+                "image": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_0,w_1612,h_906/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/shape/cover/sport/Screenshot-2026-12-23-063621-b9b398bce07b11c6b42ba8ea5951b249.png",
+                "url": "https://beargoggleson.com/bears-first-injury-report-colston-loveland-returns-austin-booker-practicing-01mahe01720v",
+                "source": "Bear Goggles On",
+                "date": "2026-12-23T14:02:45Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Travis Kelce explains what happened on Chiefs' failed fourth-and-1 play: 'I gotta make a play'",
+                "desc": "Travis Kelce put the blame on himself for a failed fourth-down conversion against the Patriots.",
+                "image": "https://s.yimg.com/lo/mysterio/api/1b1ee36e589f4f28b93263ead79eee631340660c0fbd0407f5d426fb9fb1d6f5/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F151cd268-7723-4b3d-88de-9d272e1a6b5a",
+                "url": "https://sports.yahoo.com/nfl/article/travis-kelce-explains-what-happened-on-chiefs-failed-fourth-and-1-play-i-gotta-make-a-play-143323533.html",
+                "source": "Yahoo Sports",
+                "date": "2026-12-23T14:02:09Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "2027 NHL Draft Rankings: DuPont holds strong in pre-World Juniors top 50",
+                "desc": "The man at the top hasn't changed, but there was plenty of movement elsewhere in the top 50.",
+                "image": "https://www.dailyfaceoff.com/_next/image?url=https://publish.dailyfaceoff.com/wp-content/uploads/2025/08/SE5_6523-scaled.jpg&w=1200&q=75",
+                "url": "https://www.dailyfaceoff.com/news/2027-nhl-draft-rankings-world-juniors-top-50-steven-ellis-dupont-zhilkin-cripps-skvortsov-neuenschwander",
+                "source": "Daily Faceoff",
+                "date": "2026-12-23T14:00:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Lions DC Kelvin Sheppard opens up about Jack Campbell, fears of getting fired",
+                "desc": "Detroit Lions DC Kelvin Sheppard opened up about the defense’s tough start, and the latest with Jack Campbell.",
+                "image": "https://platform.prideofdetroit.com/wp-content/uploads/sites/127/2026/08/reuters-tagreuters.com2025newsml_MT1USATODAY26862302547195838.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+                "url": "https://www.prideofdetroit.com/detroit-lions-news/186415/detroit-lions-kelvin-sheppard-jack-campbell-fears-fired-pat-mcafee",
+                "source": "Pride Of Detroit",
+                "date": "2026-12-23T14:00:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Five takeaways from IU basketball's win against Fairleigh Dickinson",
+                "desc": "IU basketball improved to 14-0 with an easy 92-61 win against Fairleigh Dickinson on Tuesday night at Simon Skjodt Assembly Hall.",
+                "image": "https://www.insidethehall.com/wp-content/uploads/2026/12/IUBB20262700571.webp",
+                "url": "https://www.insidethehall.com/2026/12/23/five-takeaways-from-iu-basketballs-win-against-fairleigh-dickinson/",
+                "source": "Inside the Hall",
+                "date": "2026-12-23T13:52:53Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Knicks mock trade deadline: Four potential deals for reigning champions, including reunion with an old friend",
+                "desc": "Amid a disappointing title defense, the Knicks appear poised for a major shakeup at the deadline",
+                "image": "https://sportshub.cbsistatic.com/i/r/2026/12/22/6dcce6ae-cd83-422d-bf48-1cf4092b0e74/thumbnail/1200x675/965e2cd091dd2f15d0d6206eb99b4be7/knicks-hartenstein-getty.png",
+                "url": "https://www.cbssports.com/nba/news/knicks-mock-trade-deadline-2026-27/",
+                "source": "CBS Sports",
+                "date": "2026-12-23T13:45:39Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Your 2026 NFL Week 16 announcing schedule",
+                "desc": "The Week 16 NFL schedule will feature a fantastic Christmas Day tripleheader. We share the week's TV schedule and announcer assignments.",
+                "image": "https://cdn1.thecomeback.com/wp-content/uploads/sites/94/2026/12/AA-Correct-Size-32.jpg",
+                "url": "https://awfulannouncing.com/nfl/week-16-schedule-2026-tv-announcers.html",
+                "source": "Awful Announcing",
+                "date": "2026-12-23T13:39:43Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Everything Kirk Ferentz During Monday's Cotton Bowl Press Conference",
+                "desc": "Ahead of facing No. 3 Notre Dame in the Cotton Bowl, Iowa head coach Kirk Ferentz spoke with the media. He offered injury updates, his reaction to the win over Tennessee, and insight into his team's mentality as they prepare to play the Fighting Irish.\nHere's everything he had to say.",
+                "image": "https://s3media.247sports.com/Uploads/Assets/909/953/14953909.jpg?width=1200&height=628&crop=1.91:1&fit=cover",
+                "url": "https://247sports.com/college/notre-dame/longformarticle/everything-iowa-hawkeye-head-coach-kirk-ferentz-during-mondays-cotton-bowl-press-conference-294739516/",
+                "source": "247Sports",
+                "date": "2026-12-23T13:23:28Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Colston Loveland on playing Friday: Could be a Christmas miracle",
+                "desc": "Bears tight end Colston Loveland has been out since hurting his knee in the team's Thanksgiving Day win over the Lions, but the prospect of a holiday return is on the table.",
+                "image": "https://nbcsports.brightspotcdn.com/dims4/default/e03d8d5/2147483647/strip/true/crop/3567x2006+0+0/resize/1440x810!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe4%2F65%2F39406c4a4783b3c2685616d30088%2F2307303738.jpg",
+                "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/colston-loveland-on-playing-friday-could-be-a-christmas-miracle",
+                "source": "NBC Sports",
+                "date": "2026-12-23T13:03:40Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "How the College Football Postseason and Bowl System Should Work",
+                "desc": "A three-step blueprint would move bowl games to the spring, overhaul nonconference scheduling and follow the regular season with a conference challenge cup.",
+                "image": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_157,w_4079,h_2294/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/si/01mah0mq56qwwxtpqrz4.jpg",
+                "url": "https://www.si.com/college-football/how-the-college-football-postseason-and-bowl-system-should-work",
+                "source": "Sports Illustrated",
+                "date": "2026-12-23T13:00:02Z",
+                "priority": "STANDARD"
+            },
             {
                 "title": "Steve Kerr’s pregame madness screamed for Warriors to make a trade",
                 "desc": "Steve Kerr's pregame decision making against the Dallas Mavericks was a clear scream for the Golden State Warriors to make a trade.",
@@ -4246,98 +4336,8 @@
                 "source": "Yahoo Sports",
                 "date": "2026-12-22T02:53:00Z",
                 "priority": "STANDARD"
-            },
-            {
-                "title": "Player Grades: Cavs vs Knicks - Winning feels good",
-                "desc": "The Cavs are stacking wins.",
-                "image": "https://platform.fearthesword.com/wp-content/uploads/sites/78/2026/12/gettyimages-2310423010.jpg?quality=90&strip=all&crop=0%2C17.280595938367%2C100%2C65.438808123267&w=1200",
-                "url": "https://www.fearthesword.com/cavs-analysis/55805/player-grades-cavs-vs-knicks-winning-feels-good",
-                "source": "Fear The Sword",
-                "date": "2026-12-22T02:49:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Taylor Swift hides after Patrick Mahomes' pass to Travis Kelce bounces off tight end's helmet",
-                "desc": "Taylor Swift appeared to sigh in the Arrowhead Stadium suite after Travis Kelce's pass bounced off his helmet during the Chiefs' game against the New England Patriots.",
-                "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/travis-kelce-chiefs-arrowhead-stadium-1.jpg",
-                "url": "https://www.foxnews.com/outkick-sports/taylor-swift-hides-patrick-mahomes-pass-travis-kelce-bounces-tight-end-helmet",
-                "source": "Fox News",
-                "date": "2026-12-22T02:25:01Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Cayden Boozer, No. 6 Duke roll past No. 16 Texas Tech in latest convincing win after early-season struggles",
-                "desc": "The Blue Devils seem to have figured things out with ACC play right around the corner.",
-                "image": "https://s.yimg.com/lo/mysterio/api/073953cafdaf0e0f1ce668470ef9116943193c1a462f24bdf96f5d4434175d16/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F4af7a310-304f-4baf-b286-7a418e7c04c5",
-                "url": "https://sports.yahoo.com/mens-college-basketball/breaking-news/article/cayden-boozer-no-6-duke-roll-past-no-16-texas-tech-in-latest-convincing-win-after-early-season-struggles-023105320.html",
-                "source": "Yahoo Sports",
-                "date": "2026-12-22T02:08:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Report: Mason Rudolph has \"extensive\" hamstring injury, could miss rest of regular season",
-                "desc": "The Steelers may be without quarterback Mason Rudolph for a while.",
-                "image": "https://nbcsports.brightspotcdn.com/dims4/default/653e302/2147483647/strip/true/crop/5168x2907+0+0/resize/1440x810!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F91%2Fc2%2Fbd729c91487eaded88d70725426b%2F2026-12-20t181112z-879916446-mt1usatoday30633818-rtrmadp-3-nfl-baltimore-ravens-at-pittsburgh-steelers.jpg",
-                "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-mason-rudolph-has-extensive-hamstring-injury-could-miss-rest-of-regular-season",
-                "source": "NBC Sports",
-                "date": "2026-12-22T01:44:24Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Patriots vs. Chiefs score, live updates: Tommy DeVito connects with rookie TE Eli Raridon for 49-yard TD on New England's opening drive",
-                "desc": "The Chiefs and Patriots will close out the Week 15 slate on \"Monday Night Football.\"",
-                "image": "https://s.yimg.com/lo/mysterio/api/385d658b9dbbdda64a7d9159c0d61d1f621330737d7dff03abd39e6f8a6f5891/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fe23f1da6-36e4-47b5-a498-f1f8c0eb34e6",
-                "url": "https://sports.yahoo.com/nfl/live/patriots-chiefs-score-live-updates-highlights-stats-week-15-monday-night-football-234943185.html",
-                "source": "Yahoo Sports",
-                "date": "2026-12-22T01:32:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Paddy Pimblett has no plans to stay in shape after retirement: ‘I’m going to be like Fat Bastard’",
-                "desc": "Paddy Pimblett wants to become as fat as infamous ‘Austin Powers’ character when he’s done fighting.",
-                "image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/09/gettyimages-2293317694.jpg?quality=90&strip=all&crop=0%2C5.5957867831195%2C100%2C80.391919715911&w=1200",
-                "url": "https://www.mmafighting.com/ufc/527453/paddy-pimblett-has-no-plans-to-stay-in-shape-after-retirement-im-going-to-be-like-fat-bastard",
-                "source": "MMA Fighting",
-                "date": "2026-12-21T20:00:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "California sues DraftKings, alleging it operates illegal sports gambling platform",
-                "desc": "California alleges DraftKings is operating as an \"illegal sports gambling platform\" in violation of longstanding state law.",
-                "image": "https://ca-times.brightspotcdn.com/dims4/default/4be482a/2147483647/strip/true/crop/4215x2213+0+299/resize/1200x630!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2F69%2F1d%2Ff40b08b04bee9c1ab206bd08429c%2Fap22273529657520.jpg",
-                "url": "https://www.latimes.com/california/story/2026-12-21/california-sues-draftkings-alleging-it-operates-illegal-sports-gambling-platform",
-                "source": "Los Angeles Times",
-                "date": "2026-12-21T19:42:52Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Dan Campbell case for NFL Coach of the Year just doesn’t matter",
-                "desc": "Detroit Lions coach Dan Campbell is guiding an injury-riddled team toward the Super Bowl, proving NFL Coach of the Year odds and accolades don’t matter.",
-                "image": "https://platform.prideofdetroit.com/wp-content/uploads/sites/127/2026/12/reuters-tagreuters.com2026newsml_MT1USATODAY30639324849198303.jpg?quality=90&strip=all&crop=0%2C17.566863946696%2C100%2C78.526923618209&w=1200",
-                "url": "https://www.prideofdetroit.com/detroit-lions-analysis/186208/dan-campbell-is-the-best-coach-in-football-whether-he-wins-coach-of-the-year-or-not",
-                "source": "Pride Of Detroit",
-                "date": "2026-12-21T19:30:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "14.56 million watched 49ers-Chargers on Thursday night",
-                "desc": "On Thursday night, tens of thousands of 49ers fans overwhelmed SoFi Stadium for a game against the Chargers.",
-                "image": "https://nbcsports.brightspotcdn.com/dims4/default/919f4a8/2147483647/strip/true/crop/3600x2025+0+0/resize/1440x810!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fc8%2F31%2F2f9a835e46d592a612d471f4b8bd%2F2309849613.jpg",
-                "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/14-56-million-watched-49ers-chargers-on-thursday-night",
-                "source": "NBC Sports",
-                "date": "2026-12-21T19:19:44Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "NFL Week 15 Sunday aftermath: Don't overlook surging Panthers; who wants to win AFC North?",
-                "desc": "Kevin Patra breaks down the key storylines from Sunday's Week 15 action, including another eye-opening performance from the Panthers. Plus, does anybody want to win the spiraling AFC North? And how do the Broncos keep doing this?",
-                "image": "https://static.www.nfl.com/image/upload/t_editorial_landscape_12_desktop/league/cirugxefk9hgxehl7mox",
-                "url": "https://www.nfl.com/news/nfl-week-15-sunday-aftermath-don-t-overlook-surging-panthers-who-wants-to-win-afc-north",
-                "source": "NFL.com",
-                "date": "2026-12-21T19:08:14Z",
-                "priority": "STANDARD"
             }
         ]
     },
-    "lastGlobalSync": "2026-12-23T21:43:25.111549Z"
+    "lastGlobalSync": "2026-12-24T02:04:42.660181Z"
 }
